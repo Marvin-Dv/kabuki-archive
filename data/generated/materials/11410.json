@@ -1,12 +1,7 @@
 {
   "id": 11410,
   "slug": "hysilenss-eidolon",
-  "name": {
-    "pt-BR": "Eidolon de Hysilens",
-    "en": "Hysilens's Eidolon",
-    "ja": "「セイレンス」の星魂",
-    "ko": "[히실렌스]의 성혼"
-  },
+  "name": { "pt-BR": "Eidolon de Hysilens", "en": "Hysilens's Eidolon", "ko": "[히실렌스]의 성혼" },
   "rarity": 5,
   "type": "Material",
   "subType": "Eidolon",

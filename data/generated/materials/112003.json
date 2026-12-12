@@ -1,7 +1,7 @@
 {
   "id": 112003,
   "slug": "silvermane-medal",
-  "name": { "pt-BR": "Medalha Crinalva", "en": "Silvermane Medal", "ja": "シルバーメインの勲章", "ko": "철위대 훈장" },
+  "name": { "pt-BR": "Medalha Crinalva", "en": "Silvermane Medal", "ko": "철위대 훈장" },
   "rarity": 4,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -24,14 +24,6 @@
       "Espólio deixado por inimigos no Universo Divergente",
       "Inimigos do Universo Simulado",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "均衡Lv.4に達した後、永冬の災影、焚火の災影からドロップ",
-      "均衡Lv.4に達した後、シルバーメイン、流浪者からドロップ",
-      "「万能合成マシン」- 素材合成",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": [
       "균형 레벨 Lv.4까지 돌파 후 영원한 겨울 재난, 불의 재난 드랍",

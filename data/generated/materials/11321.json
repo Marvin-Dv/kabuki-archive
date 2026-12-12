@@ -1,12 +1,7 @@
 {
   "id": 11321,
   "slug": "the-dahlias-eidolon",
-  "name": {
-    "pt-BR": "Eidolon de A Dália",
-    "en": "The Dahlia's Eidolon",
-    "ja": "「ダリア」の星魂",
-    "ko": "[달리아]의 성혼"
-  },
+  "name": { "pt-BR": "Eidolon de A Dália", "en": "The Dahlia's Eidolon", "ko": "[달리아]의 성혼" },
   "rarity": 5,
   "type": "Material",
   "subType": "Eidolon",

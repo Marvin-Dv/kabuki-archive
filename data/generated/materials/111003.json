@@ -1,7 +1,7 @@
 {
   "id": 111003,
   "slug": "squirming-core",
-  "name": { "pt-BR": "Núcleo Contorcido", "en": "Squirming Core", "ja": "脈動する原核", "ko": "꿈틀대는 코어" },
+  "name": { "pt-BR": "Núcleo Contorcido", "en": "Squirming Core", "ko": "꿈틀대는 코어" },
   "rarity": 4,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -22,13 +22,6 @@
       "Espólio deixado por inimigos no Universo Divergente",
       "Inimigos do Universo Simulado",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "均衡Lv.4に達した後、一部の裂界造物からドロップ",
-      "「万能合成マシン」- 素材合成",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": [
       "균형 레벨 Lv.4까지 돌파 후 일부 열계 창조물 드랍",

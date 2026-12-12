@@ -1,7 +1,7 @@
 {
   "id": 116001,
   "slug": "whimsy-wax",
-  "name": { "pt-BR": "Cera Caprichosa", "en": "Whimsy Wax", "ja": "童心のクレヨン", "ko": "천진난만 크레파스" },
+  "name": { "pt-BR": "Cera Caprichosa", "en": "Whimsy Wax", "ko": "천진난만 크레파스" },
   "rarity": 2,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -26,15 +26,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material",
       "Cálice (Dourado)"
-    ],
-    "ja": [
-      "幻造生物からドロップ",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "依頼報酬",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換",
-      "疑似花萼（金）"
     ],
     "ko": [
       "환조 생물 드랍",

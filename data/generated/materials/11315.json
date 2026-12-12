@@ -1,12 +1,7 @@
 {
   "id": 11315,
   "slug": "boothills-eidolon",
-  "name": {
-    "pt-BR": "Eidolon de Boothill",
-    "en": "Boothill's Eidolon",
-    "ja": "「ブートヒル」の星魂",
-    "ko": "[부트힐]의 성혼"
-  },
+  "name": { "pt-BR": "Eidolon de Boothill", "en": "Boothill's Eidolon", "ko": "[부트힐]의 성혼" },
   "rarity": 5,
   "type": "Material",
   "subType": "Eidolon",

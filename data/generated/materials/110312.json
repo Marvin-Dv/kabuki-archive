@@ -1,7 +1,7 @@
 {
   "id": 110312,
   "slug": "wine-of-phagousa",
-  "name": { "pt-BR": "Vinho de Phagousa", "en": "Wine of Phagousa", "ja": "ファジェイナの酒", "ko": "파구사의 술" },
+  "name": { "pt-BR": "Vinho de Phagousa", "en": "Wine of Phagousa", "ko": "파구사의 술" },
   "rarity": 3,
   "type": "Material",
   "subType": "TracePath",
@@ -20,12 +20,6 @@
       "Sintetizador Omni — Síntese de Material",
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "疑似花萼「「{RUBY_B#あとかがや}痕輝{RUBY_E#}ける{RUBY_B#せいりん}聖林{RUBY_E#}」{RUBY_B#しんご}神悟{RUBY_E#}の{RUBY_B#じゅてい}樹庭{RUBY_E#}」",
-      "「万能合成マシン」- 素材合成",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": ["모조 꽃받침 [「빛이 흔적을 남긴 신성한 숲」 깨달음의 나무 정원]", "「만능 합성기」- 재료 합성", "잔화 교환", "「만능 합성기」- 재료 치환"]
   }

@@ -1,12 +1,7 @@
 {
   "id": 36,
   "type": "ImaginaryAddedRatio",
-  "name": {
-    "pt-BR": "Bônus de Dano Imaginário",
-    "en": "Imaginary DMG Boost",
-    "ja": "虚数属性ダメージ",
-    "ko": "허수 속성 피해 증가"
-  },
+  "name": { "pt-BR": "Bônus de Dano Imaginário", "en": "Imaginary DMG Boost", "ko": "허수 속성 피해 증가" },
   "icon": "icon/property/IconImaginaryAddedRatio.png",
   "percent": true
 }

@@ -1,7 +1,7 @@
 {
   "id": 111001,
   "slug": "extinguished-core",
-  "name": { "pt-BR": "Núcleo Apagado", "en": "Extinguished Core", "ja": "消滅した原核", "ko": "소멸된 코어" },
+  "name": { "pt-BR": "Núcleo Apagado", "en": "Extinguished Core", "ko": "소멸된 코어" },
   "rarity": 2,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -26,15 +26,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material",
       "Cálice (Dourado)"
-    ],
-    "ja": [
-      "一部の裂界造物からドロップ",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "依頼報酬",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換",
-      "疑似花萼（金）"
     ],
     "ko": [
       "일부 열계 창조물 드랍",

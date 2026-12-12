@@ -1,12 +1,7 @@
 {
   "id": 114002,
   "slug": "dream-flow-valve",
-  "name": {
-    "pt-BR": "Válvula de Fluxo de Sonhos",
-    "en": "Dream Flow Valve",
-    "ja": "ドリームフローバルブ",
-    "ko": "꿈 흐름 밸브"
-  },
+  "name": { "pt-BR": "Válvula de Fluxo de Sonhos", "en": "Dream Flow Valve", "ko": "꿈 흐름 밸브" },
   "rarity": 3,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -27,13 +22,6 @@
       "Espólio deixado por inimigos no Universo Divergente",
       "Inimigos do Universo Simulado",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "均衡Lv.2に達した後、ナイトメア劇団からドロップ",
-      "「万能合成マシン」- 素材合成",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": [
       "균형 레벨 Lv.2까지 돌파 후 나쁜꿈 극단 드랍",

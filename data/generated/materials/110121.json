@@ -1,12 +1,7 @@
 {
   "id": 110121,
   "slug": "arrow-of-the-beast-hunter",
-  "name": {
-    "pt-BR": "Flecha de Caça-Feras",
-    "en": "Arrow of the Beast Hunter",
-    "ja": "狩獣の矢",
-    "ko": "짐승 사냥용 화살"
-  },
+  "name": { "pt-BR": "Flecha de Caça-Feras", "en": "Arrow of the Beast Hunter", "ko": "짐승 사냥용 화살" },
   "rarity": 2,
   "type": "Material",
   "subType": "TracePath",
@@ -20,7 +15,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material"
     ],
-    "ja": ["疑似花萼「郊外雪原」", "エンバー交換", "「万能合成マシン」- 素材交換"],
     "ko": ["모조 꽃받침 [외곽 설원]", "잔화 교환", "「만능 합성기」- 재료 치환"]
   }
 }

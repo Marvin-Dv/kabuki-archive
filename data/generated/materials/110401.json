@@ -4,7 +4,6 @@
   "name": {
     "pt-BR": "Dentes Quebrados do Lobo de Ferro",
     "en": "Broken Teeth of Iron Wolf",
-    "ja": "鉄狼の砕けた刃",
     "ko": "강철 늑대의 깨진 이빨"
   },
   "rarity": 4,
@@ -16,7 +15,6 @@
   "sources": {
     "en": ["Stagnant Shadow: Great Mine", "Omni-Synthesizer — Material Exchange"],
     "pt-BR": ["Sombra Estagnada: Grande Mina", "Sintetizador Omni — Troca de Material"],
-    "ja": ["凝結虚影「大鉱区」", "「万能合成マシン」- 素材交換"],
     "ko": ["정체된 허영 [큰 광산구역]", "「만능 합성기」- 재료 치환"]
   }
 }

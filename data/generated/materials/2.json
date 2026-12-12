@@ -1,7 +1,7 @@
 {
   "id": 2,
   "slug": "credit",
-  "name": { "pt-BR": "Crédito", "en": "Credit", "ja": "信用ポイント", "ko": "신용 포인트" },
+  "name": { "pt-BR": "Crédito", "en": "Credit", "ko": "신용 포인트" },
   "rarity": 3,
   "type": "Virtual",
   "subType": "Virtual",
@@ -28,16 +28,6 @@
       "Recompensas de Missão",
       "Recompensas de Atribuição",
       "Troca de Brasas"
-    ],
-    "ja": [
-      "疑似花萼「大鉱区」",
-      "疑似花萼「工造司」",
-      "疑似花萼「ホテル・『レバリー』-夢境」",
-      "疑似花萼「『囁きの密林』神悟の樹庭」",
-      "疑似花萼「{RUBY_B#はとがわく}鳩川区{RUBY_E#}」",
-      "クエスト報酬",
-      "依頼報酬",
-      "エンバー交換"
     ],
     "ko": [
       "모조 꽃받침 [큰 광산구역]",

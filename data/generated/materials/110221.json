@@ -1,7 +1,7 @@
 {
   "id": 110221,
   "slug": "fiery-spirit",
-  "name": { "pt-BR": "Espírito de Fogo", "en": "Fiery Spirit", "ja": "熾烈の霊", "ko": "열렬의 영혼" },
+  "name": { "pt-BR": "Espírito de Fogo", "en": "Fiery Spirit", "ko": "열렬의 영혼" },
   "rarity": 2,
   "type": "Material",
   "subType": "TracePath",
@@ -11,7 +11,6 @@
   "sources": {
     "en": ["Calyx (Alchemy Commission)", "Embers Exchange", "Omni-Synthesizer — Material Exchange"],
     "pt-BR": ["Cálice (Comissão de Alquimia)", "Troca de Brasas", "Sintetizador Omni — Troca de Material"],
-    "ja": ["疑似花萼「丹鼎司」", "エンバー交換", "「万能合成マシン」- 素材交換"],
     "ko": ["모조 꽃받침 [단정사]", "잔화 교환", "「만능 합성기」- 재료 치환"]
   }
 }

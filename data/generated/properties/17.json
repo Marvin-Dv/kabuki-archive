@@ -1,12 +1,7 @@
 {
   "id": 17,
   "type": "HealRatioBase",
-  "name": {
-    "pt-BR": "Bônus de Cura Realizada",
-    "en": "Outgoing Healing Boost",
-    "ja": "治癒量",
-    "ko": "치유량 보너스"
-  },
+  "name": { "pt-BR": "Bônus de Cura Realizada", "en": "Outgoing Healing Boost", "ko": "치유량 보너스" },
   "icon": "icon/property/IconHealRatio.png",
   "percent": true
 }

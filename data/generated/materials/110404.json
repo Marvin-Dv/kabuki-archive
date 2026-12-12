@@ -4,7 +4,6 @@
   "name": {
     "pt-BR": "Coroa de Raios de uma Sombra do Passado",
     "en": "Lightning Crown of the Past Shadow",
-    "ja": "過去の影の雷冠",
     "ko": "과거 그림자의 번개 왕관"
   },
   "rarity": 4,
@@ -16,7 +15,6 @@
   "sources": {
     "en": ["Stagnant Shadow: Corridor of Fading Echoes", "Omni-Synthesizer — Material Exchange"],
     "pt-BR": ["Sombra Estagnada: Corredor de Ecos Atenuados", "Sintetizador Omni — Troca de Material"],
-    "ja": ["凝結虚影「残響回廊」", "「万能合成マシン」- 素材交換"],
     "ko": ["정체된 허영 [잔향의 회랑]", "「만능 합성기」- 재료 치환"]
   }
 }

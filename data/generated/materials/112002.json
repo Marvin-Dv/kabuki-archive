@@ -1,7 +1,7 @@
 {
   "id": 112002,
   "slug": "silvermane-insignia",
-  "name": { "pt-BR": "Insígnia Crinalva", "en": "Silvermane Insignia", "ja": "シルバーメインの記章", "ko": "철위대 표식" },
+  "name": { "pt-BR": "Insígnia Crinalva", "en": "Silvermane Insignia", "ko": "철위대 표식" },
   "rarity": 3,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -24,14 +24,6 @@
       "Espólio deixado por inimigos no Universo Divergente",
       "Inimigos do Universo Simulado",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "均衡Lv.2に達した後、永冬の災影、焚火の災影からドロップ",
-      "均衡Lv.2に達した後、シルバーメイン、流浪者からドロップ",
-      "「万能合成マシン」- 素材合成",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": [
       "균형 레벨 Lv.2까지 돌파 후 영원한 겨울 재난, 불의 재난 드랍",

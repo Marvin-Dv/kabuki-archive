@@ -1,7 +1,7 @@
 {
   "id": 111011,
   "slug": "thiefs-instinct",
-  "name": { "pt-BR": "Instinto de Ladrão", "en": "Thief's Instinct", "ja": "略奪の本能", "ko": "약탈의 본능" },
+  "name": { "pt-BR": "Instinto de Ladrão", "en": "Thief's Instinct", "ko": "약탈의 본능" },
   "rarity": 2,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -26,15 +26,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material",
       "Cálice (Dourado)"
-    ],
-    "ja": [
-      "反物質レギオンからドロップ",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "依頼報酬",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換",
-      "疑似花萼（金）"
     ],
     "ko": [
       "반물질 군단 드랍",

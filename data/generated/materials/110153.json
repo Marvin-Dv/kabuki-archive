@@ -1,12 +1,7 @@
 {
   "id": 110153,
   "slug": "obsidian-of-obsession",
-  "name": {
-    "pt-BR": "Obsidiana da Obsessão",
-    "en": "Obsidian of Obsession",
-    "ja": "沈淪せし黒曜",
-    "ko": "타락의 흑요"
-  },
+  "name": { "pt-BR": "Obsidiana da Obsessão", "en": "Obsidian of Obsession", "ko": "타락의 흑요" },
   "rarity": 4,
   "type": "Material",
   "subType": "TracePath",
@@ -24,7 +19,6 @@
       "Sintetizador Omni — Síntese de Material",
       "Sintetizador Omni — Troca de Material"
     ],
-    "ja": ["疑似花萼「大鉱区」", "「万能合成マシン」- 素材合成", "「万能合成マシン」- 素材交換"],
     "ko": ["모조 꽃받침 [큰 광산구역]", "「만능 합성기」- 재료 합성", "「만능 합성기」- 재료 치환"]
   }
 }

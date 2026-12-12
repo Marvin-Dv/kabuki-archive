@@ -1,12 +1,7 @@
 {
   "id": 11304,
   "slug": "aventurines-eidolon",
-  "name": {
-    "pt-BR": "Eidolon de Aventurine",
-    "en": "Aventurine's Eidolon",
-    "ja": "「アベンチュリン」の星魂",
-    "ko": "[어벤츄린]의 성혼"
-  },
+  "name": { "pt-BR": "Eidolon de Aventurine", "en": "Aventurine's Eidolon", "ko": "[어벤츄린]의 성혼" },
   "rarity": 5,
   "type": "Material",
   "subType": "Eidolon",

@@ -1,7 +1,7 @@
 {
   "id": 29,
   "type": "IceResistance",
-  "name": { "pt-BR": "Bônus de RES a Gelo", "en": "Ice RES Boost", "ja": "氷属性耐性", "ko": "얼음 속성 저항 증가" },
+  "name": { "pt-BR": "Bônus de RES a Gelo", "en": "Ice RES Boost", "ko": "얼음 속성 저항 증가" },
   "icon": "icon/property/IconIceResistanceDelta.png",
   "percent": true
 }

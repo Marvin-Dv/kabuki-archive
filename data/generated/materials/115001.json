@@ -1,12 +1,7 @@
 {
   "id": 115001,
   "slug": "fear-stomped-flesh",
-  "name": {
-    "pt-BR": "Carne Pisoteada de Medo",
-    "en": "Fear-Stomped Flesh",
-    "ja": "恐怖は血肉を踏み潰す",
-    "ko": "공포에 짓밟힌 육신"
-  },
+  "name": { "pt-BR": "Carne Pisoteada de Medo", "en": "Fear-Stomped Flesh", "ko": "공포에 짓밟힌 육신" },
   "rarity": 2,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -33,16 +28,6 @@
       "Troca de Brasas",
       "Sintetizador Omni - Troca de Material",
       "Cálice (Dourado)"
-    ],
-    "ja": [
-      "タイタンの眷属からドロップ",
-      "晨昏の奇獣からドロップ",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "依頼報酬",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換",
-      "疑似花萼（金）"
     ],
     "ko": [
       "티탄 권속 드랍",

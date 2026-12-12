@@ -1,12 +1,7 @@
 {
   "id": 110152,
   "slug": "obsidian-of-desolation",
-  "name": {
-    "pt-BR": "Obsidiana da Desolação",
-    "en": "Obsidian of Desolation",
-    "ja": "虚空の黒曜",
-    "ko": "허공의 흑요"
-  },
+  "name": { "pt-BR": "Obsidiana da Desolação", "en": "Obsidian of Desolation", "ko": "허공의 흑요" },
   "rarity": 3,
   "type": "Material",
   "subType": "TracePath",
@@ -26,7 +21,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material"
     ],
-    "ja": ["疑似花萼「大鉱区」", "「万能合成マシン」- 素材合成", "エンバー交換", "「万能合成マシン」- 素材交換"],
     "ko": ["모조 꽃받침 [큰 광산구역]", "「만능 합성기」- 재료 합성", "잔화 교환", "「만능 합성기」- 재료 치환"]
   }
 }

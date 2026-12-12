@@ -1,12 +1,7 @@
 {
   "id": 30,
   "type": "ThunderAddedRatio",
-  "name": {
-    "pt-BR": "Bônus de Dano de Raio",
-    "en": "Lightning DMG Boost",
-    "ja": "雷属性ダメージ",
-    "ko": "번개 속성 피해 증가"
-  },
+  "name": { "pt-BR": "Bônus de Dano de Raio", "en": "Lightning DMG Boost", "ko": "번개 속성 피해 증가" },
   "icon": "icon/property/IconThunderAddedRatio.png",
   "percent": true
 }

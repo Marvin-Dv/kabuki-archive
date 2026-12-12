@@ -1,7 +1,7 @@
 {
   "id": 1001,
   "slug": "march-7th",
-  "name": { "pt-BR": "7 de Março", "en": "March 7th", "ja": "三月なのか", "ko": "Mar. 7th" },
+  "name": { "pt-BR": "7 de Março", "en": "March 7th", "ko": "Mar. 7th" },
   "rarity": 4,
   "path": "Preservation",
   "element": "Ice",
@@ -11,11 +11,10 @@
     {
       "id": 100101,
       "type": "Basic",
-      "name": { "pt-BR": "Flecha Glacial", "en": "Frigid Cold Arrow", "ja": "極寒の弓矢", "ko": "극저온의 화살" },
+      "name": { "pt-BR": "Flecha Glacial", "en": "Frigid Cold Arrow", "ko": "극저온의 화살" },
       "description": {
         "pt-BR": "Causa Dano de Gelo equivalente a #1[i]% do ATQ de 7 de Março a um único inimigo.",
         "en": "Deals Ice DMG equal to #1[i]% of March 7th's ATK to one enemy.",
-        "ja": "指定した敵単体に三月なのかの攻撃力#1[i]%分の氷属性ダメージを与える。",
         "ko": "지정된 단일 적에게 Mar. 7th 공격력의 #1[i]%만큼 얼음 속성 피해를 가한다"
       },
       "params": [[0.5], [0.6], [0.7], [0.8], [0.9], [1], [1.1], [1.2], [1.3], [1.4]],
@@ -24,25 +23,18 @@
       "summary": {
         "pt-BR": "Causa Dano de Gelo leve a um único inimigo.",
         "en": "Deals minor Ice DMG to one enemy.",
-        "ja": "敵単体に少量の氷属性ダメージを与える。",
         "ko": "단일 적에게 소량의 얼음 속성 피해를 가한다"
       },
-      "typeText": { "pt-BR": "ATQ Básico", "en": "Basic ATK", "ja": "通常攻撃", "ko": "일반 공격" },
-      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ja": "単体攻撃", "ko": "단일 공격" }
+      "typeText": { "pt-BR": "ATQ Básico", "en": "Basic ATK", "ko": "일반 공격" },
+      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ko": "단일 공격" }
     },
     {
       "id": 100102,
       "type": "Skill",
-      "name": {
-        "pt-BR": "O Poder da Fofura",
-        "en": "The Power of Cuteness",
-        "ja": "可愛いは正義",
-        "ko": "귀여움이 곧 정의"
-      },
+      "name": { "pt-BR": "O Poder da Fofura", "en": "The Power of Cuteness", "ko": "귀여움이 곧 정의" },
       "description": {
         "pt-BR": "Concede a um único aliado um Escudo que pode absorver Dano igual a #1[i]% da DEF de 7 de Março + #4[i] por #2[i] rodada(s).\nSe esse aliado tiver #3[i]% ou mais de PV, aumenta significativamente a chance de inimigos atacarem esse aliado.",
         "en": "Provides a single ally with a Shield that can absorb DMG equal to #1[i]% of March 7th's DEF plus #4[i] for #2[i] turn(s).\nIf the ally's current HP percentage is #3[i]% or higher, greatly increases the chance of enemies attacking that ally.",
-        "ja": "指定した味方単体に三月なのかの防御力#1[i]%+#4[i]の耐久値を持つバリアを与える、#2[i]ターン継続。\nその味方の残りHPが#3[i]%以上の場合、敵に攻撃される確率が大アップする。",
         "ko": "지정된 단일 아군에게 Mar. 7th 방어력 #1[i]%+#4[i]만큼의 피해를 상쇄할 수 있는 실드를 제공한다. 지속 시간: #2[i]턴\n해당 목표의 현재 HP 백분율이 #3[i]% 이상이면, 적에게 피격될 확률이 대폭 증가한다"
       },
       "params": [
@@ -67,20 +59,18 @@
       "summary": {
         "pt-BR": "Aplica um Escudo em um único aliado.",
         "en": "Applies a Shield on a single ally.",
-        "ja": "味方単体にバリアを付与。",
         "ko": "단일 아군에게 실드를 부여한다"
       },
-      "typeText": { "pt-BR": "Perícia", "en": "Skill", "ja": "戦闘スキル", "ko": "전투 스킬" },
-      "targetText": { "pt-BR": "Defesa", "en": "Defense", "ja": "防御", "ko": "방어" }
+      "typeText": { "pt-BR": "Perícia", "en": "Skill", "ko": "전투 스킬" },
+      "targetText": { "pt-BR": "Defesa", "en": "Defense", "ko": "방어" }
     },
     {
       "id": 100103,
       "type": "Ultimate",
-      "name": { "pt-BR": "Cascata Glacial", "en": "Glacial Cascade", "ja": "氷刻矢雨の時", "ko": "얼음 화살비의 시간" },
+      "name": { "pt-BR": "Cascata Glacial", "en": "Glacial Cascade", "ko": "얼음 화살비의 시간" },
       "description": {
         "pt-BR": "Causa Dano de Gelo igual a #1[i]% do ATQ de 7 de Março a todos os inimigos. Ao serem atingidos, os inimigos têm uma chance-base de #2[i]% de sofrer Congelamento por #3[i] rodada(s).\nDurante o Congelamento, os inimigos não podem agir e recebem Dano de Gelo Adicional igual a #4[i]% do ATQ de 7 de Março no início de cada rodada.",
         "en": "Deals Ice DMG equal to #1[i]% of March 7th's ATK to all enemies. Hit enemies have a #2[i]% base chance to be Frozen for #3[i] turn(s).\nWhile Frozen, enemies cannot take action and will receive Ice Additional DMG equal to #4[i]% of March 7th's ATK at the beginning of each turn.",
-        "ja": "敵全体に三月なのかの攻撃力#1[i]%分の氷属性ダメージを与える。攻撃を受けた敵は#2[i]%の基礎確率で凍結状態になる、#3[i]ターン継続。\n凍結状態の敵は行動できなくなり、ターンが回ってくるたびに三月なのかの攻撃力#4[i]%分の氷属性付加ダメージを受ける。",
         "ko": "모든 적에게 Mar. 7th 공격력의 #1[i]%만큼 얼음 속성 피해를 가한다. 피격된 적은 #2[i]%의 기본 확률로 빙결 상태에 빠진다, 지속 시간: #3[i]턴\n빙결 상태의 적은 행동이 불가할 뿐만 아니라 턴이 시작될 때마다 Mar. 7th 공격력의 #4[i]%만큼 얼음 속성 추가 피해를 받는다"
       },
       "params": [
@@ -105,20 +95,18 @@
       "summary": {
         "pt-BR": "Causa Dano de Gelo a todos os inimigos, com uma chance de aplicar o efeito de Congelamento a eles.",
         "en": "Deals Ice DMG to all enemies, with a chance of Freezing them.",
-        "ja": "敵全体に氷属性ダメージを与え、確率で凍結状態にする。",
         "ko": "모든 적에게 얼음 속성 피해를 가하고 일정 확률로 빙결 상태를 부여한다"
       },
-      "typeText": { "pt-BR": "Perícia Suprema", "en": "Ultimate", "ja": "必殺技", "ko": "필살기" },
-      "targetText": { "pt-BR": "Área", "en": "AoE", "ja": "全体攻撃", "ko": "범위 공격" }
+      "typeText": { "pt-BR": "Perícia Suprema", "en": "Ultimate", "ko": "필살기" },
+      "targetText": { "pt-BR": "Área", "en": "AoE", "ko": "범위 공격" }
     },
     {
       "id": 100104,
       "type": "Talent",
-      "name": { "pt-BR": "Poder Feminino", "en": "Girl Power", "ja": "少女の特権", "ko": "소녀의 특권" },
+      "name": { "pt-BR": "Poder Feminino", "en": "Girl Power", "ko": "소녀의 특권" },
       "description": {
         "pt-BR": "Quando um aliado com Escudo é atacado por um inimigo, 7 de Março Contra-Ataca imediatamente, causando Dano de Gelo igual a #1[i]% do ATQ dela. Esse efeito pode ser ativado #2[i] vez(es) por rodada.",
         "en": "After a Shielded ally is attacked by an enemy, March 7th immediately Counters, dealing Ice DMG equal to #1[i]% of her ATK. This effect can be triggered #2[i] time(s) each turn.",
-        "ja": "バリアを持つ味方が敵に攻撃された後、三月なのかは攻撃者にカウンターを発動し、三月なのかの攻撃力#1[i]%分の氷属性ダメージを与える。この効果はターンが回ってくるたびに#2[i]回発動できる。",
         "ko": "실드를 보유한 아군이 적에게 피격되면 Mar. 7th는 즉시 공격자에게 반격을 발동하여 Mar. 7th 공격력의 #1[i]%만큼 얼음 속성 피해를 가한다. 해당 효과는 턴마다 #2[i]회 발동할 수 있다"
       },
       "params": [
@@ -143,20 +131,18 @@
       "summary": {
         "pt-BR": "Depois que um aliado com Escudo é atacado por um inimigo, 7 de Março realiza imediatamente um Contra-Ataque contra o atacante, causando Dano de Gelo leve.",
         "en": "After a Shielded ally is attacked by an enemy, March 7th immediately launches a Counter against the attacker, dealing minor Ice DMG.",
-        "ja": "バリアを持つ味方が敵に攻撃された後、三月なのかは即座に攻撃者にカウンターを発動し、少量の氷属性ダメージを与える。",
         "ko": "실드를 보유한 아군이 적에게 피격된 후, Mar. 7th가 즉시 해당 적에게 반격해 소량의 얼음 속성 피해를 가한다"
       },
-      "typeText": { "pt-BR": "Talento", "en": "Talent", "ja": "天賦", "ko": "특성" },
-      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ja": "単体攻撃", "ko": "단일 공격" }
+      "typeText": { "pt-BR": "Talento", "en": "Talent", "ko": "특성" },
+      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ko": "단일 공격" }
     },
     {
       "id": 100106,
       "type": "Other",
-      "name": { "pt-BR": "Ataque", "en": "Attack", "ja": "攻撃", "ko": "공격" },
+      "name": { "pt-BR": "Ataque", "en": "Attack", "ko": "공격" },
       "description": {
         "pt-BR": "Ataca um inimigo, e, quando a batalha começa, reduz a Tenacidade do alvo inimigo do Tipo correspondente.",
         "en": "Attacks an enemy, and after entering combat, reduces their Toughness of the corresponding Type.",
-        "ja": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
         "ko": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 감소시킨다"
       },
       "icon": "icon/skill/1001_basic_atk.png",
@@ -164,18 +150,16 @@
       "summary": {
         "pt-BR": "Ataca um inimigo, e, quando a batalha começa, reduz a Tenacidade do alvo inimigo do Tipo correspondente.",
         "en": "Attacks an enemy, and after entering combat, reduces their Toughness of the corresponding Type.",
-        "ja": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
         "ko": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 감소시킨다"
       }
     },
     {
       "id": 100107,
       "type": "Technique",
-      "name": { "pt-BR": "Beleza Glacial", "en": "Freezing Beauty", "ja": "凍る瞬間", "ko": "빙결의 순간" },
+      "name": { "pt-BR": "Beleza Glacial", "en": "Freezing Beauty", "ko": "빙결의 순간" },
       "description": {
         "pt-BR": "Ataca o inimigo imediatamente. Após entrar na batalha, tem #1[i]% de chance-base de causar Congelamento a um inimigo aleatório por #2[i] rodada(s).\nDurante o Congelamento, o inimigo não pode agir e recebe #3[i]% do ATQ de 7 de Março como Dano de Gelo Adicional no início de cada rodada.",
         "en": "Immediately attacks the enemy. After entering battle, there is a #1[i]% base chance to Freeze a random enemy for #2[i] turn(s).\nWhile Frozen, the enemy cannot take action and will take Ice Additional DMG equal to #3[i]% of March 7th's ATK at the beginning of each turn.",
-        "ja": "敵を攻撃。戦闘に入った後、#1[i]%の基礎確率でランダムな敵単体を凍結状態にする、#2[i]ターン継続。\n凍結状態の敵は行動できなくなり、ターンが回ってくるたびに三月なのかの攻撃力#3[i]%分の氷属性付加ダメージを受ける。",
         "ko": "적을 바로 공격하며, 전투 진입 후 #1[i]%의 기본 확률로 랜덤 단일 적을 빙결 상태에 빠트린다. 지속 시간: #2[i]턴\n빙결 상태의 적은 행동할 수 없을 뿐만 아니라 새로운 턴이 시작될 때마다 Mar. 7th 공격력 #3[i]%만큼의 얼음 속성 추가 피해를 받는다"
       },
       "params": [[1, 1, 0.5]],
@@ -184,25 +168,18 @@
       "summary": {
         "pt-BR": "Ataca o inimigo. Depois de entrar em batalha, existe uma alta chance de infligir Congelamento em um inimigo aleatório.",
         "en": "Attacks the enemy. After entering battle, there is a high chance of inflicting Freeze on a random enemy.",
-        "ja": "敵を攻撃。戦闘に入った後、高確率でランダムな敵単体を凍結状態にする。",
         "ko": "적을 공격하고 전투 진입 후 높은 확률로 임의의 단일 적을 빙결 상태에 빠트린다"
       },
-      "typeText": { "pt-BR": "Técnica", "en": "Technique", "ja": "秘技", "ko": "비술" }
+      "typeText": { "pt-BR": "Técnica", "en": "Technique", "ko": "비술" }
     }
   ],
   "eidolons": [
     {
       "rank": 1,
-      "name": {
-        "pt-BR": "Memória de Você",
-        "en": "Memory of You",
-        "ja": "{RUBY_B#きおく}記憶{RUBY_E#}の{RUBY_B#なか}中{RUBY_E#}の{RUBY_B#きみ}君{RUBY_E#}",
-        "ko": "기억 속 그대"
-      },
+      "name": { "pt-BR": "Memória de Você", "en": "Memory of You", "ko": "기억 속 그대" },
       "description": {
         "pt-BR": "Sempre que a Perícia Suprema de 7 de Março Congelar um alvo, ela regenera 6 de Energia.",
         "en": "Every time March 7th's Ultimate Freezes a target, she regenerates 6 Energy.",
-        "ja": "必殺技が敵1体を凍結状態にするたび、三月なのかはEPを6回復する。",
         "ko": "필살기로 목표를 1기 빙결할 때마다 Mar. 7th가 에너지를 6pt 회복한다"
       },
       "icon": "icon/skill/1001_rank1.png",
@@ -211,16 +188,10 @@
     },
     {
       "rank": 2,
-      "name": {
-        "pt-BR": "Memória de Ser",
-        "en": "Memory of It",
-        "ja": "{RUBY_B#きおく}記憶{RUBY_E#}の{RUBY_B#なか}中{RUBY_E#}のあの{RUBY_B#こ}子{RUBY_E#}",
-        "ko": "기억 속 그것"
-      },
+      "name": { "pt-BR": "Memória de Ser", "en": "Memory of It", "ko": "기억 속 그것" },
       "description": {
         "pt-BR": "Ao entrar na batalha, concede um Escudo igual a 24% da DEF de 7 de Março + 320 ao aliado com a menor porcentagem de PV, durando por 3 rodada(s).",
         "en": "Upon entering battle, grants a Shield equal to 24% of March 7th's DEF plus 320 to the ally with the lowest HP percentage, lasting for 3 turn(s).",
-        "ja": "戦闘に入る時、残りHP割合が最も低い味方に、三月なのかの防御力24%+320の耐久値を持つバリアを付与する、3ターン継続。",
         "ko": "전투 진입 시 현재 HP 백분율이 가장 낮은 아군에게 Mar. 7th 방어력 24%+320만큼의 실드를 제공한다. 지속 시간: 3턴"
       },
       "icon": "icon/skill/1001_rank2.png",
@@ -229,16 +200,10 @@
     },
     {
       "rank": 3,
-      "name": {
-        "pt-BR": "Memória de Tudo",
-        "en": "Memory of Everything",
-        "ja": "{RUBY_B#きおく}記憶{RUBY_E#}の{RUBY_B#なか}中{RUBY_E#}の{RUBY_B#すべ}全{RUBY_E#}て",
-        "ko": "기억 속 모든 것"
-      },
+      "name": { "pt-BR": "Memória de Tudo", "en": "Memory of Everything", "ko": "기억 속 모든 것" },
       "description": {
         "pt-BR": "Nv. da Perícia Suprema +2, até no máximo Nv. 15.\nNv. do ATQ Básico +1, até no máximo Nv. 10.",
         "en": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
-        "ja": "必殺技のLv.+2、最大Lv.15まで。通常攻撃のLv.+1、最大Lv.10まで。",
         "ko": "필살기 레벨+2, 최대 Lv.15. 일반 공격 레벨+1, 최대 Lv.10"
       },
       "icon": "icon/skill/1001_ultimate.png",
@@ -247,16 +212,10 @@
     },
     {
       "rank": 4,
-      "name": {
-        "pt-BR": "Nunca se Renda de Novo",
-        "en": "Never Forfeit Again",
-        "ja": "もう{RUBY_B#うしな}失{RUBY_E#}いたくない",
-        "ko": "더 이상 잃기 싫어"
-      },
+      "name": { "pt-BR": "Nunca se Renda de Novo", "en": "Never Forfeit Again", "ko": "더 이상 잃기 싫어" },
       "description": {
         "pt-BR": "O efeito de Contra-Ataque do Talento pode ser ativado mais 1 vez em cada rodada. O Dano causado por Contra-Ataques aumenta em 30% da DEF de 7 de Março.",
         "en": "The Talent's Counter effect can be triggered 1 more time in each turn. The DMG dealt by Counter increases by an amount that is equal to 30% of March 7th's DEF.",
-        "ja": "ターンが回ってくるたび、天賦のカウンター効果を発動できる回数+1。カウンターのダメージ基礎値が、三月なのかの防御力30%分アップする。",
         "ko": "턴마다 발동할 수 있는 특성의 반격 효과 횟수가 1회 증가한다. 반격으로 가하는 피해량이 증가하고, 증가 수치는 Mar. 7th 방어력의 30%이다"
       },
       "icon": "icon/skill/1001_rank4.png",
@@ -265,16 +224,10 @@
     },
     {
       "rank": 5,
-      "name": {
-        "pt-BR": "Nunca se Esqueça de Novo",
-        "en": "Never Forget Again",
-        "ja": "もう{RUBY_B#わす}忘{RUBY_E#}れたくない",
-        "ko": "더 이상 잊기 싫어"
-      },
+      "name": { "pt-BR": "Nunca se Esqueça de Novo", "en": "Never Forget Again", "ko": "더 이상 잊기 싫어" },
       "description": {
         "pt-BR": "Nv. da Perícia +2, até no máximo Nv. 15.\nNv. do Talento +2, até no máximo Nv. 15.",
         "en": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
-        "ja": "戦闘スキルのLv.+2、最大Lv.15まで。天賦のLv.+2、最大Lv.15まで。",
         "ko": "전투 스킬 레벨+2, 최대 Lv.15. 특성 레벨+2, 최대 Lv.15"
       },
       "icon": "icon/skill/1001_skill.png",
@@ -283,16 +236,10 @@
     },
     {
       "rank": 6,
-      "name": {
-        "pt-BR": "É Sempre Assim...",
-        "en": "Just Like This, Always...",
-        "ja": "このまま、ずっと…",
-        "ko": "그냥 이대로 계속…"
-      },
+      "name": { "pt-BR": "É Sempre Assim...", "en": "Just Like This, Always...", "ko": "그냥 이대로 계속…" },
       "description": {
         "pt-BR": "Aliados sob a proteção do Escudo concedido pela Perícia restauram PV equivalentes a 4% de seus PV máximos + 106 no início de cada rodada.",
         "en": "Allies under the protection of the Shield granted by the Skill restore HP equal to 4% of their Max HP plus 106 at the beginning of each turn.",
-        "ja": "戦闘スキルによるバリアで守られている味方は、ターンが回ってくるたびにHPをそれぞれの最大HP4%+106回復する。",
         "ko": "전투 스킬이 제공하는 실드의 가호 아래 아군은 턴이 시작될 때마다 각자의 HP 최대치 4%+106만큼 HP를 회복한다"
       },
       "icon": "icon/skill/1001_rank6.png",
@@ -653,11 +600,10 @@
     {
       "id": 1001101,
       "anchor": "Point06",
-      "name": { "pt-BR": "Pureza", "en": "Purify", "ja": "{RUBY_B#じゅんけつ}純潔{RUBY_E#}", "ko": "순결" },
+      "name": { "pt-BR": "Pureza", "en": "Purify", "ko": "순결" },
       "description": {
         "pt-BR": "Ao usar a Perícia, remove 1 penalidade de um aliado-alvo.",
         "en": "When using Skill, dispels 1 debuff from one designated ally.",
-        "ja": "戦闘スキルを発動した時、指定した味方単体のデバフを1つ解除する。",
         "ko": "전투 스킬 발동 시 지정된 단일 아군의 디버프 효과를 1개 해제한다"
       },
       "icon": "icon/skill/1001_skilltree1.png",
@@ -676,11 +622,10 @@
     {
       "id": 1001102,
       "anchor": "Point07",
-      "name": { "pt-BR": "Reforço", "en": "Reinforce", "ja": "{RUBY_B#かご}加護{RUBY_E#}", "ko": "가호" },
+      "name": { "pt-BR": "Reforço", "en": "Reinforce", "ko": "가호" },
       "description": {
         "pt-BR": "A duração do Escudo gerado pela Perícia é estendida por #1[i] rodada(s).",
         "en": "The duration of the Shield generated from Skill is extended for #1[i] turn(s).",
-        "ja": "戦闘スキルで付与したバリアの継続時間+#1[i]ターン。",
         "ko": "전투 스킬이 제공하는 실드의 지속 시간이 #1[i]턴 증가한다"
       },
       "params": [[1]],
@@ -705,16 +650,10 @@
     {
       "id": 1001103,
       "anchor": "Point08",
-      "name": {
-        "pt-BR": "Feitiço de Gelo",
-        "en": "Ice Spell",
-        "ja": "{RUBY_B#ひょうじゅ}氷呪{RUBY_E#}",
-        "ko": "얼음 저주"
-      },
+      "name": { "pt-BR": "Feitiço de Gelo", "en": "Ice Spell", "ko": "얼음 저주" },
       "description": {
         "pt-BR": "Ao usar a Perícia Suprema, aumenta a chance-base de causar \"Congelamento\" nos inimigos em #1[i]%.",
         "en": "When using Ultimate, increases the base chance to Freeze enemies by #1[i]%.",
-        "ja": "必殺技を発動した時、敵を凍結状態にする基礎確率+#1[i]%。",
         "ko": "필살기 발동 시 적을 빙결하는 기본 확률이 #1[i]% 증가한다"
       },
       "params": [[0.15]],
@@ -739,7 +678,7 @@
     {
       "id": 1001201,
       "anchor": "Point09",
-      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ja": "ダメージ強化・氷", "ko": "피해 강화•얼음" },
+      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ko": "피해 강화•얼음" },
       "icon": "icon/property/IconIceAddedRatio.png",
       "maxLevel": 1,
       "prerequisites": [],
@@ -756,7 +695,7 @@
     {
       "id": 1001202,
       "anchor": "Point10",
-      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ja": "防御強化", "ko": "방어 강화" },
+      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ko": "방어 강화" },
       "icon": "icon/property/IconDefence.png",
       "maxLevel": 1,
       "prerequisites": [1001101],
@@ -773,7 +712,7 @@
     {
       "id": 1001203,
       "anchor": "Point11",
-      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ja": "ダメージ強化・氷", "ko": "피해 강화•얼음" },
+      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ko": "피해 강화•얼음" },
       "icon": "icon/property/IconIceAddedRatio.png",
       "maxLevel": 1,
       "prerequisites": [1001202],
@@ -790,12 +729,7 @@
     {
       "id": 1001204,
       "anchor": "Point12",
-      "name": {
-        "pt-BR": "Bônus de RES a Efeito",
-        "en": "Effect RES Boost",
-        "ja": "効果抵抗強化",
-        "ko": "효과 저항 강화"
-      },
+      "name": { "pt-BR": "Bônus de RES a Efeito", "en": "Effect RES Boost", "ko": "효과 저항 강화" },
       "icon": "icon/property/IconStatusResistance.png",
       "maxLevel": 1,
       "prerequisites": [],
@@ -812,7 +746,7 @@
     {
       "id": 1001205,
       "anchor": "Point13",
-      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ja": "ダメージ強化・氷", "ko": "피해 강화•얼음" },
+      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ko": "피해 강화•얼음" },
       "icon": "icon/property/IconIceAddedRatio.png",
       "maxLevel": 1,
       "prerequisites": [1001102],
@@ -829,12 +763,7 @@
     {
       "id": 1001206,
       "anchor": "Point14",
-      "name": {
-        "pt-BR": "Bônus de RES a Efeito",
-        "en": "Effect RES Boost",
-        "ja": "効果抵抗強化",
-        "ko": "효과 저항 강화"
-      },
+      "name": { "pt-BR": "Bônus de RES a Efeito", "en": "Effect RES Boost", "ko": "효과 저항 강화" },
       "icon": "icon/property/IconStatusResistance.png",
       "maxLevel": 1,
       "prerequisites": [1001205],
@@ -851,7 +780,7 @@
     {
       "id": 1001207,
       "anchor": "Point15",
-      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ja": "防御強化", "ko": "방어 강화" },
+      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ko": "방어 강화" },
       "icon": "icon/property/IconDefence.png",
       "maxLevel": 1,
       "prerequisites": [],
@@ -868,7 +797,7 @@
     {
       "id": 1001208,
       "anchor": "Point16",
-      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ja": "ダメージ強化・氷", "ko": "피해 강화•얼음" },
+      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ko": "피해 강화•얼음" },
       "icon": "icon/property/IconIceAddedRatio.png",
       "maxLevel": 1,
       "prerequisites": [1001103],
@@ -885,7 +814,7 @@
     {
       "id": 1001209,
       "anchor": "Point17",
-      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ja": "ダメージ強化・氷", "ko": "피해 강화•얼음" },
+      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ko": "피해 강화•얼음" },
       "icon": "icon/property/IconIceAddedRatio.png",
       "maxLevel": 1,
       "prerequisites": [1001208],
@@ -902,7 +831,7 @@
     {
       "id": 1001210,
       "anchor": "Point18",
-      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ja": "防御強化", "ko": "방어 강화" },
+      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ko": "방어 강화" },
       "icon": "icon/property/IconDefence.png",
       "maxLevel": 1,
       "prerequisites": [1001208],

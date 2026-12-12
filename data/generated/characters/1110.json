@@ -1,7 +1,7 @@
 {
   "id": 1110,
   "slug": "lynx",
-  "name": { "pt-BR": "Lynx", "en": "Lynx", "ja": "リンクス", "ko": "링스" },
+  "name": { "pt-BR": "Lynx", "en": "Lynx", "ko": "링스" },
   "rarity": 4,
   "path": "Abundance",
   "element": "Quantum",
@@ -11,16 +11,10 @@
     {
       "id": 111001,
       "type": "Basic",
-      "name": {
-        "pt-BR": "Técnica de Grampos de Neve",
-        "en": "Ice Crampon Technique",
-        "ja": "アイスクライミングテクニック",
-        "ko": "얼음 등반 갈고리 기술"
-      },
+      "name": { "pt-BR": "Técnica de Grampos de Neve", "en": "Ice Crampon Technique", "ko": "얼음 등반 갈고리 기술" },
       "description": {
         "pt-BR": "Causa Dano Quântico igual a #1[i]% dos PV máximos deste personagem a um único inimigo.",
         "en": "Deals Quantum DMG equal to #1[i]% of this character's Max HP to one designated enemy.",
-        "ja": "指定した敵単体に自身の最大HP#1[i]%分の量子属性ダメージを与える。",
         "ko": "지정된 단일 적에게 자신의 HP 최대치의 #1[i]%만큼 양자 속성 피해를 준다"
       },
       "params": [[0.25], [0.3], [0.35], [0.4], [0.45], [0.5], [0.55], [0.6], [0.65], [0.7]],
@@ -29,25 +23,18 @@
       "summary": {
         "pt-BR": "Causa Dano Quântico leve a um único inimigo.",
         "en": "Deals minor Quantum DMG to one enemy.",
-        "ja": "敵単体に少量の量子属性ダメージを与える。",
         "ko": "단일 적에게 소량의 양자 속성 피해를 가한다"
       },
-      "typeText": { "pt-BR": "ATQ Básico", "en": "Basic ATK", "ja": "通常攻撃", "ko": "일반 공격" },
-      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ja": "単体攻撃", "ko": "단일 공격" }
+      "typeText": { "pt-BR": "ATQ Básico", "en": "Basic ATK", "ko": "일반 공격" },
+      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ko": "단일 공격" }
     },
     {
       "id": 111002,
       "type": "Skill",
-      "name": {
-        "pt-BR": "Latas de Acampamento Salgadas",
-        "en": "Salted Camping Cans",
-        "ja": "塩漬け野営缶詰",
-        "ko": "캠핑용 절임 통조림"
-      },
+      "name": { "pt-BR": "Latas de Acampamento Salgadas", "en": "Salted Camping Cans", "ko": "캠핑용 절임 통조림" },
       "description": {
         "pt-BR": "Aplica \"Resposta de Sobrevivência\" em um único aliado-alvo e aumenta seus PV máximos em #1[f1]% dos PV máximos de Lynx + #2[i]. Se o alvo for um personagem do Caminho da Destruição ou da Preservação, a chance de que ele seja atacado pelos inimigos aumentará drasticamente. A \"Resposta de Sobrevivência\" dura por #3[i] rodada(s).\nRestaura os PV do alvo em #4[f1]% dos PV máximos de Lynx + #5[i].",
         "en": "Applies \"Survival Response\" to a single target ally and increases their Max HP by #1[f1]% of Lynx's Max HP plus #2[i]. If the target ally is a character on the Path of Destruction or Preservation, the chance of them being attacked by enemies will greatly increase. \"Survival Response\" lasts for #3[i] turn(s).\nRestores the target's HP by #4[f1]% of Lynx's Max HP plus #5[i].",
-        "ja": "指定した味方単体に「サバイバル反応」を付与し、最大HPをリンクスの最大HP#1[f1]%+#2[i]分アップさせる。その味方が「壊滅」または「存護」の運命にある場合、敵に攻撃される確率が大アップする。「サバイバル反応」は#3[i]ターン継続。\n「サバイバル反応」を付与された味方は、HPをリンクスの最大HP#4[f1]%+#5[i]回復する。",
         "ko": "지정된 단일 아군에게 [생존 반응]을 부여하며, HP 최대치가 링스 HP 최대치의 #1[f1]%+#2[i]만큼 증가하고, 해당 목표가 「파멸」 혹은 「보존」 운명의 길이면 적에게 피격될 확률이 대폭 증가한다. [생존 반응]은 #3[i]턴간 지속된다.\n해당 목표의 HP를 링스 HP 최대치의 #4[f1]%+#5[i]만큼 회복시킨다"
       },
       "params": [
@@ -72,11 +59,10 @@
       "summary": {
         "pt-BR": "Aplica \"Resposta de Sobrevivência\" a um único aliado, aumentando os PV máximos, e restaurando os PV dele.",
         "en": "Applies \"Survival Response\" to a single ally, increases their Max HP, and restores their HP.",
-        "ja": "味方単体に「サバイバル反応」を与え、最大HPをアップし、HPを回復する。",
         "ko": "단일 아군에게 [생존 반응]을 부여하고, 대상의 HP 최대치를 증가시키며 동시에 HP를 회복시킨다"
       },
-      "typeText": { "pt-BR": "Perícia", "en": "Skill", "ja": "戦闘スキル", "ko": "전투 스킬" },
-      "targetText": { "pt-BR": "Restauração", "en": "Restore", "ja": "回復", "ko": "회복" }
+      "typeText": { "pt-BR": "Perícia", "en": "Skill", "ko": "전투 스킬" },
+      "targetText": { "pt-BR": "Restauração", "en": "Restore", "ko": "회복" }
     },
     {
       "id": 111003,
@@ -84,13 +70,11 @@
       "name": {
         "pt-BR": "Primeiros Socorros do Campo de Neve",
         "en": "Snowfield First Aid",
-        "ja": "雪原救急処置",
         "ko": "설원 구급 방침"
       },
       "description": {
         "pt-BR": "Remove #1[i] penalidade(s) de todos os aliados e imediatamente restaura seus respectivos PV em uma quantidade igual a #2[f1]% dos PV máximos de Lynx + #3[i].",
         "en": "Dispels #1[i] debuff(s) from all allies and immediately restores their respective HP by an amount equal to #2[f1]% of Lynx's Max HP plus #3[i].",
-        "ja": "味方全体のデバフを#1[i]つ解除し、味方全体のHPをリンクスの最大HP#2[f1]%+#3[i]回復する。",
         "ko": "모든 아군의 디버프 효과를 #1[i]개 해제하고, 모든 아군의 HP를 즉시 링스 HP 최대치의 #2[f1]%+#3[i]만큼 회복시킨다"
       },
       "params": [
@@ -115,11 +99,10 @@
       "summary": {
         "pt-BR": "Remove 1 penalidade de todos os aliados e restaura seus PV.",
         "en": "Dispels 1 debuff from all allies and restores their HP.",
-        "ja": "味方全体のデバフを1つ解除し、味方全体のHPを回復する。",
         "ko": "모든 아군의 디버프 효과를 1개 해제하고, 모든 아군의 HP를 회복시킨다"
       },
-      "typeText": { "pt-BR": "Perícia Suprema", "en": "Ultimate", "ja": "必殺技", "ko": "필살기" },
-      "targetText": { "pt-BR": "Restauração", "en": "Restore", "ja": "回復", "ko": "회복" }
+      "typeText": { "pt-BR": "Perícia Suprema", "en": "Ultimate", "ko": "필살기" },
+      "targetText": { "pt-BR": "Restauração", "en": "Restore", "ko": "회복" }
     },
     {
       "id": 111004,
@@ -127,13 +110,11 @@
       "name": {
         "pt-BR": "Experiência de Sobrevivência na Neve",
         "en": "Outdoor Survival Experience",
-        "ja": "野外サバイバル経験",
         "ko": "야외 생존 경험"
       },
       "description": {
         "pt-BR": "Ao usar a Perícia ou a Perícia Suprema de Lynx, aplica cura contínua ao aliado-alvo por #1[i] rodada(s), restaurando uma quantidade de PV do aliado-alvo igual a #2[f1]% dos PV máximos de Lynx + #3[i] no início de cada rodada do aliado. Se o alvo tiver \"Resposta de Sobrevivência\", o efeito da cura contínua restaura adicionalmente uma quantidade de PV igual a #4[f1]% dos PV máximos de Lynx + #5[i].",
         "en": "When using Lynx's Skill or Ultimate, applies continuous healing to the target ally for #1[i] turn(s), restoring the target ally's HP by an amount equal to #2[f1]% of Lynx's Max HP plus #3[i] at the start of each turn. If the target has \"Survival Response,\" the continuous healing effect additionally restores HP by an amount equal to #4[f1]% of Lynx's Max HP plus #5[i].",
-        "ja": "戦闘スキルまたは必殺技を発動した時、ターゲットに#1[i]ターン継続する持続治癒効果を付与する。その味方のターンが回ってくるたびに、リンクスの最大HP#2[f1]%+#3[i]のHPを回復する。味方が「サバイバル反応」を持つ場合、持続治癒効果がさらにリンクスの最大HP#4[f1]%+#5[i]アップする。",
         "ko": "전투 스킬 혹은 필살기 발동 시 아군은 #1[i]턴의 지속 치유 효과를 획득하고, 해당 목표는 턴이 시작될 때마다 HP를 링스 HP 최대치의 #2[f1]%+#3[i]만큼 회복한다. 해당 목표가 [생존 반응]을 보유하고 있으면 지속 치유되는 HP가 추가로 링스 HP 최대치의 #4[f1]%+#5[i]만큼 증가한다"
       },
       "params": [
@@ -158,20 +139,18 @@
       "summary": {
         "pt-BR": "Ao usar a Perícia ou a Perícia Suprema, aplica cura contínua ao aliado-alvo. Se o alvo tiver uma \"Resposta de Sobrevivência\" ativa, então o efeito da cura contínua aumenta adicionalmente.",
         "en": "When using Skill or Ultimate, applies continuous healing on the target ally. If the target has \"Survival Response,\" the continuous healing effect additionally increases.",
-        "ja": "戦闘スキルまたは必殺技を発動した時、味方に持続HP回復効果を付与し、その味方が「サバイバル反応」を有している場合、持続回復効果がアップする。",
         "ko": "전투 스킬 혹은 필살기 발동 시 아군은 HP 지속 회복 효과를 획득하고, 해당 목표가 [생존 반응]을 보유하고 있으면 HP 지속 회복 효과가 추가로 증가한다"
       },
-      "typeText": { "pt-BR": "Talento", "en": "Talent", "ja": "天賦", "ko": "특성" },
-      "targetText": { "pt-BR": "Restauração", "en": "Restore", "ja": "回復", "ko": "회복" }
+      "typeText": { "pt-BR": "Talento", "en": "Talent", "ko": "특성" },
+      "targetText": { "pt-BR": "Restauração", "en": "Restore", "ko": "회복" }
     },
     {
       "id": 111006,
       "type": "Other",
-      "name": { "pt-BR": "Ataque", "en": "Attack", "ja": "攻撃", "ko": "공격" },
+      "name": { "pt-BR": "Ataque", "en": "Attack", "ko": "공격" },
       "description": {
         "pt-BR": "Ataca um inimigo, e, quando a batalha começa, reduz a Tenacidade do alvo inimigo do Tipo correspondente.",
         "en": "Attacks an enemy, and after entering combat, reduces their Toughness of the corresponding Type.",
-        "ja": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
         "ko": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 감소시킨다"
       },
       "icon": "icon/skill/1110_basic_atk.png",
@@ -179,24 +158,17 @@
       "summary": {
         "pt-BR": "Ataca um inimigo, e, quando a batalha começa, reduz a Tenacidade do alvo inimigo do Tipo correspondente.",
         "en": "Attacks an enemy, and after entering combat, reduces their Toughness of the corresponding Type.",
-        "ja": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
         "ko": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 감소시킨다"
       },
-      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ja": "単体攻撃", "ko": "단일 공격" }
+      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ko": "단일 공격" }
     },
     {
       "id": 111007,
       "type": "Technique",
-      "name": {
-        "pt-BR": "Barra de Chocolate Energética",
-        "en": "Chocolate Energy Bar",
-        "ja": "チョコエネルギーバー",
-        "ko": "초콜릿 에너지바"
-      },
+      "name": { "pt-BR": "Barra de Chocolate Energética", "en": "Chocolate Energy Bar", "ko": "초콜릿 에너지바" },
       "description": {
         "pt-BR": "Depois que Lynx usa sua Técnica, no início da próxima batalha, todos os aliados recebem o efeito de cura contínua do Talento dela, durando por #1[i] rodada(s).",
         "en": "After Lynx uses her Technique, at the start of the next battle, all allies are granted her Talent's continuous healing effect, lasting for #1[i] turn(s).",
-        "ja": "秘技を使用した後、次の戦闘開始時、味方全体にリンクスの天賦による持続治癒効果を付与する、#1[i]ターン継続。",
         "ko": "비술 발동 후 다음 전투 시작 시 모든 아군에게 링스 특성과 동일한 지속 치유 효과를 부여한다. 지속 시간: #1[i]턴"
       },
       "params": [[2]],
@@ -205,26 +177,19 @@
       "summary": {
         "pt-BR": "Depois que esta personagem usa sua Técnica, no início da próxima batalha, todos os aliados recebem um efeito de cura contínua.",
         "en": "After this character uses her Technique, at the start of the next battle, all allies are granted a continuous healing effect.",
-        "ja": "秘技を使用、次の戦闘開始時、味方全体に持続治癒効果を付与する。",
         "ko": "비술을 발동하면 다음 전투 시작 시 모든 아군에게 지속 치유 효과를 부여한다"
       },
-      "typeText": { "pt-BR": "Técnica", "en": "Technique", "ja": "秘技", "ko": "비술" },
-      "targetText": { "pt-BR": "Restauração", "en": "Restore", "ja": "回復", "ko": "회복" }
+      "typeText": { "pt-BR": "Técnica", "en": "Technique", "ko": "비술" },
+      "targetText": { "pt-BR": "Restauração", "en": "Restore", "ko": "회복" }
     }
   ],
   "eidolons": [
     {
       "rank": 1,
-      "name": {
-        "pt-BR": "Madrugada da Caminhada na Neve",
-        "en": "Morning of Snow Hike",
-        "ja": "{RUBY_B#つえ}杖{RUBY_E#}を{RUBY_B#て}手{RUBY_E#}に{RUBY_B#ゆきみち}雪道{RUBY_E#}を{RUBY_B#い}行{RUBY_E#}く{RUBY_B#そうちょう}早朝{RUBY_E#}",
-        "ko": "스키 스틱의 아침"
-      },
+      "name": { "pt-BR": "Madrugada da Caminhada na Neve", "en": "Morning of Snow Hike", "ko": "스키 스틱의 아침" },
       "description": {
         "pt-BR": "Ao curar aliados com porcentagem de PV igual ou menor que 50%, a Cura Realizada de Lynx aumenta em 20%. Este efeito também funciona em curas contínuas.",
         "en": "When healing allies with HP percentage equal to or lower than 50%, Lynx's Outgoing Healing increases by 20%. This effect also works on continuous healing.",
-        "ja": "残りHPが50%以下の味方に治癒を行う時、リンクスの治癒量+20%。この効果は持続治癒効果にも有効。",
         "ko": "현재 HP 백분율이 50% 이하인 아군에게 치유 제공 시 링스의 치유량이 20% 증가한다. 해당 효과는 지속 치유 효과에도 적용된다"
       },
       "icon": "icon/skill/1110_rank1.png",
@@ -236,13 +201,11 @@
       "name": {
         "pt-BR": "Manhã da Fornalha Portátil",
         "en": "Noon of Portable Furnace",
-        "ja": "ストーブの{RUBY_B#そば}傍{RUBY_E#}で{RUBY_B#す}過{RUBY_E#}ごす{RUBY_B#しょうご}正午{RUBY_E#}",
         "ko": "휴대용 버너의 정오"
       },
       "description": {
         "pt-BR": "Um alvo com \"Resposta de Sobrevivência\" pode resistir à aplicação de penalidade por 1 vez(es).",
         "en": "A target with \"Survival Response\" can resist debuff application for 1 time(s).",
-        "ja": "「サバイバル反応」を持つターゲットはデバフを付与された時、それを1回抵抗できる。",
         "ko": "[생존 반응]을 보유한 목표에게 디버프 효과가 부여될 시 디버프 효과에 1회 저항할 수 있다"
       },
       "icon": "icon/skill/1110_rank2.png",
@@ -254,13 +217,11 @@
       "name": {
         "pt-BR": "Tarde do Sinalizador de Avalanche",
         "en": "Afternoon of Avalanche Beacon",
-        "ja": "{RUBY_B#なだれ}雪崩{RUBY_E#}ビーコンの{RUBY_B#な}鳴{RUBY_E#}る{RUBY_B#ごご}午後{RUBY_E#}",
         "ko": "눈사태 비콘의 오후"
       },
       "description": {
         "pt-BR": "Nv. da Perícia +2, até no máximo Nv. 15.\nNv. do ATQ Básico +1, até no máximo Nv. 10.",
         "en": "Skill Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
-        "ja": "戦闘スキルのLv.+2、最大Lv.15まで。通常攻撃のLv.+1、最大Lv.10まで。",
         "ko": "전투 스킬 레벨+2, 최대 Lv.15. 일반 공격 레벨+1, 최대 Lv.10"
       },
       "icon": "icon/skill/1110_skill.png",
@@ -272,13 +233,11 @@
       "name": {
         "pt-BR": "Crepúsculo da Fogueira Acolhedora",
         "en": "Dusk of Warm Campfire",
-        "ja": "{RUBY_B#やがい}野外{RUBY_E#}で{RUBY_B#かがりび}篝火{RUBY_E#}を{RUBY_B#た}焚{RUBY_E#}く{RUBY_B#ゆうぐ}夕暮{RUBY_E#}れ",
         "ko": "캠핑 모닥불의 저녁"
       },
       "description": {
         "pt-BR": "Quando a \"Resposta de Sobrevivência\" é recebida, aumenta o ATQ do alvo em uma quantidade igual a 3.0% dos PV máximos de Lynx por 1 rodada(s).",
         "en": "When \"Survival Response\" is gained, increases the target's ATK by an amount equal to 3.0% of Lynx's Max HP for 1 turn(s).",
-        "ja": "「サバイバル反応」を獲得した時、ターゲットの攻撃力がリンクスの最大HPの3.0%分アップする。1ターン継続。",
         "ko": "[생존 반응] 획득 시 해당 목표의 공격력이 링스 HP 최대치의 3.0%만큼 증가한다. 지속 시간: 1턴"
       },
       "icon": "icon/skill/1110_rank4.png",
@@ -287,16 +246,10 @@
     },
     {
       "rank": 5,
-      "name": {
-        "pt-BR": "Noite do Chá de Aurora",
-        "en": "Night of Aurora Tea",
-        "ja": "{RUBY_B#こうちゃ}紅茶{RUBY_E#}とオーロラを{RUBY_B#たの}楽{RUBY_E#}しむ{RUBY_B#よる}夜{RUBY_E#}",
-        "ko": "오로라 홍차의 밤"
-      },
+      "name": { "pt-BR": "Noite do Chá de Aurora", "en": "Night of Aurora Tea", "ko": "오로라 홍차의 밤" },
       "description": {
         "pt-BR": "Nv. da Perícia Suprema +2, até no máximo Nv. 15.\nNv. do Talento +2, até no máximo Nv. 15.",
         "en": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
-        "ja": "必殺技のLv.+2、最大Lv.15まで。天賦のLv.+2、最大Lv.15まで。",
         "ko": "필살기 레벨+2, 최대 Lv.15. 특성 레벨+2, 최대 Lv.15"
       },
       "icon": "icon/skill/1110_ultimate.png",
@@ -308,13 +261,11 @@
       "name": {
         "pt-BR": "Amanhecer do Mapa dos Exploradores",
         "en": "Dawn of Explorers' Chart",
-        "ja": "{RUBY_B#せいずちゅう}製図中{RUBY_E#}に{RUBY_B#むか}迎{RUBY_E#}える{RUBY_B#よあ}夜明{RUBY_E#}け",
         "ko": "설계도의 새벽"
       },
       "description": {
         "pt-BR": "Melhora adicionalmente o efeito de aumento de PV máximos da \"Resposta de Sobrevivência\" em uma quantidade igual a 6.0% dos PV máximos de Lynx e aumenta a RES a Efeito em 30%.",
         "en": "Additionally boosts the Max HP increasing effect of \"Survival Response\" by an amount equal to 6.0% of Lynx's Max HP and increases Effect RES by 30%.",
-        "ja": "「サバイバル反応」の最大HPアップ効果が、さらにリンクスの最大HPの6.0%分アップする。「サバイバル反応」を持つ味方の効果抵抗+30%。",
         "ko": "[생존 반응]의 HP 최대치 증가 효과가 링스 HP 최대치의 6.0%만큼 증가하고, 효과 저항이 30% 증가한다"
       },
       "icon": "icon/skill/1110_rank6.png",
@@ -675,16 +626,10 @@
     {
       "id": 1110101,
       "anchor": "Point06",
-      "name": {
-        "pt-BR": "Pesquisa de Avanço",
-        "en": "Advance Surveying",
-        "ja": "{RUBY_B#じぜんちょうさ}事前調査{RUBY_E#}",
-        "ko": "사전 탐측"
-      },
+      "name": { "pt-BR": "Pesquisa de Avanço", "en": "Advance Surveying", "ko": "사전 탐측" },
       "description": {
         "pt-BR": "Após um alvo com \"Resposta de Sobrevivência\" ser atingido, Lynx regenera #1[i] de Energia imediatamente.",
         "en": "After a target with \"Survival Response\" is hit, Lynx regenerates #1[i] Energy immediately.",
-        "ja": "「サバイバル反応」を持つターゲットが攻撃を受けた後、リンクスはEPを#1[i]回復する。",
         "ko": "[생존 반응]을 보유한 목표가 피격되면 링스는 즉시 에너지를 #1[i]pt 회복한다"
       },
       "params": [[2]],
@@ -704,16 +649,10 @@
     {
       "id": 1110102,
       "anchor": "Point07",
-      "name": {
-        "pt-BR": "Técnicas de Exploração",
-        "en": "Exploration Techniques",
-        "ja": "{RUBY_B#たんけん}探検{RUBY_E#}テクニック",
-        "ko": "탐험 스킬"
-      },
+      "name": { "pt-BR": "Técnicas de Exploração", "en": "Exploration Techniques", "ko": "탐험 스킬" },
       "description": {
         "pt-BR": "Aumenta a chance de resistir a penalidades de Controle Negativo em #1[i]%.",
         "en": "Increases the chance to resist Crowd Control debuffs by #1[i]%.",
-        "ja": "行動制限系デバフに抵抗する確率+#1[i]%。",
         "ko": "제어류 디버프 상태 저항 확률이 #1[i]% 증가한다"
       },
       "params": [[0.35]],
@@ -738,16 +677,10 @@
     {
       "id": 1110103,
       "anchor": "Point08",
-      "name": {
-        "pt-BR": "Sobrevivência ao Extremo",
-        "en": "Survival in the Extreme",
-        "ja": "エクストリームサバイバル",
-        "ko": "극지 생존"
-      },
+      "name": { "pt-BR": "Sobrevivência ao Extremo", "en": "Survival in the Extreme", "ko": "극지 생존" },
       "description": {
         "pt-BR": "Estende a duração do efeito de cura contínua concedido pelo Talento por #1[i] rodada(s).",
         "en": "Extends the duration of the continuous healing effect granted by Talent for #1[i] turn(s).",
-        "ja": "天賦による持続治癒効果の継続時間+#1[i]ターン。",
         "ko": "특성으로 발동한 지속 회복 효과를 #1[i]턴 연장한다"
       },
       "params": [[1]],
@@ -772,7 +705,7 @@
     {
       "id": 1110201,
       "anchor": "Point09",
-      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ja": "HP強化", "ko": "HP 강화" },
+      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ko": "HP 강화" },
       "icon": "icon/property/IconMaxHP.png",
       "maxLevel": 1,
       "prerequisites": [],
@@ -789,7 +722,7 @@
     {
       "id": 1110202,
       "anchor": "Point10",
-      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ja": "防御強化", "ko": "방어 강화" },
+      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ko": "방어 강화" },
       "icon": "icon/property/IconDefence.png",
       "maxLevel": 1,
       "prerequisites": [1110101],
@@ -806,7 +739,7 @@
     {
       "id": 1110203,
       "anchor": "Point11",
-      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ja": "HP強化", "ko": "HP 강화" },
+      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ko": "HP 강화" },
       "icon": "icon/property/IconMaxHP.png",
       "maxLevel": 1,
       "prerequisites": [1110202],
@@ -823,12 +756,7 @@
     {
       "id": 1110204,
       "anchor": "Point12",
-      "name": {
-        "pt-BR": "Bônus de RES a Efeito",
-        "en": "Effect RES Boost",
-        "ja": "効果抵抗強化",
-        "ko": "효과 저항 강화"
-      },
+      "name": { "pt-BR": "Bônus de RES a Efeito", "en": "Effect RES Boost", "ko": "효과 저항 강화" },
       "icon": "icon/property/IconStatusResistance.png",
       "maxLevel": 1,
       "prerequisites": [1110203],
@@ -845,7 +773,7 @@
     {
       "id": 1110205,
       "anchor": "Point13",
-      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ja": "HP強化", "ko": "HP 강화" },
+      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ko": "HP 강화" },
       "icon": "icon/property/IconMaxHP.png",
       "maxLevel": 1,
       "prerequisites": [1110102],
@@ -862,7 +790,7 @@
     {
       "id": 1110206,
       "anchor": "Point14",
-      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ja": "防御強化", "ko": "방어 강화" },
+      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ko": "방어 강화" },
       "icon": "icon/property/IconDefence.png",
       "maxLevel": 1,
       "prerequisites": [1110205],
@@ -879,7 +807,7 @@
     {
       "id": 1110207,
       "anchor": "Point15",
-      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ja": "HP強化", "ko": "HP 강화" },
+      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ko": "HP 강화" },
       "icon": "icon/property/IconMaxHP.png",
       "maxLevel": 1,
       "prerequisites": [1110206],
@@ -896,12 +824,7 @@
     {
       "id": 1110208,
       "anchor": "Point16",
-      "name": {
-        "pt-BR": "Bônus de RES a Efeito",
-        "en": "Effect RES Boost",
-        "ja": "効果抵抗強化",
-        "ko": "효과 저항 강화"
-      },
+      "name": { "pt-BR": "Bônus de RES a Efeito", "en": "Effect RES Boost", "ko": "효과 저항 강화" },
       "icon": "icon/property/IconStatusResistance.png",
       "maxLevel": 1,
       "prerequisites": [1110103],
@@ -918,7 +841,7 @@
     {
       "id": 1110209,
       "anchor": "Point17",
-      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ja": "防御強化", "ko": "방어 강화" },
+      "name": { "pt-BR": "Bônus de DEF", "en": "DEF Boost", "ko": "방어 강화" },
       "icon": "icon/property/IconDefence.png",
       "maxLevel": 1,
       "prerequisites": [1110103],
@@ -935,7 +858,7 @@
     {
       "id": 1110210,
       "anchor": "Point18",
-      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ja": "HP強化", "ko": "HP 강화" },
+      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ko": "HP 강화" },
       "icon": "icon/property/IconMaxHP.png",
       "maxLevel": 1,
       "prerequisites": [],

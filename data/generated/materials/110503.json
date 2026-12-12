@@ -4,7 +4,6 @@
   "name": {
     "pt-BR": "Arrependimento do Ochema Infinito",
     "en": "Regret of Infinite Ochema",
-    "ja": "無窮なる仮身の遺恨",
     "ko": "무한한 가짜의 여한"
   },
   "rarity": 4,
@@ -16,7 +15,6 @@
   "sources": {
     "en": ["Echo of War: Scalegorge Waterscape"],
     "pt-BR": ["Eco da Guerra: Desfiladeiro Escamado Aquático"],
-    "ja": ["歴戦余韻「鱗淵境」"],
     "ko": ["전쟁의 여운 [인연경]"]
   }
 }

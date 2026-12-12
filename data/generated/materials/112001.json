@@ -1,7 +1,7 @@
 {
   "id": 112001,
   "slug": "silvermane-badge",
-  "name": { "pt-BR": "Distintivo Crinalva", "en": "Silvermane Badge", "ja": "シルバーメインの釦", "ko": "철위대 배지" },
+  "name": { "pt-BR": "Distintivo Crinalva", "en": "Silvermane Badge", "ko": "철위대 배지" },
   "rarity": 2,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -28,16 +28,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material",
       "Cálice (Dourado)"
-    ],
-    "ja": [
-      "永冬の災影、焚火の災影からドロップ",
-      "シルバーメイン、流浪者からドロップ",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "依頼報酬",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換",
-      "疑似花萼（金）"
     ],
     "ko": [
       "영원한 겨울 재난, 불의 재난 드랍",

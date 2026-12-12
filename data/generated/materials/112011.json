@@ -1,7 +1,7 @@
 {
   "id": 112011,
   "slug": "ancient-part",
-  "name": { "pt-BR": "Peça Antiga", "en": "Ancient Part", "ja": "古代パーツ", "ko": "고대 부속품" },
+  "name": { "pt-BR": "Peça Antiga", "en": "Ancient Part", "ko": "고대 부속품" },
   "rarity": 2,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -26,15 +26,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material",
       "Cálice (Dourado)"
-    ],
-    "ja": [
-      "自動機兵からドロップ",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "依頼報酬",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換",
-      "疑似花萼（金）"
     ],
     "ko": [
       "자동 기갑병 드랍",

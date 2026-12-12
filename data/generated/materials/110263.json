@@ -4,7 +4,6 @@
   "name": {
     "pt-BR": "Edição de Colecionador de \"Fofurinha\"",
     "en": "The Fluffy Collector's Edition",
-    "ja": "『もふもふ号』全集・豪華版",
     "ko": "≪복슬복슬호≫ 소장판 합본"
   },
   "rarity": 4,
@@ -24,7 +23,6 @@
       "Sintetizador Omni — Síntese de Material",
       "Sintetizador Omni — Troca de Material"
     ],
-    "ja": ["疑似花萼「パブ「ワールドエンド」」", "「万能合成マシン」- 素材合成", "「万能合成マシン」- 素材交換"],
     "ko": ["모조 꽃받침 [「세상 끝」 술집]", "「만능 합성기」- 재료 합성", "「만능 합성기」- 재료 치환"]
   }
 }

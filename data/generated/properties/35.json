@@ -1,12 +1,7 @@
 {
   "id": 35,
   "type": "QuantumResistance",
-  "name": {
-    "pt-BR": "Bônus de RES a Quântico",
-    "en": "Quantum RES Boost",
-    "ja": "量子属性耐性",
-    "ko": "양자 속성 저항 증가"
-  },
+  "name": { "pt-BR": "Bônus de RES a Quântico", "en": "Quantum RES Boost", "ko": "양자 속성 저항 증가" },
   "icon": "icon/property/IconQuantumResistanceDelta.png",
   "percent": true
 }

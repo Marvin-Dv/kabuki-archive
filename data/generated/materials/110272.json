@@ -1,7 +1,7 @@
 {
   "id": 110272,
   "slug": "resin-of-valor",
-  "name": { "pt-BR": "Resina da Coragem", "en": "Resin of Valor", "ja": "戦魂の血珀", "ko": "전혼의 혈정" },
+  "name": { "pt-BR": "Resina da Coragem", "en": "Resin of Valor", "ko": "전혼의 혈정" },
   "rarity": 3,
   "type": "Material",
   "subType": "TracePath",
@@ -20,12 +20,6 @@
       "Sintetizador Omni — Síntese de Material",
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "疑似花萼「「{RUBY_B#ほうむ}葬{RUBY_E#}られし{RUBY_B#きおく}記憶{RUBY_E#}の{RUBY_B#ひがん}彼岸{RUBY_E#}」{RUBY_B#とき}時{RUBY_E#}の{RUBY_B#は}果{RUBY_E#}て」",
-      "「万能合成マシン」- 素材合成",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": ["모조 꽃받침 [「기억이 묻힌 저편」 시간의 귀허]", "「만능 합성기」- 재료 합성", "잔화 교환", "「만능 합성기」- 재료 치환"]
   }

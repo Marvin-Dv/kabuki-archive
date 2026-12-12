@@ -1,7 +1,7 @@
 {
   "id": 115011,
   "slug": "ethereal-omen",
-  "name": { "pt-BR": "Presságio Etéreo", "en": "Ethereal Omen", "ja": "あるようでない予兆", "ko": "있는 듯 없는 듯한 조짐" },
+  "name": { "pt-BR": "Presságio Etéreo", "en": "Ethereal Omen", "ko": "있는 듯 없는 듯한 조짐" },
   "rarity": 2,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -26,15 +26,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material",
       "Cálice (Dourado)"
-    ],
-    "ja": [
-      "暗黒の潮の造物からドロップ",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "依頼報酬",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換",
-      "疑似花萼（金）"
     ],
     "ko": [
       "검은 물결 창조물 드랍",

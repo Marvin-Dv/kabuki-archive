@@ -1,7 +1,7 @@
 {
   "id": 11102,
   "slug": "seeles-eidolon",
-  "name": { "pt-BR": "Eidolon de Seele", "en": "Seele's Eidolon", "ja": "「ゼーレ」の星魂", "ko": "[제레]의 성혼" },
+  "name": { "pt-BR": "Eidolon de Seele", "en": "Seele's Eidolon", "ko": "[제레]의 성혼" },
   "rarity": 5,
   "type": "Material",
   "subType": "Eidolon",

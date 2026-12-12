@@ -4,7 +4,6 @@
   "name": {
     "pt-BR": "Componente da Coleção de Sonhos",
     "en": "Dream Collection Component",
-    "ja": "ドリームコレクションパーツ",
     "ko": "꿈 저장 부품"
   },
   "rarity": 2,
@@ -31,15 +30,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material",
       "Cálice (Dourado)"
-    ],
-    "ja": [
-      "ナイトメア劇団からドロップ",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "依頼報酬",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換",
-      "疑似花萼（金）"
     ],
     "ko": [
       "나쁜꿈 극단 드랍",

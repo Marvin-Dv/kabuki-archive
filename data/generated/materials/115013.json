@@ -1,7 +1,7 @@
 {
   "id": 115013,
   "slug": "eternal-lament",
-  "name": { "pt-BR": "Lamento Eterno", "en": "Eternal Lament", "ja": "果てしなく続く悲嘆", "ko": "끝없는 탄식" },
+  "name": { "pt-BR": "Lamento Eterno", "en": "Eternal Lament", "ko": "끝없는 탄식" },
   "rarity": 4,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -22,13 +22,6 @@
       "Inimigos do Universo Divergente",
       "Inimigos do Universo Simulado",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "均衡Lv.4に達した後、暗黒の潮の造物からドロップ",
-      "「万能合成マシン」- 素材合成",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": [
       "균형 레벨 Lv.4까지 돌파 후 검은 물결 창조물 드랍",

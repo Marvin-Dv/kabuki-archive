@@ -1,12 +1,7 @@
 {
   "id": 18003,
   "slug": "shadow-of-preservation",
-  "name": {
-    "pt-BR": "Sombra de Preservação",
-    "en": "Shadow of Preservation",
-    "ja": "「存護」の影",
-    "ko": "「보존」의 그림자"
-  },
+  "name": { "pt-BR": "Sombra de Preservação", "en": "Shadow of Preservation", "ko": "「보존」의 그림자" },
   "rarity": 5,
   "type": "Material",
   "subType": "Eidolon",
@@ -16,7 +11,6 @@
   "sources": {
     "en": ["Trailblaze Mission Rewards", "Jeweler's Pagoda"],
     "pt-BR": ["Recompensas de Missão de Desbravamento", "Pagode do Joalheiro"],
-    "ja": ["開拓クエスト報酬", "請珠閣"],
     "ko": ["개척 임무 보상", "속주각"]
   }
 }

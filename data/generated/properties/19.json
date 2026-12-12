@@ -1,12 +1,7 @@
 {
   "id": 19,
   "type": "SPRatioBase",
-  "name": {
-    "pt-BR": "Taxa de Regeneração de Energia",
-    "en": "Energy Regeneration Rate",
-    "ja": "EP回復効率",
-    "ko": "에너지 회복효율"
-  },
+  "name": { "pt-BR": "Taxa de Regeneração de Energia", "en": "Energy Regeneration Rate", "ko": "에너지 회복효율" },
   "icon": "icon/property/IconEnergyRecovery.png",
   "percent": true
 }

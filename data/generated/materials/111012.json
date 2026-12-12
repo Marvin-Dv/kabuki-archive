@@ -1,7 +1,7 @@
 {
   "id": 111012,
   "slug": "usurpers-scheme",
-  "name": { "pt-BR": "Esquema do Usurpador", "en": "Usurper's Scheme", "ja": "改ざんの野心", "ko": "변조된 야망" },
+  "name": { "pt-BR": "Esquema do Usurpador", "en": "Usurper's Scheme", "ko": "변조된 야망" },
   "rarity": 3,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -22,13 +22,6 @@
       "Espólio deixado por inimigos no Universo Divergente",
       "Inimigos do Universo Simulado",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "均衡Lv.2に達した後、反物質レギオンからドロップ",
-      "「万能合成マシン」- 素材合成",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": [
       "균형 레벨 Lv.2까지 돌파 후 반물질 군단 드랍",

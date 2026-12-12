@@ -1,7 +1,7 @@
 {
   "id": 110251,
   "slug": "bija-of-consciousness",
-  "name": { "pt-BR": "Semente do Pensamento", "en": "Bīja of Consciousness", "ja": "イの種", "ko": "사량의 씨앗" },
+  "name": { "pt-BR": "Semente do Pensamento", "en": "Bīja of Consciousness", "ko": "사량의 씨앗" },
   "rarity": 2,
   "type": "Material",
   "subType": "TracePath",
@@ -19,7 +19,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material"
     ],
-    "ja": ["疑似花萼「『紛争の爪痕』クレムノス」", "エンバー交換", "「万能合成マシン」- 素材交換"],
     "ko": ["모조 꽃받침 [「분쟁의 폐허」 크렘노스성]", "잔화 교환", "「만능 합성기」- 재료 치환"]
   }
 }

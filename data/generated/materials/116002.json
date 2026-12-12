@@ -1,7 +1,7 @@
 {
   "id": 116002,
   "slug": "dreamweave-steel",
-  "name": { "pt-BR": "Aço Tece-Sonhos", "en": "Dreamweave Steel", "ja": "夢作りの鋼材", "ko": "꿈을 만드는 딥 펜" },
+  "name": { "pt-BR": "Aço Tece-Sonhos", "en": "Dreamweave Steel", "ko": "꿈을 만드는 딥 펜" },
   "rarity": 3,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -22,13 +22,6 @@
       "Inimigos do Universo Divergente",
       "Inimigos do Universo Simulado",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "均衡Lv.2に達した後、幻造生物からドロップ",
-      "「万能合成マシン」- 素材合成",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": [
       "균형 레벨 Lv.2까지 돌파 후 환조 생물 드랍",

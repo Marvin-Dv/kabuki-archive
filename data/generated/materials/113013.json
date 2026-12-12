@@ -1,12 +1,7 @@
 {
   "id": 113013,
   "slug": "artifexs-gyreheart",
-  "name": {
-    "pt-BR": "Coração de Giro de Artífices",
-    "en": "Artifex's Gyreheart",
-    "ja": "工造渾心",
-    "ko": "공조 환류 심장"
-  },
+  "name": { "pt-BR": "Coração de Giro de Artífices", "en": "Artifex's Gyreheart", "ko": "공조 환류 심장" },
   "rarity": 4,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -27,13 +22,6 @@
       "Espólio deixado por inimigos no Universo Divergente",
       "Inimigos do Universo Simulado",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "均衡Lv.4に達した後、入魔機巧からドロップ",
-      "「万能合成マシン」- 素材合成",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": [
       "균형 레벨 Lv.4까지 돌파 후 신들린 기교 드랍",

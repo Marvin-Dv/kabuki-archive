@@ -1,7 +1,7 @@
 {
   "id": 1209,
   "slug": "yanqing",
-  "name": { "pt-BR": "Yanqing", "en": "Yanqing", "ja": "彦卿", "ko": "연경" },
+  "name": { "pt-BR": "Yanqing", "en": "Yanqing", "ko": "연경" },
   "rarity": 5,
   "path": "Hunt",
   "element": "Ice",
@@ -11,11 +11,10 @@
     {
       "id": 120901,
       "type": "Basic",
-      "name": { "pt-BR": "Espinho Congelado", "en": "Frost Thorn", "ja": "寒光刺す霜鋒", "ko": "서늘한 칼끝" },
+      "name": { "pt-BR": "Espinho Congelado", "en": "Frost Thorn", "ko": "서늘한 칼끝" },
       "description": {
         "pt-BR": "Causa Dano de Gelo igual a #1[i]% do ATQ de Yanqing a um único inimigo.",
         "en": "Deals Ice DMG equal to #1[i]% of Yanqing's ATK to one designated enemy.",
-        "ja": "指定した敵単体に彦卿の攻撃力#1[i]%分の氷属性ダメージを与える。",
         "ko": "지정된 단일 적에게 연경 공격력 #1[i]%만큼의 얼음 속성 피해를 준다"
       },
       "params": [[0.5], [0.6], [0.7], [0.8], [0.9], [1], [1.1], [1.2], [1.3], [1.4]],
@@ -24,20 +23,18 @@
       "summary": {
         "pt-BR": "Causa Dano de Gelo leve a um único inimigo.",
         "en": "Deals minor Ice DMG to one enemy.",
-        "ja": "敵単体に少量の氷属性ダメージを与える。",
         "ko": "단일 적에게 소량의 얼음 속성 피해를 가한다"
       },
-      "typeText": { "pt-BR": "ATQ Básico", "en": "Basic ATK", "ja": "通常攻撃", "ko": "일반 공격" },
-      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ja": "単体攻撃", "ko": "단일 공격" }
+      "typeText": { "pt-BR": "ATQ Básico", "en": "Basic ATK", "ko": "일반 공격" },
+      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ko": "단일 공격" }
     },
     {
       "id": 120902,
       "type": "Skill",
-      "name": { "pt-BR": "Espinho de Ferro Veloz", "en": "Darting Ironthorn", "ja": "三尺秋水", "ko": "삼척추수" },
+      "name": { "pt-BR": "Espinho de Ferro Veloz", "en": "Darting Ironthorn", "ko": "삼척추수" },
       "description": {
         "pt-BR": "Causa Dano de Gelo igual a #1[i]% do ATQ de Yanqing a um único inimigo e ativa a Sincronia d'Alma de Ferro por 1 rodada.",
         "en": "Deals Ice DMG equal to #1[i]% of Yanqing's ATK to one designated enemy and activates \"Soulsteel Sync\" for 1 turn.",
-        "ja": "指定した敵単体に彦卿の攻撃力#1[i]%分の氷属性ダメージを与え、彦卿に「智剣連心」を付与する、1ターン継続。",
         "ko": "지정된 단일 적에게 연경 공격력 #1[i]%만큼의 얼음 속성 피해를 준다. 이때 연경에게 [신검합일] 효과를 부여한다. 지속 시간: 1턴"
       },
       "params": [
@@ -62,11 +59,10 @@
       "summary": {
         "pt-BR": "Causa Dano de Gelo a um único inimigo e ativa a Sincronia d'Alma de Ferro.",
         "en": "Deals Ice DMG to one designated enemy and activates the \"Soulsteel Sync.\"",
-        "ja": "敵単体に氷属性ダメージを与え、自身に「智剣連心」を付与。",
         "ko": "단일 적에게 얼음 속성 피해를 가하고 자신에게 [신검합일] 효과를 부여한다"
       },
-      "typeText": { "pt-BR": "Perícia", "en": "Skill", "ja": "戦闘スキル", "ko": "전투 스킬" },
-      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ja": "単体攻撃", "ko": "단일 공격" }
+      "typeText": { "pt-BR": "Perícia", "en": "Skill", "ko": "전투 스킬" },
+      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ko": "단일 공격" }
     },
     {
       "id": 120903,
@@ -74,13 +70,11 @@
       "name": {
         "pt-BR": "Em Meio à Chuva de Bênçãos",
         "en": "Amidst the Raining Bliss",
-        "ja": "快雨に戯れる燕",
         "ko": "비바람을 가르는 제비"
       },
       "description": {
         "pt-BR": "Aumenta a Chance de CRIT de Yanqing em #1[i]%. Quando a Sincronia d'Alma de Ferro está ativa, aumenta o Dano CRIT de Yanqing em mais #2[i]%. Essa melhoria dura por uma rodada. Depois, causa Dano de Gelo igual a #3[i]% do ATQ de Yanqing a um único inimigo.",
         "en": "Increases Yanqing's CRIT Rate by #1[i]%. When \"Soulsteel Sync\" is active, increases Yanqing's CRIT DMG by an extra #2[i]%. This buff lasts for one turn. Afterwards, deals Ice DMG equal to #3[i]% of Yanqing's ATK to one designated enemy.",
-        "ja": "自身の会心率+#1[i]%、彦卿に「智剣連心」がある場合、さらに会心ダメージ+#2[i]%、バフは1ターン継続。その後、指定した敵単体に彦卿の攻撃力#3[i]%分の氷属性ダメージを与える。",
         "ko": "자신의 치명타 확률이 #1[i]% 증가하고 만일 연경이 [신검합일] 효과를 가지고 있다면 치명타 피해가 추가로 #2[i]% 증가한다. 버프 효과는 1턴 동안 지속된다. 이후 지정된 단일 적에게 연경 공격력 #3[i]%만큼의 얼음 속성 피해를 준다"
       },
       "params": [
@@ -105,25 +99,18 @@
       "summary": {
         "pt-BR": "Aumenta a Chance de CRIT de Yanqing. Aprimora a Sincronia d'Alma de Ferro e causa Dano de Gelo massivo a um único inimigo.",
         "en": "Increases Yanqing's CRIT Rate. Enhances \"Soulsteel Sync\" and deals massive Ice DMG to one enemy.",
-        "ja": "自身の会心率アップ、「智剣連心」を強化、敵単体に大量の氷属性ダメージを与える。",
         "ko": "자신의 치명타 확률이 증가하고 [신검합일] 효과가 강화된다. 또한 단일 적에게 대량의 얼음 속성 피해를 준다"
       },
-      "typeText": { "pt-BR": "Perícia Suprema", "en": "Ultimate", "ja": "必殺技", "ko": "필살기" },
-      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ja": "単体攻撃", "ko": "단일 공격" }
+      "typeText": { "pt-BR": "Perícia Suprema", "en": "Ultimate", "ko": "필살기" },
+      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ko": "단일 공격" }
     },
     {
       "id": 120904,
       "type": "Talent",
-      "name": {
-        "pt-BR": "Eu e a Espada Somos Um",
-        "en": "One With the Sword",
-        "ja": "呼影剣",
-        "ko": "호검여영(呼劍如影)"
-      },
+      "name": { "pt-BR": "Eu e a Espada Somos Um", "en": "One With the Sword", "ko": "호검여영(呼劍如影)" },
       "description": {
         "pt-BR": "Quando a Sincronia d'Alma de Ferro está ativa, Yanqing tem menos chance de ser atacado por inimigos. A Chance de CRIT de Yanqing aumenta em #1[f1]% e o Dano CRIT em #2[i]%. Depois que Yanqing ataca um inimigo, há uma chance fixa de #3[i]%  de executar um Ataque Extra, causando Dano de Gelo igual a #4[i]% do ATQ de Yanqing ao alvo, com uma chance-base de #6[i]% de causar Congelamento no alvo por 1 rodada.\nO alvo com Congelamento não pode realizar ações e sofre Dano Adicional de Gelo igual a #5[i]% do ATQ de Yanqing no início de cada rodada. \nQuando Yanqing recebe Dano, o efeito da Sincronia d'Alma de Ferro desaparece.",
         "en": "When \"Soulsteel Sync\" is active, Yanqing is less likely to be attacked by enemies. Yanqing's CRIT Rate increases by #1[f1]% and his CRIT DMG increases by #2[i]%. After Yanqing attacks an enemy, there is a #3[i]% fixed chance to launch Follow-Up ATK, dealing Ice DMG equal to #4[i]% of Yanqing's ATK to the enemy, which has a #6[i]% base chance to Freeze the enemy for 1 turn.\nThe Frozen target cannot take action and receives Ice Additional DMG equal to #5[i]% of Yanqing's ATK at the beginning of each turn.\nWhen Yanqing receives DMG, the \"Soulsteel Sync\" effect will disappear.",
-        "ja": "彦卿に「智剣連心」がある場合、攻撃を受ける確率ダウン、自身の会心率+#1[f1]%、会心ダメージ+#2[i]%。敵に攻撃を行った後、#3[i]%の固定確率で追加攻撃を行い、敵に彦卿の攻撃力#4[i]%分の氷属性ダメージを与え、#6[i]%の基礎確率で敵を凍結状態にする、1ターン継続。\n凍結状態の敵は行動できず、ターンが回ってくるたびに彦卿の攻撃力#5[i]%分の氷属性付加ダメージを受ける。\n彦卿がダメージを受けると「智剣連心」が解除される。",
         "ko": "연경이 [신검합일] 상태일 경우 피격될 확률이 감소하고 자신의 치명타 확률이 #1[f1]%, 치명타 피해가 #2[i]% 증가한다. 적에게 공격을 발동한 후, #3[i]%의 고정 확률로 추가 공격을 발동해 연경 공격력 #4[i]%만큼의 얼음 속성 피해를 주고 #6[i]%의 기본 확률로 1턴 동안 대상을 빙결 상태에 빠트린다.\n빙결 상태인 적은 행동할 수 없으며, 턴이 시작될 때마다 연경 공격력 #5[i]%만큼의 얼음 속성 추가 피해를 받는다.\n연경이 피해를 받으면 [신검합일] 효과는 소멸된다"
       },
       "params": [
@@ -148,20 +135,18 @@
       "summary": {
         "pt-BR": "Durante Sincronia d'Alma de Ferro, reduz a chance deste personagem ser atacado e aumenta a Chance de CRIT e Dano CRIT. Depois de atacar um inimigo, tem uma chance de realizar um Ataque Extra, causando Dano de Gelo com uma chance de causar Congelamento ao alvo.\nSincronia d'Alma de Ferro será removida depois que este personagem recebe Dano.",
         "en": "During \"Soulsteel Sync\", reduces the chance of this character being attacked and increases their CRIT Rate and CRIT DMG. After attacking an enemy, there is a chance of launching a Follow-Up ATK, dealing Ice DMG with a chance to Freeze the target.\n\"Soulsteel Sync\" will be removed after this character receives damage.",
-        "ja": "「智剣連心」がある時、攻撃を受ける確率がダウンし、自身の会心率と会心ダメージがアップする。敵に攻撃を行った後、確率で追加攻撃を発動して氷属性ダメージを与え、確率で凍結状態にする。\n自身がダメージを受けた後、「智剣連心」は解除される。",
         "ko": "[신검합일] 상태일 경우 피격될 확률이 감소하고 자신의 치명타 확률과 치명타 피해가 증가한다. 적에게 공격 발동 후, 일정 확률로 추가 공격을 발동해 얼음 속성 피해를 가하고 일정 확률로 대상을 빙결 상태에 빠트린다.\n자신이 피해를 받으면 [신검합일] 효과는 소멸된다"
       },
-      "typeText": { "pt-BR": "Talento", "en": "Talent", "ja": "天賦", "ko": "특성" },
-      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ja": "単体攻撃", "ko": "단일 공격" }
+      "typeText": { "pt-BR": "Talento", "en": "Talent", "ko": "특성" },
+      "targetText": { "pt-BR": "Alvo Único", "en": "Single Target", "ko": "단일 공격" }
     },
     {
       "id": 120906,
       "type": "Other",
-      "name": { "pt-BR": "Ataque", "en": "Attack", "ja": "攻撃", "ko": "공격" },
+      "name": { "pt-BR": "Ataque", "en": "Attack", "ko": "공격" },
       "description": {
         "pt-BR": "Ataca um inimigo, e, quando a batalha começa, reduz a Tenacidade do alvo inimigo do Tipo correspondente.",
         "en": "Attacks an enemy, and after entering combat, reduces their Toughness of the corresponding Type.",
-        "ja": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
         "ko": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 감소시킨다"
       },
       "icon": "icon/skill/1209_basic_atk.png",
@@ -169,18 +154,16 @@
       "summary": {
         "pt-BR": "Ataca um inimigo, e, quando a batalha começa, reduz a Tenacidade do alvo inimigo do Tipo correspondente.",
         "en": "Attacks an enemy, and after entering combat, reduces their Toughness of the corresponding Type.",
-        "ja": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
         "ko": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 감소시킨다"
       }
     },
     {
       "id": 120907,
       "type": "Technique",
-      "name": { "pt-BR": "A Verdadeira Espada", "en": "The One True Sword", "ja": "御剣真訣", "ko": "어검의 비결" },
+      "name": { "pt-BR": "A Verdadeira Espada", "en": "The One True Sword", "ko": "어검의 비결" },
       "description": {
         "pt-BR": "Após usar sua Técnica, no início da próxima batalha, Yanqing causa #2[i]% a mais de Dano por #3[i] rodada(s) a inimigos que, no momento, têm a porcentagem dos PV igual ou superior a #1[i]%.",
         "en": "After using his Technique, at the start of the next battle, Yanqing deals #2[i]% more DMG for #3[i] turn(s) to enemies whose current HP percentage is #1[i]% or higher.",
-        "ja": "秘技を使用した後、次の戦闘開始時、残りHPが#1[i]%以上の敵に対して、彦卿の与ダメージ+#2[i]%、#3[i]ターン継続。",
         "ko": "비술 발동 후 다음 전투 시작 시 연경은 현재 HP 백분율이 #1[i]% 이상인 적에게 가하는 피해가 #2[i]% 증가한다. 지속 시간: #3[i]턴"
       },
       "params": [[0.5, 0.3, 2]],
@@ -189,26 +172,19 @@
       "summary": {
         "pt-BR": "Depois que este personagem usa sua Técnica, no início da próxima batalha, aumenta o Dano causado por este personagem a inimigos-alvo com PV em 50% ou mais.",
         "en": "After this character uses Technique, at the start of the next battle, increases the DMG dealt by this character to enemy targets whose HP percentage is 50% or higher.",
-        "ja": "秘技を使用、次の戦闘開始時、残りHPが50%以上の敵に対して、自身の与ダメージがアップする。",
         "ko": "비술을 사용하면 다음 전투 시작 시 자신의 HP 백분율이 50% 이상인 적에게 가하는 피해가 증가한다"
       },
-      "typeText": { "pt-BR": "Técnica", "en": "Technique", "ja": "秘技", "ko": "비술" },
-      "targetText": { "pt-BR": "Aprimoramento", "en": "Enhance", "ja": "強化", "ko": "강화" }
+      "typeText": { "pt-BR": "Técnica", "en": "Technique", "ko": "비술" },
+      "targetText": { "pt-BR": "Aprimoramento", "en": "Enhance", "ko": "강화" }
     }
   ],
   "eidolons": [
     {
       "rank": 1,
-      "name": {
-        "pt-BR": "Sabre Esbelto",
-        "en": "Svelte Saber",
-        "ja": "{RUBY_B#そじん}素刃{RUBY_E#}",
-        "ko": "칼날의 섬광"
-      },
+      "name": { "pt-BR": "Sabre Esbelto", "en": "Svelte Saber", "ko": "칼날의 섬광" },
       "description": {
         "pt-BR": "Quando Yanqing ataca um inimigo afligido com \"Congelamento\", ele causa 60% de seu ATQ como Dano de Gelo Adicional.",
         "en": "When Yanqing attacks a Frozen enemy, he deals Ice Additional DMG equal to 60% of his ATK.",
-        "ja": "彦卿が敵に攻撃を行う時、その敵が凍結状態の場合、敵に彦卿の攻撃力60%分の氷属性付加ダメージを与える。",
         "ko": "연경이 적 공격 시 목표가 빙결 상태면 즉시 목표에게 연경 공격력의 60%만큼 얼음 속성 추가 피해를 가한다"
       },
       "icon": "icon/skill/1209_rank1.png",
@@ -217,16 +193,10 @@
     },
     {
       "rank": 2,
-      "name": {
-        "pt-BR": "Serenata do Supino",
-        "en": "Supine Serenade",
-        "ja": "{RUBY_B#くうめい}空明{RUBY_E#}",
-        "ko": "공명"
-      },
+      "name": { "pt-BR": "Serenata do Supino", "en": "Supine Serenade", "ko": "공명" },
       "description": {
         "pt-BR": "Quando a Sincronia d'Alma de Ferro estiver ativa, a Taxa de Regeneração de Energia aumenta em 10% extra.",
         "en": "When Soulsteel Sync is active, Energy Regeneration Rate increases by an extra 10%.",
-        "ja": "彦卿に「智剣連心」がある場合、さらにEP回復効率+10%。",
         "ko": "[신검합일] 효과 상태일 경우 에너지 회복효율이 추가로 10% 증가한다"
       },
       "icon": "icon/skill/1209_rank2.png",
@@ -235,16 +205,10 @@
     },
     {
       "rank": 3,
-      "name": {
-        "pt-BR": "Espada Erudita",
-        "en": "Sword Savant",
-        "ja": "{RUBY_B#けんたい}剣胎{RUBY_E#}",
-        "ko": "검술의 극의"
-      },
+      "name": { "pt-BR": "Espada Erudita", "en": "Sword Savant", "ko": "검술의 극의" },
       "description": {
         "pt-BR": "Nv. da Perícia +2, até no máximo Nv. 15.\nNv. do ATQ Básico +1, até no máximo Nv. 10.",
         "en": "Skill Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
-        "ja": "戦闘スキルのLv.+2、最大Lv.15まで。通常攻撃のLv.+1、最大Lv.10まで。",
         "ko": "전투 스킬 레벨+2, 최대 Lv.15. 일반 공격 레벨+1, 최대 Lv.10"
       },
       "icon": "icon/skill/1209_skill.png",
@@ -253,16 +217,10 @@
     },
     {
       "rank": 4,
-      "name": {
-        "pt-BR": "Perfuração Flamejante",
-        "en": "Searing Sting",
-        "ja": "{RUBY_B#そうれい}霜厲{RUBY_E#}",
-        "ko": "서릿발"
-      },
+      "name": { "pt-BR": "Perfuração Flamejante", "en": "Searing Sting", "ko": "서릿발" },
       "description": {
         "pt-BR": "Quando os PV atuais estiverem em 80% ou mais, a PEN de RES a Gelo desta unidade aumenta em 12%.",
         "en": "When the current HP percentage is 80% or higher, this unit's Ice RES PEN increases by 12%.",
-        "ja": "残りHPが80%以上の時、自身の氷属性耐性貫通+12%。",
         "ko": "현재 HP 백분율이 80% 이상일 경우, 자신의 얼음 속성 저항 관통이 12% 증가한다"
       },
       "icon": "icon/skill/1209_rank4.png",
@@ -271,16 +229,10 @@
     },
     {
       "rank": 5,
-      "name": {
-        "pt-BR": "Conflito Crescente",
-        "en": "Surging Strife",
-        "ja": "{RUBY_B#ぶこつ}武骨{RUBY_E#}",
-        "ko": "무골"
-      },
+      "name": { "pt-BR": "Conflito Crescente", "en": "Surging Strife", "ko": "무골" },
       "description": {
         "pt-BR": "Nv. da Perícia Suprema +2, até no máximo Nv. 15.\nNv. do Talento +2, até no máximo Nv. 15.",
         "en": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
-        "ja": "必殺技のLv.+2、最大Lv.15まで。天賦のLv.+2、最大Lv.15まで。",
         "ko": "필살기 레벨+2, 최대 Lv.15. 특성 레벨+2, 최대 Lv.15"
       },
       "icon": "icon/skill/1209_ultimate.png",
@@ -289,16 +241,10 @@
     },
     {
       "rank": 6,
-      "name": {
-        "pt-BR": "Ataque Rápido",
-        "en": "Swift Swoop",
-        "ja": "{RUBY_B#じざい}自在{RUBY_E#}",
-        "ko": "자유자재"
-      },
+      "name": { "pt-BR": "Ataque Rápido", "en": "Swift Swoop", "ko": "자유자재" },
       "description": {
         "pt-BR": "Se as melhorias de \"Sincronia d'Alma de Ferro\" ou da Perícia Suprema estiverem em efeito quando o inimigo for derrotado, a duração dessas melhorias é estendida em 1 rodada.",
         "en": "If the buffs from \"Soulsteel Sync\" or the Ultimate are in effect when an enemy is defeated, the duration of these buffs is extended by 1 turn.",
-        "ja": "敵を倒した時、「智剣連心」または必殺技のバフがある場合、それらの継続時間+1ターン。",
         "ko": "적 처치 시 [신검합일] 또는 필살기의 버프 효과를 보유 중일 경우, 해당 버프 효과의 지속 시간이 모두 1턴 연장된다"
       },
       "icon": "icon/skill/1209_rank6.png",
@@ -674,16 +620,10 @@
     {
       "id": 1209101,
       "anchor": "Point06",
-      "name": {
-        "pt-BR": "Cereja do Chute",
-        "en": "Icing on the Kick",
-        "ja": "{RUBY_B#はんぴょう}頒氷{RUBY_E#}",
-        "ko": "서슬 퍼런 선물"
-      },
+      "name": { "pt-BR": "Cereja do Chute", "en": "Icing on the Kick", "ko": "서슬 퍼런 선물" },
       "description": {
         "pt-BR": "Depois que Yanqing ataca, causa Dano de Gelo Adicional igual a #1[i]% do ATQ de Yanqing a inimigos com Fraqueza contra Gelo.",
         "en": "After Yanqing attacks, deals Ice Additional DMG equal to #1[i]% of Yanqing's ATK to enemies with Ice Weakness.",
-        "ja": "攻撃を行った後、氷属性の弱点がある敵に、彦卿の攻撃力#1[i]%分の氷属性付加ダメージを与える。",
         "ko": "공격 발동 후 얼음 속성 약점을 보유한 적에게 연경 공격력의 #1[i]%만큼 얼음 속성 추가 피해를 가한다"
       },
       "params": [[0.3]],
@@ -703,16 +643,10 @@
     {
       "id": 1209102,
       "anchor": "Point07",
-      "name": {
-        "pt-BR": "O Gelo Favorece os Corajosos",
-        "en": "Frost Favors the Brave",
-        "ja": "{RUBY_B#りょうそう}凌霜{RUBY_E#}",
-        "ko": "고결"
-      },
+      "name": { "pt-BR": "O Gelo Favorece os Corajosos", "en": "Frost Favors the Brave", "ko": "고결" },
       "description": {
         "pt-BR": "Quando a Sincronia d'Alma de Ferro é ativada, a RES a Efeito aumenta em #1[i]%.",
         "en": "When Soulsteel Sync is active, Effect RES increases by #1[i]%.",
-        "ja": "「智剣連心」がある場合、効果抵抗+#1[i]%。",
         "ko": "[신검합일] 상태일 경우 효과 저항이 #1[i]% 증가한다"
       },
       "params": [[0.2]],
@@ -737,16 +671,10 @@
     {
       "id": 1209103,
       "anchor": "Point08",
-      "name": {
-        "pt-BR": "Lâmina Gentil",
-        "en": "Gentle Blade",
-        "ja": "{RUBY_B#けいりょ}軽呂{RUBY_E#}",
-        "ko": "명검"
-      },
+      "name": { "pt-BR": "Lâmina Gentil", "en": "Gentle Blade", "ko": "명검" },
       "description": {
         "pt-BR": "Quando um Acerto CRIT for ativado, a VEL aumenta em #1[i]% por #2[i] rodada(s).",
         "en": "When a CRIT Hit is triggered, increases SPD by #1[i]% for #2[i] turn(s).",
-        "ja": "会心が発生した時、速度+#1[i]%、#2[i]ターン継続。",
         "ko": "치명타 발동 시 속도가 #1[i]% 증가한다. 지속 시간: #2[i]턴"
       },
       "params": [[0.1, 2]],
@@ -771,7 +699,7 @@
     {
       "id": 1209201,
       "anchor": "Point09",
-      "name": { "pt-BR": "Bônus de ATQ", "en": "ATK Boost", "ja": "攻撃強化", "ko": "공격 강화" },
+      "name": { "pt-BR": "Bônus de ATQ", "en": "ATK Boost", "ko": "공격 강화" },
       "icon": "icon/property/IconAttack.png",
       "maxLevel": 1,
       "prerequisites": [],
@@ -788,7 +716,7 @@
     {
       "id": 1209202,
       "anchor": "Point10",
-      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ja": "ダメージ強化・氷", "ko": "피해 강화•얼음" },
+      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ko": "피해 강화•얼음" },
       "icon": "icon/property/IconIceAddedRatio.png",
       "maxLevel": 1,
       "prerequisites": [1209101],
@@ -805,7 +733,7 @@
     {
       "id": 1209203,
       "anchor": "Point11",
-      "name": { "pt-BR": "Bônus de ATQ", "en": "ATK Boost", "ja": "攻撃強化", "ko": "공격 강화" },
+      "name": { "pt-BR": "Bônus de ATQ", "en": "ATK Boost", "ko": "공격 강화" },
       "icon": "icon/property/IconAttack.png",
       "maxLevel": 1,
       "prerequisites": [1209202],
@@ -822,7 +750,7 @@
     {
       "id": 1209204,
       "anchor": "Point12",
-      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ja": "HP強化", "ko": "HP 강화" },
+      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ko": "HP 강화" },
       "icon": "icon/property/IconMaxHP.png",
       "maxLevel": 1,
       "prerequisites": [],
@@ -839,7 +767,7 @@
     {
       "id": 1209205,
       "anchor": "Point13",
-      "name": { "pt-BR": "Bônus de ATQ", "en": "ATK Boost", "ja": "攻撃強化", "ko": "공격 강화" },
+      "name": { "pt-BR": "Bônus de ATQ", "en": "ATK Boost", "ko": "공격 강화" },
       "icon": "icon/property/IconAttack.png",
       "maxLevel": 1,
       "prerequisites": [1209102],
@@ -856,7 +784,7 @@
     {
       "id": 1209206,
       "anchor": "Point14",
-      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ja": "ダメージ強化・氷", "ko": "피해 강화•얼음" },
+      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ko": "피해 강화•얼음" },
       "icon": "icon/property/IconIceAddedRatio.png",
       "maxLevel": 1,
       "prerequisites": [1209205],
@@ -873,7 +801,7 @@
     {
       "id": 1209207,
       "anchor": "Point15",
-      "name": { "pt-BR": "Bônus de ATQ", "en": "ATK Boost", "ja": "攻撃強化", "ko": "공격 강화" },
+      "name": { "pt-BR": "Bônus de ATQ", "en": "ATK Boost", "ko": "공격 강화" },
       "icon": "icon/property/IconAttack.png",
       "maxLevel": 1,
       "prerequisites": [],
@@ -890,7 +818,7 @@
     {
       "id": 1209208,
       "anchor": "Point16",
-      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ja": "HP強化", "ko": "HP 강화" },
+      "name": { "pt-BR": "Bônus de PV", "en": "HP Boost", "ko": "HP 강화" },
       "icon": "icon/property/IconMaxHP.png",
       "maxLevel": 1,
       "prerequisites": [1209103],
@@ -907,7 +835,7 @@
     {
       "id": 1209209,
       "anchor": "Point17",
-      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ja": "ダメージ強化・氷", "ko": "피해 강화•얼음" },
+      "name": { "pt-BR": "Bônus de Dano: Gelo", "en": "DMG Boost: Ice", "ko": "피해 강화•얼음" },
       "icon": "icon/property/IconIceAddedRatio.png",
       "maxLevel": 1,
       "prerequisites": [1209208],
@@ -924,7 +852,7 @@
     {
       "id": 1209210,
       "anchor": "Point18",
-      "name": { "pt-BR": "Bônus de ATQ", "en": "ATK Boost", "ja": "攻撃強化", "ko": "공격 강화" },
+      "name": { "pt-BR": "Bônus de ATQ", "en": "ATK Boost", "ko": "공격 강화" },
       "icon": "icon/property/IconAttack.png",
       "maxLevel": 1,
       "prerequisites": [1209208],

@@ -1,12 +1,7 @@
 {
   "id": 114012,
   "slug": "fragments-of-impression",
-  "name": {
-    "pt-BR": "Fragmentos de Impressão",
-    "en": "Fragments of Impression",
-    "ja": "印象の残晶",
-    "ko": "인상의 파편"
-  },
+  "name": { "pt-BR": "Fragmentos de Impressão", "en": "Fragments of Impression", "ko": "인상의 파편" },
   "rarity": 3,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -27,13 +22,6 @@
       "Espólio deixado por inimigos no Universo Divergente",
       "Inimigos do Universo Simulado",
       "Sintetizador Omni — Troca de Material"
-    ],
-    "ja": [
-      "均衡Lv.2に達した後、記憶域ミームからドロップ",
-      "「万能合成マシン」- 素材合成",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "「万能合成マシン」- 素材交換"
     ],
     "ko": [
       "균형 레벨 Lv.2까지 돌파 후 기억의 영역 밈 드랍",

@@ -1,7 +1,7 @@
 {
   "id": 114011,
   "slug": "tatters-of-thought",
-  "name": { "pt-BR": "Farrapos de Pensamentos", "en": "Tatters of Thought", "ja": "思考の粉末", "ko": "생각의 가루" },
+  "name": { "pt-BR": "Farrapos de Pensamentos", "en": "Tatters of Thought", "ko": "생각의 가루" },
   "rarity": 2,
   "type": "Material",
   "subType": "CommonMonsterDrop",
@@ -26,15 +26,6 @@
       "Troca de Brasas",
       "Sintetizador Omni — Troca de Material",
       "Cálice (Dourado)"
-    ],
-    "ja": [
-      "記憶域ミームからドロップ",
-      "「階差宇宙」で敵からドロップ",
-      "「模擬宇宙」で敵からドロップ",
-      "依頼報酬",
-      "エンバー交換",
-      "「万能合成マシン」- 素材交換",
-      "疑似花萼（金）"
     ],
     "ko": [
       "기억의 영역 밈 드랍",
