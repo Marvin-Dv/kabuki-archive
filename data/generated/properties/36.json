@@ -4,8 +4,8 @@
   "name": {
     "pt-BR": "Bônus de Dano Imaginário",
     "en": "Imaginary DMG Boost",
-    "ja": "虚数属性ダメージ",
-    "ko": "허수 속성 피해 증가"
+    "zh-CN": "虚数属性伤害提高",
+    "ja": "虚数属性ダメージ"
   },
   "icon": "icon/property/IconImaginaryAddedRatio.png",
   "percent": true
