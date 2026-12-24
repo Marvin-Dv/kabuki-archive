@@ -4,8 +4,8 @@
   "name": {
     "pt-BR": "Ectostella Enigmática",
     "en": "Enigmatic Ectostella",
-    "ja": "深邃な星外物質",
-    "ko": "깊은 별의 외형질"
+    "zh-CN": "深邃的星外质",
+    "ja": "深邃な星外物質"
   },
   "rarity": 4,
   "type": "Material",
@@ -16,7 +16,7 @@
   "sources": {
     "en": ["Mission Rewards", "Level Rewards"],
     "pt-BR": ["Recompensas de Missão", "Recompensas de Nível"],
-    "ja": ["クエスト報酬", "レベルボーナス"],
-    "ko": ["임무 보상", "레벨 보상"]
+    "zh-CN": ["任务奖励", "等级奖励"],
+    "ja": ["クエスト報酬", "レベルボーナス"]
   }
 }
