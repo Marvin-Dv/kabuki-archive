@@ -1,0 +1,990 @@
+{
+  "id": 1515,
+  "slug": "astra-yao",
+  "name": { "en": "Astra Yao", "zh-CN": "耀嘉音", "ja": "アストラ・ヤオ" },
+  "rarity": 5,
+  "path": "Harmony",
+  "element": "Quantum",
+  "announcedAt": null,
+  "patchReleaseDate": null,
+  "skills": [
+    {
+      "id": 151501,
+      "type": "Basic",
+      "name": { "en": "Pirouette Pianissimo", "zh-CN": "旋足，跃动轻音", "ja": "ステップ、弾む音色" },
+      "description": {
+        "en": "Deals Quantum DMG equal to #1[i]% of Astra Yao's ATK to one designated enemy.",
+        "zh-CN": "对指定敌方单体造成等同于耀嘉音#1[i]%攻击力的量子属性伤害。",
+        "ja": "指定した敵単体にアストラ・ヤオの攻撃力#1[i]%分の量子属性ダメージを与える。"
+      },
+      "params": [[0.5], [0.6], [0.7], [0.8], [0.9], [1], [1.1], [1.2], [1.3], [1.4]],
+      "icon": "icon/skill/1515_basic_atk.png",
+      "maxLevel": 10,
+      "summary": {
+        "en": "Deals minor Quantum DMG to one designated enemy.",
+        "zh-CN": "对指定敌方单体造成少量量子属性伤害。",
+        "ja": "指定した敵単体に少量の量子属性ダメージを与える。"
+      },
+      "typeText": { "en": "Basic ATK", "zh-CN": "普攻", "ja": "通常攻撃" },
+      "targetText": { "en": "Single Target", "zh-CN": "单攻", "ja": "単体攻撃" }
+    },
+    {
+      "id": 151502,
+      "type": "Skill",
+      "name": { "en": "Shine for You in Every Hue", "zh-CN": "虹光为你闪耀", "ja": "貴方のために耀く七色の光" },
+      "description": {
+        "en": "Increases all ally targets' ATK by an amount equal to #1[i]% of Astra Yao's ATK plus #3[i], and enhances Astra Yao's Basic ATK into \"Cadenza Cascade,\" lasting for #2[i] turn(s). This duration decreases by 1 at the start of this unit's every turn.",
+        "zh-CN": "使我方全体目标攻击力提高，提高数值相当于耀嘉音攻击力的#1[i]%+#3[i]点，同时使耀嘉音普攻强化为【高歌，倾落华彩】，持续#2[i]回合，自身每回合开始时持续回合数减1。",
+        "ja": "味方全体の攻撃力がアストラ・ヤオの攻撃力#1[i]%+#3[i]アップする。同時にアストラ・ヤオの通常攻撃「ステップ、弾む音色」が「高らかな歌、降り注ぐカデンツァ」に強化され、#2[i]ターン継続。自身のターンが回ってくるたび、継続時間-1ターン。"
+      },
+      "params": [
+        [0.12, 3, 150],
+        [0.132, 3, 165],
+        [0.144, 3, 180],
+        [0.156, 3, 195],
+        [0.168, 3, 210],
+        [0.18, 3, 225],
+        [0.195, 3, 243.75],
+        [0.21, 3, 262.5],
+        [0.225, 3, 281.25],
+        [0.24, 3, 300],
+        [0.252, 3, 315],
+        [0.264, 3, 330],
+        [0.276, 3, 345],
+        [0.288, 3, 360],
+        [0.3, 3, 375]
+      ],
+      "icon": "icon/skill/1515_skill.png",
+      "maxLevel": 15,
+      "summary": {
+        "en": "Increases ATK for all ally targets, and enhances Basic ATK for Astra Yao.",
+        "zh-CN": "使我方全体目标攻击力提高，同时使耀嘉音普攻获得强化。",
+        "ja": "味方全体の攻撃力をアップさせ、同時にアストラ・ヤオの通常攻撃が強化される。"
+      },
+      "typeText": { "en": "Skill", "zh-CN": "战技", "ja": "戦闘スキル" },
+      "targetText": { "en": "Assist", "zh-CN": "辅助", "ja": "サポート" }
+    },
+    {
+      "id": 151503,
+      "type": "Ultimate",
+      "name": { "en": "Astral Encore", "zh-CN": "星夜的安可曲", "ja": "星夜のアンコール" },
+      "description": {
+        "en": "Deploys a Zone and deals Quantum DMG equal to #1[i]% of Astra Yao's ATK to all enemies. The Zone lasts for #2[i] turn(s). At the start of this unit's every turn, the Zone's duration decreases by 1. While the Zone is active, DMG taken by all enemies increases by #3[i]%. After an ally character uses a Basic ATK to attack enemies, Astra Yao deals 1 instance of Quantum Additional DMG equal to #4[i]% of her ATK to the target hit by this Basic ATK.",
+        "zh-CN": "展开结界，并对敌方全体造成等同于耀嘉音#1[i]%攻击力的量子属性伤害。结界持续#2[i]回合，自身每回合开始时结界持续回合数减1。结界持续期间，使敌方全体受到的伤害提高#3[i]%，我方角色施放普攻攻击敌方后，耀嘉音对本次普攻击中的目标造成1次等同于耀嘉音#4[i]%攻击力的量子属性附加伤害。",
+        "ja": "結界を展開し、敵全体にアストラ・ヤオの攻撃力#1[i]%分の量子属性ダメージを与える。結界は#2[i]ターン継続し、自身のターンが回ってくるたび、継続時間-1ターン。結界が展開されている間、敵全体の受けるダメージ+#3[i]%。味方キャラが敵に通常攻撃を行った後、アストラ・ヤオはその回の通常攻撃が命中したターゲットに自身の攻撃力#4[i]%分の量子属性付加ダメージを1回与える。"
+      },
+      "params": [
+        [1.6, 4, 0.16, 0.2],
+        [1.76, 4, 0.176, 0.22],
+        [1.92, 4, 0.192, 0.24],
+        [2.08, 4, 0.208, 0.26],
+        [2.24, 4, 0.224, 0.28],
+        [2.4, 4, 0.24, 0.3],
+        [2.6, 4, 0.26, 0.325],
+        [2.8, 4, 0.28, 0.35],
+        [3, 4, 0.3, 0.375],
+        [3.2, 4, 0.32, 0.4],
+        [3.36, 4, 0.336, 0.42],
+        [3.52, 4, 0.352, 0.44],
+        [3.68, 4, 0.368, 0.46],
+        [3.84, 4, 0.384, 0.48],
+        [4, 4, 0.4, 0.5]
+      ],
+      "icon": "icon/skill/1515_ultimate.png",
+      "maxLevel": 15,
+      "summary": {
+        "en": "Deploys a Zone and deals massive Quantum DMG to all enemies. While the Zone is active, increases DMG taken by all enemies. After an ally character uses a Basic ATK, Astra Yao deals minor Quantum Additional DMG to the hit target.",
+        "zh-CN": "展开结界，并对敌方全体造成大量量子属性伤害。结界持续期间，使敌方全体受到的伤害提高，我方角色施放普攻后，耀嘉音对被攻击目标造成少量量子属性附加伤害。",
+        "ja": "結界を展開し、敵全体に大量の量子属性ダメージを与える。結界が展開されている間、敵全体の受けるダメージがアップする。味方キャラが通常攻撃を発動した後、アストラ・ヤオは攻撃を受けたターゲットに少量の量子属性付加ダメージを与える。"
+      },
+      "typeText": { "en": "Ultimate", "zh-CN": "终结技", "ja": "必殺技" },
+      "targetText": { "en": "AoE", "zh-CN": "群攻", "ja": "全体攻撃" }
+    },
+    {
+      "id": 151504,
+      "type": "Talent",
+      "name": { "en": "Play the Galaxy's Message", "zh-CN": "弹奏银河的讯息", "ja": "星々の声を奏でる" },
+      "description": {
+        "en": "When an ally target attacks an enemy, Astra Yao gains 1 \"Syncopation.\" Each \"Syncopation\" increases DMG dealt by all ally targets' Basic ATK by #1[f1]%. This effect lasts for #2[i] turn(s), and its duration decreases by 1 at the start of this unit's every turn. Astra Yao can gain a maximum of #3[i] \"Syncopation.\"",
+        "zh-CN": "我方目标攻击敌方时，耀嘉音获得1个【切分音】，每个【切分音】使我方全体目标普攻造成的伤害提高#1[f1]%，该效果持续#2[i]回合，自身每回合开始时持续回合数减1。最多可获得#3[i]个【切分音】。",
+        "ja": "味方が敵を攻撃する時、アストラ・ヤオは「シンコペーション」を1獲得する。所持する「シンコペーション」1につき、味方全体の通常攻撃によるダメージ+#1[f1]%、#2[i]ターン継続。自身のターンが回ってくるたび、継続時間-1ターン。「シンコペーション」は最大#3[i]まで獲得できる。"
+      },
+      "params": [
+        [0.025, 3, 10],
+        [0.0275, 3, 10],
+        [0.03, 3, 10],
+        [0.0325, 3, 10],
+        [0.035, 3, 10],
+        [0.0375, 3, 10],
+        [0.0406, 3, 10],
+        [0.0437, 3, 10],
+        [0.0469, 3, 10],
+        [0.05, 3, 10],
+        [0.0525, 3, 10],
+        [0.055, 3, 10],
+        [0.0575, 3, 10],
+        [0.06, 3, 10],
+        [0.0625, 3, 10]
+      ],
+      "icon": "icon/skill/1515_talent.png",
+      "maxLevel": 15,
+      "summary": {
+        "en": "When an ally target attacks an enemy, Astra Yao gains \"Syncopation,\" increasing the DMG dealt by Basic ATK of all ally targets. This effect is stackable.",
+        "zh-CN": "我方目标攻击敌方时，耀嘉音获得【切分音】，使我方全体目标普攻造成的伤害提高，该效果可叠加。",
+        "ja": "味方が敵を攻撃する時、アストラ・ヤオは「シンコペーション」を獲得し、味方全体の通常攻撃によるダメージをアップさせる。この効果は累積できる。"
+      },
+      "typeText": { "en": "Talent", "zh-CN": "天赋", "ja": "天賦" },
+      "targetText": { "en": "Enhance", "zh-CN": "强化", "ja": "強化" }
+    },
+    {
+      "id": 151505,
+      "type": "Talent",
+      "name": { "en": "Zoned In on Zero", "zh-CN": "零号连线", "ja": "零号リンク" },
+      "description": {
+        "en": "When Ellen is in the team:\nAfter Astra Yao uses Ultimate, dispels Crowd Control debuffs on Ellen, then triggers \"Zoned In on Zero,\" and automatically uses 1 instance of \"Cadenza Cascade.\" After that, immediately triggers Ellen's \"Saw Teeth Trimming\" and additionally grants Ellen 1 \"Shark's Gotta Bite.\" After this \"Saw Teeth Trimming\" attack ends, triggers Ellen's \"Ice Sea Diving\" 1 more time.\nAfter Ellen uses Ultimate, dispels Crowd Control debuffs on Astra Yao, then triggers \"Zoned In on Zero\" and automatically uses 1 instance of \"Ice Sea Diving.\" After that, immediately triggers Astra Yao's \"Minuet Pianissimo\" and grants Astra Yao 1 extra turn in which she can insert the use of Ultimate.\nWhen Ellen is not in the team: After Astra Yao uses Ultimate, additionally regenerates #1[i] Energy.",
+        "zh-CN": "队伍中包含艾莲时：\n耀嘉音施放终结技后，解除艾莲的控制类负面状态，随后触发【零号连线】，自动施放1次【高歌，倾落华彩】，再立即触发艾莲的【利齿修剪法】，使艾莲额外获得1点【咬合力】。该次【利齿修剪法】的攻击结束后，再触发1次艾莲的【冰海潜游式】。\n艾莲施放终结技后，解除耀嘉音的控制类负面状态，随后触发【零号连线】，自动施放1次【冰海潜游式】，再立即触发耀嘉音的【共舞，跃动轻音】，随后使耀嘉音获得1个可插入施放终结技的额外回合。\n队伍中不包含艾莲时：耀嘉音施放终结技后额外恢复#1[i]点能量。",
+        "ja": "パーティにエレンがいる場合、\nアストラ・ヤオは必殺技を発動した後、エレンに付与されている行動制限系デバフを解除し、「零号リンク」を発動して、自動で「高らかな歌、降り注ぐカデンツァ」を1回発動する。その後、即座にエレンの「鋭牙剪定法」を発動させ、エレンに「BITE！」を追加で1獲得させる。この回の「鋭牙剪定法」の攻撃が終了した後、エレンの「極海潜水式」をさらに1回発動させる。\nエレンは必殺技を発動した後、アストラ・ヤオに付与されている行動制限系デバフを解除し、「零号リンク」を発動して、自動で「極海潜水式」を1回発動する。その後、即座にアストラ・ヤオの「ダンス、弾む音色」を発動させ、アストラ・ヤオに追加ターンを1ターン獲得させる。この追加ターンには、必殺技を割り込ませることができる。\nパーティにエレンがいない場合、アストラ・ヤオは必殺技を発動した後、追加でEPを#1[i]回復する。"
+      },
+      "params": [[40], [40], [40], [40], [40], [40], [40], [40], [40], [40], [40], [40], [40], [40], [40]],
+      "icon": "icon/skill/1515_talent.png",
+      "maxLevel": 15,
+      "summary": {
+        "en": "When Ellen is in the team, after either character uses their Ultimate, triggers \"Zoned In on Zero\": Uses one instance of Enhanced Basic ATK, after which the other character will immediately trigger one special instance of their Basic ATK.\nAfter the \"Zoned In on Zero\" triggered by Astra Yao ends, Ellen gains \"Shark's Gotta Bite\" and additionally triggers Enhanced Basic ATK. After the \"Zoned In on Zero\" triggered by Ellen ends, Astra Yao gains 1 extra turn.\nWhen Ellen is not in the team, after using Ultimate, additionally regenerates Energy.",
+        "zh-CN": "队伍中包含艾莲时，任一方施放终结技后，触发【零号连线】：施放一次强化普攻，随后对方会立即触发一次特殊普攻。\n耀嘉音触发的【零号连线】结束后，艾莲获得【咬合力】并额外触发强化普攻。艾莲触发的【零号连线】结束后，耀嘉音获得1个额外回合。\n队伍中不包含艾莲时，施放终结技后额外恢复能量。",
+        "ja": "パーティにエレンがいる場合、どちらか一方が必殺技を発動した後、「零号リンク」を発動する。\n「零号リンク」：強化通常攻撃を1回行い、その後もう片方が即座に特殊な通常攻撃を1回発動する。\nアストラ・ヤオが発動した「零号リンク」終了後、エレンは「BITE！」を獲得し、さらに強化通常攻撃を発動する。エレンが発動した「零号リンク」終了後、アストラ・ヤオは追加ターンを1ターン獲得する。\nパーティにエレンがいない場合、必殺技発動後に追加でEPを回復する。"
+      },
+      "typeText": { "en": "Talent", "zh-CN": "天赋", "ja": "天賦" },
+      "targetText": { "en": "Enhance", "zh-CN": "强化", "ja": "強化" }
+    },
+    {
+      "id": 151506,
+      "type": "Other",
+      "name": { "en": "Attack", "zh-CN": "攻击", "ja": "攻撃" },
+      "description": {
+        "en": "Attacks an enemy, and after entering combat, reduces the enemy target's Toughness of the corresponding Type.",
+        "zh-CN": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+        "ja": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。"
+      },
+      "icon": "icon/skill/1515_basic_atk.png",
+      "maxLevel": 1,
+      "summary": {
+        "en": "Attacks an enemy, and after entering combat, reduces the enemy target's Toughness of the corresponding Type.",
+        "zh-CN": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+        "ja": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。"
+      }
+    },
+    {
+      "id": 151507,
+      "type": "Technique",
+      "name": { "en": "An Overture in Reverie", "zh-CN": "游梦序曲", "ja": "夢巡りのプレリュード" },
+      "description": {
+        "en": "After using Technique, automatically triggers Skill 1 time at the start of the next battle. This trigger does not consume Skill Points.",
+        "zh-CN": "使用秘技后，使下一次战斗开始时自动触发1次战技，此次触发不消耗战技点。",
+        "ja": "秘技を使用した後、次の戦闘開始時に自動で戦闘スキルを1回発動する。この発動ではSPを消費しない。"
+      },
+      "params": [[20]],
+      "icon": "icon/skill/1515_technique.png",
+      "maxLevel": 1,
+      "summary": {
+        "en": "After using Technique, automatically triggers Skill 1 time without consuming Skill Points at the start of the next battle.",
+        "zh-CN": "使用秘技后，下一次战斗开始时自动触发1次不消耗战技点的战技。",
+        "ja": "秘技を使用した後、次の戦闘開始時に自動でSPを消費しない戦闘スキルを1回発動する。"
+      },
+      "typeText": { "en": "Technique", "zh-CN": "秘技", "ja": "秘技" },
+      "targetText": { "en": "Assist", "zh-CN": "辅助", "ja": "サポート" }
+    },
+    {
+      "id": 151508,
+      "type": "Basic",
+      "name": { "en": "Cadenza Cascade", "zh-CN": "高歌，倾落华彩", "ja": "高らかな歌、降り注ぐカデンツァ" },
+      "description": {
+        "en": "Deals Quantum DMG equal to #1[i]% of Astra Yao's ATK to all enemies.",
+        "zh-CN": "对敌方全体造成等同于耀嘉音#1[i]%攻击力的量子属性伤害。",
+        "ja": "敵全体にアストラ・ヤオの攻撃力#1[i]%分の量子属性ダメージを与える。"
+      },
+      "params": [[0.8], [0.96], [1.12], [1.28], [1.44], [1.6], [1.76], [1.92], [2.08], [2.24]],
+      "icon": "icon/skill/1515_basic_atk2.png",
+      "maxLevel": 10,
+      "summary": {
+        "en": "Deals Quantum DMG to all enemies.",
+        "zh-CN": "对敌方全体造成量子属性伤害。",
+        "ja": "敵全体に量子属性ダメージを与える。"
+      },
+      "typeText": { "en": "Basic ATK", "zh-CN": "普攻", "ja": "通常攻撃" },
+      "targetText": { "en": "AoE", "zh-CN": "群攻", "ja": "全体攻撃" }
+    },
+    {
+      "id": 151510,
+      "type": "Basic",
+      "name": { "en": "Cadenza Cascade", "zh-CN": "高歌，倾落华彩", "ja": "高らかな歌、降り注ぐカデンツァ" },
+      "icon": "icon/skill/1515_basic_atk.png",
+      "maxLevel": 10,
+      "typeText": { "en": "Basic ATK", "zh-CN": "普攻", "ja": "通常攻撃" },
+      "targetText": { "en": "AoE", "zh-CN": "群攻", "ja": "全体攻撃" }
+    },
+    {
+      "id": 151512,
+      "type": "Basic",
+      "name": { "en": "Minuet Pianissimo", "zh-CN": "共舞，跃动轻音", "ja": "ダンス、弾む音色" },
+      "description": {
+        "en": "Deals Quantum DMG equal to #1[i]% of Astra Yao's ATK to one designated enemy, and Quantum DMG equal to #2[i]% of Astra Yao's ATK to adjacent targets.",
+        "zh-CN": "对指定敌方单体造成等同于耀嘉音#1[i]%攻击力的量子属性伤害，对相邻目标造成等同于耀嘉音#2[i]%攻击力的量子属性伤害。",
+        "ja": "指定した敵単体にアストラ・ヤオの攻撃力#1[i]%分の量子属性ダメージを与え、隣接するターゲットにアストラ・ヤオの攻撃力#2[i]%分の量子属性ダメージを与える。"
+      },
+      "params": [
+        [0.9, 0.45],
+        [1.08, 0.54],
+        [1.26, 0.63],
+        [1.44, 0.72],
+        [1.62, 0.81],
+        [1.8, 0.9],
+        [1.98, 0.99],
+        [2.16, 1.08],
+        [2.34, 1.17],
+        [2.52, 1.26]
+      ],
+      "icon": "icon/skill/1515_basic_atk.png",
+      "maxLevel": 10,
+      "summary": {
+        "en": "Deals Quantum DMG to one designated enemy and minor Quantum DMG to its adjacent targets.",
+        "zh-CN": "对指定敌方单体造成量子属性伤害，对相邻目标造成少量量子属性伤害。",
+        "ja": "指定した敵単体に量子属性ダメージを与え、隣接する敵に少量の量子属性ダメージを与える。"
+      },
+      "typeText": { "en": "Basic ATK", "zh-CN": "普攻", "ja": "通常攻撃" },
+      "targetText": { "en": "Blast", "zh-CN": "扩散", "ja": "拡散攻撃" }
+    }
+  ],
+  "eidolons": [
+    {
+      "rank": 1,
+      "name": {
+        "en": "Her Drumbeat Moves the Stars",
+        "zh-CN": "用鼓点，让群星律动",
+        "ja": "{RUBY_B#ほしぼし}星々{RUBY_E#}を{RUBY_B#こどう}鼓動{RUBY_E#}させる\nビート"
+      },
+      "description": {
+        "en": "While the Zone is active, after an ally character uses an attack that deals Basic ATK DMG, they additionally deal 1 instance of True DMG equal to 24% of this attack's total DMG to the hit target with the highest current HP. The Energy regeneration effect of the Trace \"Filigree Aria\" increases to 20.",
+        "zh-CN": "结界持续期间，我方角色施放造成普攻伤害的攻击后，对命中目标中当前生命值最高的目标额外造成1次等同于本次攻击总伤害值24%的真实伤害。行迹【鎏金乐章】的能量恢复效果提高至20点。",
+        "ja": "結界が展開されている間、味方キャラが通常攻撃ダメージを与える攻撃を行った後、命中したターゲットのうち、残りHPが最も高い敵に、その回の攻撃で与えたダメージ合計値24%分の確定ダメージを追加で1回与える。追加能力「黄金の楽章」で回復するEPが20までアップする。"
+      },
+      "icon": "icon/skill/1515_rank1.png",
+      "materials": [{ "id": 11515, "num": 1 }],
+      "levelUpSkills": []
+    },
+    {
+      "rank": 2,
+      "name": {
+        "en": "The Sun Sets in Her Eyes",
+        "zh-CN": "夕阳落入她眼眸",
+        "ja": "{RUBY_B#ゆうひ}夕陽{RUBY_E#}を{RUBY_B#と}溶{RUBY_E#}かした{RUBY_B#ひとみ}瞳{RUBY_E#}"
+      },
+      "description": {
+        "en": "Skill additionally increases all ally targets' ATK by an amount equal to 12% of Astra Yao's ATK. Each \"Syncopation\" additionally increases all ally targets' CRIT DMG by 4%, up to a max increase of 40%.",
+        "zh-CN": "战技使我方全体目标的攻击力额外提高，提高数值等同于耀嘉音攻击力的12%。每个【切分音】额外使我方全体目标暴击伤害提高4%，最多提高40%。",
+        "ja": "戦闘スキルは追加で味方全体の攻撃力をアストラ・ヤオの攻撃力の12%分アップさせる。「シンコペーション」1につき、味方全体の会心ダメージが追加で+4%、最大で+40%。"
+      },
+      "icon": "icon/skill/1515_rank2.png",
+      "materials": [{ "id": 11515, "num": 1 }],
+      "levelUpSkills": []
+    },
+    {
+      "rank": 3,
+      "name": {
+        "en": "Shh, the Wind Has Ears",
+        "zh-CN": "嘘~不要告诉风儿",
+        "ja": "しーっ…{RUBY_B#かぜ}風{RUBY_E#}には\nナイショね"
+      },
+      "description": {
+        "en": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+        "zh-CN": "战技等级+2，最多不超过15级；天赋等级+2，最多不超过15级。",
+        "ja": "戦闘スキルのLv.+2、最大Lv.15まで。天賦のLv.+2、最大Lv.15まで。"
+      },
+      "icon": "icon/skill/1515_skill.png",
+      "materials": [{ "id": 11515, "num": 1 }],
+      "levelUpSkills": [{ "id": 151502, "num": 2 }, { "id": 151504, "num": 2 }, { "id": 151505, "num": 2 }]
+    },
+    {
+      "rank": 4,
+      "name": {
+        "en": "Toasted Alone on Both Sides",
+        "zh-CN": "一人的日子两面微糊",
+        "ja": "ひとりの{RUBY_B#ひび}日々{RUBY_E#}、\n{RUBY_B#りょうめん}両面{RUBY_E#}ちょい{RUBY_B#こ}焦{RUBY_E#}げ"
+      },
+      "description": {
+        "en": "The DMG multiplier of \"Cadenza Cascade\" increases by 60% of the original multiplier, and the DMG multiplier of the Ultimate increases by 100% of the original multiplier.",
+        "zh-CN": "【高歌，倾落华彩】的伤害倍率提高原倍率的60%，终结技的伤害倍率提高原倍率的100%。",
+        "ja": "「高らかな歌、降り注ぐカデンツァ」のダメージ倍率が本来のダメージ倍率の60%分アップし、必殺技のダメージ倍率が本来のダメージ倍率の100%分アップする。"
+      },
+      "icon": "icon/skill/1515_rank4.png",
+      "materials": [{ "id": 11515, "num": 1 }],
+      "levelUpSkills": []
+    },
+    {
+      "rank": 5,
+      "name": {
+        "en": "The Stylus Scripts Her Soul",
+        "zh-CN": "刻录灵魂的唱针",
+        "ja": "{RUBY_B#たましい}魂{RUBY_E#}を{RUBY_B#きざ}刻{RUBY_E#}むレコード{RUBY_B#ばり}針{RUBY_E#}"
+      },
+      "description": {
+        "en": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+        "zh-CN": "终结技等级+2，最多不超过15级；普攻等级+1，最多不超过10级。",
+        "ja": "必殺技のLv.+2、最大Lv.15まで。通常攻撃のLv.+1、最大Lv.10まで。"
+      },
+      "icon": "icon/skill/1515_ultimate.png",
+      "materials": [{ "id": 11515, "num": 1 }],
+      "levelUpSkills": [
+        { "id": 151503, "num": 2 },
+        { "id": 151501, "num": 1 },
+        { "id": 151508, "num": 1 },
+        { "id": 151510, "num": 1 },
+        { "id": 151512, "num": 1 }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": {
+        "en": "Until the Footlights Flare",
+        "zh-CN": "直到舞台亮灯",
+        "ja": "ステージの{RUBY_B#あ}明{RUBY_E#}かりが\n{RUBY_B#とも}灯{RUBY_E#}るまで"
+      },
+      "description": {
+        "en": "While the Zone is active, all ally targets' All-Type RES PEN increases by 20%. After Astra Yao uses Ultimate, regenerates a fixed amount of 240 Energy. This effect can be triggered again after every 4 instance(s) of Ultimate used. When combat starts, Astra Yao gains 10 \"Syncopation.\"",
+        "zh-CN": "结界持续期间，我方全体目标全属性抗性穿透提高20%。耀嘉音施放终结技后固定恢复240点能量，每施放4次终结技后可再次触发该效果。战斗开始时，耀嘉音获得10个【切分音】。",
+        "ja": "結界が展開されている間、味方全体の全属性耐性貫通+20%。アストラ・ヤオが必殺技を発動した後、EPを固定で240回復する。この効果は、必殺技を4回発動するたびに再度発動できる。戦闘開始時、アストラ・ヤオは「シンコペーション」を10獲得する。"
+      },
+      "icon": "icon/skill/1515_rank6.png",
+      "materials": [{ "id": 11515, "num": 1 }],
+      "levelUpSkills": []
+    }
+  ],
+  "maxEnergy": 240,
+  "stats": [
+    {
+      "hp": { "base": 168.96, "step": 8.448 },
+      "atk": { "base": 89.76, "step": 4.488 },
+      "def": { "base": 62.7, "step": 3.135 },
+      "spd": { "base": 99, "step": 0 },
+      "taunt": { "base": 100, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 236.544, "step": 8.448 },
+      "atk": { "base": 125.664, "step": 4.488 },
+      "def": { "base": 87.78, "step": 3.135 },
+      "spd": { "base": 99, "step": 0 },
+      "taunt": { "base": 100, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 304.128, "step": 8.448 },
+      "atk": { "base": 161.568, "step": 4.488 },
+      "def": { "base": 112.86, "step": 3.135 },
+      "spd": { "base": 99, "step": 0 },
+      "taunt": { "base": 100, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 371.712, "step": 8.448 },
+      "atk": { "base": 197.472, "step": 4.488 },
+      "def": { "base": 137.94, "step": 3.135 },
+      "spd": { "base": 99, "step": 0 },
+      "taunt": { "base": 100, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 439.296, "step": 8.448 },
+      "atk": { "base": 233.376, "step": 4.488 },
+      "def": { "base": 163.02, "step": 3.135 },
+      "spd": { "base": 99, "step": 0 },
+      "taunt": { "base": 100, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 506.88, "step": 8.448 },
+      "atk": { "base": 269.28, "step": 4.488 },
+      "def": { "base": 188.1, "step": 3.135 },
+      "spd": { "base": 99, "step": 0 },
+      "taunt": { "base": 100, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 574.464, "step": 8.448 },
+      "atk": { "base": 305.184, "step": 4.488 },
+      "def": { "base": 213.18, "step": 3.135 },
+      "spd": { "base": 99, "step": 0 },
+      "taunt": { "base": 100, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    }
+  ],
+  "ascension": [
+    [{ "id": 2, "num": 4000 }, { "id": 111001, "num": 5 }],
+    [{ "id": 2, "num": 8000 }, { "id": 111001, "num": 10 }],
+    [{ "id": 2, "num": 16000 }, { "id": 111002, "num": 6 }, { "id": 110443, "num": 3 }],
+    [{ "id": 2, "num": 40000 }, { "id": 111002, "num": 9 }, { "id": 110443, "num": 7 }],
+    [{ "id": 2, "num": 80000 }, { "id": 111003, "num": 6 }, { "id": 110443, "num": 20 }],
+    [{ "id": 2, "num": 160000 }, { "id": 111003, "num": 9 }, { "id": 110443, "num": 35 }]
+  ],
+  "traces": [
+    {
+      "id": 1515001,
+      "anchor": "Point01",
+      "icon": "icon/skill/1515_basic_atk.png",
+      "maxLevel": 6,
+      "prerequisites": [],
+      "skillIds": [151501, 151508, 151510, 151512],
+      "levels": [
+        { "promotion": 0, "level": 0, "properties": [], "materials": [] },
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110161, "num": 3 }, { "id": 111001, "num": 6 }]
+        },
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110162, "num": 3 }, { "id": 111002, "num": 3 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 20000 }, { "id": 110162, "num": 5 }, { "id": 111002, "num": 4 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110163, "num": 3 }, { "id": 111003, "num": 3 }]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 160000 }, { "id": 110163, "num": 8 }, { "id": 111003, "num": 4 }]
+        }
+      ]
+    },
+    {
+      "id": 1515002,
+      "anchor": "Point02",
+      "icon": "icon/skill/1515_skill.png",
+      "maxLevel": 10,
+      "prerequisites": [],
+      "skillIds": [151502],
+      "levels": [
+        { "promotion": 0, "level": 0, "properties": [], "materials": [] },
+        {
+          "promotion": 1,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 2500 }, { "id": 111001, "num": 3 }]
+        },
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110161, "num": 3 }, { "id": 111001, "num": 6 }]
+        },
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110162, "num": 3 }, { "id": 111002, "num": 3 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 20000 }, { "id": 110162, "num": 5 }, { "id": 111002, "num": 4 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 30000 }, { "id": 110162, "num": 7 }, { "id": 111002, "num": 6 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110163, "num": 3 }, { "id": 111003, "num": 3 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 80000 },
+            { "id": 110163, "num": 5 },
+            { "id": 110502, "num": 1 },
+            { "id": 111003, "num": 4 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 160000 },
+            { "id": 110163, "num": 8 },
+            { "id": 241, "num": 1 },
+            { "id": 110502, "num": 1 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 300000 },
+            { "id": 110163, "num": 14 },
+            { "id": 241, "num": 1 },
+            { "id": 110502, "num": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1515003,
+      "anchor": "Point03",
+      "icon": "icon/skill/1515_ultimate.png",
+      "maxLevel": 10,
+      "prerequisites": [],
+      "skillIds": [151503],
+      "levels": [
+        { "promotion": 0, "level": 0, "properties": [], "materials": [] },
+        {
+          "promotion": 1,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 2500 }, { "id": 111001, "num": 3 }]
+        },
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110161, "num": 3 }, { "id": 111001, "num": 6 }]
+        },
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110162, "num": 3 }, { "id": 111002, "num": 3 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 20000 }, { "id": 110162, "num": 5 }, { "id": 111002, "num": 4 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 30000 }, { "id": 110162, "num": 7 }, { "id": 111002, "num": 6 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110163, "num": 3 }, { "id": 111003, "num": 3 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 80000 },
+            { "id": 110163, "num": 5 },
+            { "id": 110502, "num": 1 },
+            { "id": 111003, "num": 4 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 160000 },
+            { "id": 110163, "num": 8 },
+            { "id": 241, "num": 1 },
+            { "id": 110502, "num": 1 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 300000 },
+            { "id": 110163, "num": 14 },
+            { "id": 241, "num": 1 },
+            { "id": 110502, "num": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1515004,
+      "anchor": "Point04",
+      "icon": "icon/skill/1515_talent.png",
+      "maxLevel": 10,
+      "prerequisites": [],
+      "skillIds": [151504, 151505],
+      "levels": [
+        { "promotion": 0, "level": 0, "properties": [], "materials": [] },
+        {
+          "promotion": 1,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 2500 }, { "id": 111001, "num": 3 }]
+        },
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110161, "num": 3 }, { "id": 111001, "num": 6 }]
+        },
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110162, "num": 3 }, { "id": 111002, "num": 3 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 20000 }, { "id": 110162, "num": 5 }, { "id": 111002, "num": 4 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 30000 }, { "id": 110162, "num": 7 }, { "id": 111002, "num": 6 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110163, "num": 3 }, { "id": 111003, "num": 3 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 80000 },
+            { "id": 110163, "num": 5 },
+            { "id": 110502, "num": 1 },
+            { "id": 111003, "num": 4 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 160000 },
+            { "id": 110163, "num": 8 },
+            { "id": 241, "num": 1 },
+            { "id": 110502, "num": 1 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 300000 },
+            { "id": 110163, "num": 14 },
+            { "id": 241, "num": 1 },
+            { "id": 110502, "num": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1515007,
+      "anchor": "Point05",
+      "icon": "icon/skill/1515_technique.png",
+      "maxLevel": 1,
+      "prerequisites": [],
+      "skillIds": [151507],
+      "levels": [{ "promotion": 0, "level": 0, "properties": [], "materials": [] }]
+    },
+    {
+      "id": 1515101,
+      "anchor": "Point06",
+      "name": {
+        "en": "Fantasia Scale",
+        "zh-CN": "幻想音阶",
+        "ja": "{RUBY_B#ゆめ}夢{RUBY_E#}のような{RUBY_B#おんかい}音階{RUBY_E#}"
+      },
+      "description": {
+        "en": "Increases CRIT Rate by #1[i]%. When Astra Yao's ATK exceeds #2[i], for every #3[i] ATK beyond that threshold, increases this unit's CRIT DMG by #4[i]%, up to a max increase of #5[i]%.",
+        "zh-CN": "暴击率提高#1[i]%。耀嘉音的攻击力大于#2[i]时，每超过#3[i]点攻击力可使自身暴击伤害提高#4[i]%，最多提高#5[i]%。",
+        "ja": "会心率+#1[i]%。アストラ・ヤオの攻撃力が#2[i]を超えた時、超過した攻撃力#3[i]につき、自身の会心ダメージ+#4[i]%、最大で+#5[i]%。"
+      },
+      "params": [[0.5, 2000, 200, 0.2, 2]],
+      "icon": "icon/skill/1515_skilltree1.png",
+      "maxLevel": 1,
+      "prerequisites": [],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110161, "num": 3 }, { "id": 110502, "num": 1 }]
+        }
+      ]
+    },
+    {
+      "id": 1515102,
+      "anchor": "Point07",
+      "name": {
+        "en": "Filigree Aria",
+        "zh-CN": "鎏金乐章",
+        "ja": "{RUBY_B#おうごん}黄金{RUBY_E#}の{RUBY_B#がくしょう}楽章{RUBY_E#}"
+      },
+      "description": {
+        "en": "When using \"Cadenza Cascade,\" additionally regenerates #1[i] Energy.",
+        "zh-CN": "施放【高歌，倾落华彩】时额外恢复#1[i]点能量。",
+        "ja": "「高らかな歌、降り注ぐカデンツァ」を発動する時、追加でEPを#1[i]回復する。"
+      },
+      "params": [[10]],
+      "icon": "icon/skill/1515_skilltree2.png",
+      "maxLevel": 1,
+      "prerequisites": [],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 20000 },
+            { "id": 110162, "num": 5 },
+            { "id": 241, "num": 1 },
+            { "id": 110502, "num": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1515103,
+      "anchor": "Point08",
+      "name": { "en": "Nevernight Tour", "zh-CN": "不夜巡演", "ja": "{RUBY_B#ねむ}眠{RUBY_E#}らぬツアー" },
+      "description": {
+        "en": "When an ally target uses Basic ATK, Astra Yao additionally gains #2[i] \"Syncopation.\" While holding \"Syncopation,\" increases DMG dealt by all ally targets by #1[i]%.",
+        "zh-CN": "我方目标施放普攻时，耀嘉音额外获得#2[i]个【切分音】，拥有【切分音】时，我方全体目标造成的伤害提高#1[i]%。",
+        "ja": "味方が通常攻撃を発動する時、アストラ・ヤオは「シンコペーション」を追加で#2[i]獲得する。「シンコペーション」を持つ時、味方全体の与ダメージ+#1[i]%。"
+      },
+      "params": [[0.4, 1]],
+      "icon": "icon/skill/1515_skilltree3.png",
+      "maxLevel": 1,
+      "prerequisites": [],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 160000 },
+            { "id": 110163, "num": 8 },
+            { "id": 241, "num": 1 },
+            { "id": 110502, "num": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1515201,
+      "anchor": "Point09",
+      "name": { "en": "DMG Boost: Quantum", "zh-CN": "伤害强化•量子", "ja": "ダメージ強化・量子" },
+      "icon": "icon/property/IconQuantumAddedRatio.png",
+      "maxLevel": 1,
+      "prerequisites": [],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 0,
+          "level": 1,
+          "properties": [{ "type": "QuantumAddedRatio", "value": 0.032 }],
+          "materials": [{ "id": 2, "num": 2500 }, { "id": 111001, "num": 2 }]
+        }
+      ]
+    },
+    {
+      "id": 1515202,
+      "anchor": "Point10",
+      "name": { "en": "ATK Boost", "zh-CN": "攻击强化", "ja": "攻撃強化" },
+      "icon": "icon/property/IconAttack.png",
+      "maxLevel": 1,
+      "prerequisites": [1515101],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [{ "type": "AttackAddedRatio", "value": 0.04 }],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110161, "num": 3 }, { "id": 111001, "num": 6 }]
+        }
+      ]
+    },
+    {
+      "id": 1515203,
+      "anchor": "Point11",
+      "name": { "en": "DMG Boost: Quantum", "zh-CN": "伤害强化•量子", "ja": "ダメージ強化・量子" },
+      "icon": "icon/property/IconQuantumAddedRatio.png",
+      "maxLevel": 1,
+      "prerequisites": [1515202],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [{ "type": "QuantumAddedRatio", "value": 0.032 }],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110162, "num": 3 }, { "id": 111002, "num": 3 }]
+        }
+      ]
+    },
+    {
+      "id": 1515204,
+      "anchor": "Point12",
+      "name": { "en": "SPD Boost", "zh-CN": "速度强化", "ja": "速度強化" },
+      "icon": "icon/property/IconSpeed.png",
+      "maxLevel": 1,
+      "prerequisites": [1515201],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [{ "type": "SpeedDelta", "value": 2 }],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110162, "num": 3 }, { "id": 111002, "num": 3 }]
+        }
+      ]
+    },
+    {
+      "id": 1515205,
+      "anchor": "Point13",
+      "name": { "en": "DMG Boost: Quantum", "zh-CN": "伤害强化•量子", "ja": "ダメージ強化・量子" },
+      "icon": "icon/property/IconQuantumAddedRatio.png",
+      "maxLevel": 1,
+      "prerequisites": [1515102],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [{ "type": "QuantumAddedRatio", "value": 0.048 }],
+          "materials": [{ "id": 2, "num": 20000 }, { "id": 110162, "num": 5 }, { "id": 111002, "num": 4 }]
+        }
+      ]
+    },
+    {
+      "id": 1515206,
+      "anchor": "Point14",
+      "name": { "en": "ATK Boost", "zh-CN": "攻击强化", "ja": "攻撃強化" },
+      "icon": "icon/property/IconAttack.png",
+      "maxLevel": 1,
+      "prerequisites": [1515205],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [{ "type": "AttackAddedRatio", "value": 0.06 }],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110163, "num": 3 }, { "id": 111003, "num": 3 }]
+        }
+      ]
+    },
+    {
+      "id": 1515207,
+      "anchor": "Point15",
+      "name": { "en": "DMG Boost: Quantum", "zh-CN": "伤害强化•量子", "ja": "ダメージ強化・量子" },
+      "icon": "icon/property/IconQuantumAddedRatio.png",
+      "maxLevel": 1,
+      "prerequisites": [1515201],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [{ "type": "QuantumAddedRatio", "value": 0.048 }],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110163, "num": 3 }, { "id": 111003, "num": 3 }]
+        }
+      ]
+    },
+    {
+      "id": 1515208,
+      "anchor": "Point16",
+      "name": { "en": "SPD Boost", "zh-CN": "速度强化", "ja": "速度強化" },
+      "icon": "icon/property/IconSpeed.png",
+      "maxLevel": 1,
+      "prerequisites": [1515103],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [{ "type": "SpeedDelta", "value": 3 }],
+          "materials": [{ "id": 2, "num": 160000 }, { "id": 110163, "num": 8 }, { "id": 111003, "num": 8 }]
+        }
+      ]
+    },
+    {
+      "id": 1515209,
+      "anchor": "Point17",
+      "name": { "en": "ATK Boost", "zh-CN": "攻击强化", "ja": "攻撃強化" },
+      "icon": "icon/property/IconAttack.png",
+      "maxLevel": 1,
+      "prerequisites": [1515208],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 0,
+          "level": 75,
+          "properties": [{ "type": "AttackAddedRatio", "value": 0.08 }],
+          "materials": [{ "id": 2, "num": 160000 }, { "id": 110163, "num": 8 }, { "id": 111003, "num": 8 }]
+        }
+      ]
+    },
+    {
+      "id": 1515210,
+      "anchor": "Point18",
+      "name": { "en": "DMG Boost: Quantum", "zh-CN": "伤害强化•量子", "ja": "ダメージ強化・量子" },
+      "icon": "icon/property/IconQuantumAddedRatio.png",
+      "maxLevel": 1,
+      "prerequisites": [1515208],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 0,
+          "level": 80,
+          "properties": [{ "type": "QuantumAddedRatio", "value": 0.064 }],
+          "materials": [{ "id": 2, "num": 160000 }, { "id": 110163, "num": 8 }, { "id": 111003, "num": 8 }]
+        }
+      ]
+    }
+  ],
+  "materialIds": [2, 241, 11515, 110161, 110162, 110163, 110443, 110502, 111001, 111002, 111003],
+  "images": {
+    "icon": "icon/character/1515.png",
+    "preview": "image/character_preview/1515.png",
+    "portrait": "image/character_portrait/1515.png"
+  }
+}

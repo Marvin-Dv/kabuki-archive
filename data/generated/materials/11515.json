@@ -1,0 +1,11 @@
+{
+  "id": 11515,
+  "slug": "astra-yaos-eidolon",
+  "name": { "en": "Astra Yao's Eidolon", "zh-CN": "【耀嘉音】的星魂", "ja": "「アストラ・ヤオ」の星魂" },
+  "rarity": 5,
+  "type": "Material",
+  "subType": "Eidolon",
+  "announcedAt": null,
+  "patchReleaseDate": null,
+  "icon": "icon/item/11003.png"
+}

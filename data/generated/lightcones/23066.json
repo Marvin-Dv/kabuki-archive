@@ -1,0 +1,86 @@
+{
+  "id": 23066,
+  "slug": "no-shifts-on-rainy-days",
+  "name": { "en": "No Shifts on Rainy Days", "zh-CN": "雨天请勿排班", "ja": "雨の日はシフトに入れないで" },
+  "rarity": 5,
+  "path": "Destruction",
+  "announcedAt": null,
+  "patchReleaseDate": null,
+  "description": {
+    "en": "\"I told you... rainy days are for staying home and resting.\"\nThe young girl yawned, surveying today's haul as rainwater trickled down her blade.\nShe opened her notifications, and a string of chimes popped out of the screen like raindrops.\n\"Did you get the thing?\"\n\"Your mission is complete. Thank you for choosing Victoria Housekeeping Co.\" She rubbed her eyes lazily.\n\"Ellen, mind your manners while on the clock.\"\n\"this again...\" She typed it out, then grumbled and deleted it. \"got it boss.\"\n\"Nom Nom Shark, usual spot? My treat, boba teamilk OvO\"\n\"working ot b there soon\" the young lady's fingers flew across the screen, \"oh and full sugar.\"\nShe walked along the eaves, humming a tune as she went.\nToday's work is done. Today's happiness is on the road.",
+    "zh-CN": "「早说过了…下雨天就该好好在家休息。」\n少女打着哈欠，望着今日的战果，雨水顺着她的刀刃淌下。\n她打开消息提示，一连串铃声像雨点跃出屏幕。\n「东西拿到了吗？」\n「您的任务已完成，感谢选择维多利亚家政。」她懒懒地揉了揉眼睛。\n「艾莲，工作时间要保持仪态。」\n「总是这话…」她打出这句，又嘟囔着删掉了，「知道啦老大。」\n「圆鲨鲨，老地方来吗，请你喝珍珠茶奶哦OvO」\n「加班呢，马上来，」少女手指如飞，「对了，要全糖的。」\n她沿着屋檐，一边走路，一边哼着歌。\n今日份的工作已完成，今日份的快乐正在路上。",
+    "ja": "「だから言ったじゃん…雨の日は家で大人しくしてなって」\n少女はあくび交じりに今日の戦果を見下ろす。雨水が彼女の刃をつたって落ちていった。\nメッセージの通知を開くと、着信音が雨粒のようにとめどなくスクリーンから弾け出す。\n「品は？手に入ったか？」\n「ご依頼の任務は完了しました。ヴィクトリア家政をご指名いただき、ありがとうございました」。彼女は気だるげに目をこすった。\n「エレン、勤務中のマナーはわかっていますね？」\n「はいはい……」と打ちかけて、文句をこぼしつつ文字を消した。「わかってるよ、ボス」\n「おシャメ、いつもんとこ来ない？タピオカティーミルクおごったげるからOvO」\n「いま残業中。でもすぐ行く」少女の指が画面の上を軽快に滑る。「あ、甘さMAXでお願い」\n店々の軒下をつたって歩く彼女は、いつしかご機嫌な鼻歌をこぼしていた。\n今日のお仕事はこれでおしまい。今日の幸せはもうすぐそこだ。"
+  },
+  "skill": {
+    "name": { "en": "Slack Off", "zh-CN": "摸鱼", "ja": "サボり" },
+    "description": {
+      "en": "Increases the wearer's CRIT DMG by #1[i]% and Energy Regeneration Rate by #5[i]%. When the wearer uses Basic ATK, they gain \"Snack,\" lasting for 2 turns. While \"Snack\" is active, the wearer's ATK increases by #2[i]%. When combat starts or when the wearer uses their Ultimate, they gain \"Iced Drink,\" lasting for 3 turns. While \"Iced Drink\" is active, Basic ATK DMG and Ultimate DMG dealt by the wearer ignores #3[i]% of the target's DEF. When the wearer has both \"Snack\" and \"Iced Drink\" simultaneously, they additionally gain \"Good Mood,\" and Basic ATK DMG and Ultimate DMG dealt additionally ignores #4[i]% of the target's DEF.",
+      "zh-CN": "使装备者的暴击伤害提高#1[i]%，能量恢复效率提高#5[i]%。装备者施放普攻时，获得【零食】，持续 2 回合。持有【零食】时，装备者的攻击力提高#2[i]%。装备者战斗开始时或施放终结技时，获得【冰饮】，持续 3 回合。持有【冰饮】时，装备者造成的普攻和终结技伤害无视目标#3[i]%的防御力。同时持有【零食】和【冰饮】时，额外获得【好心情】，造成的普攻和终结技伤害额外无视目标#4[i]%的防御力。",
+      "ja": "装備キャラの会心ダメージ+#1[i]%、EP回復効率+#5[i]%。装備キャラは通常攻撃を発動する時、「スナック」を獲得する。「スナック」は2ターン継続。「スナック」を持つ時、装備キャラの攻撃力+#2[i]%。装備キャラは戦闘開始時または必殺技を発動する時、「ドリンク」を獲得する。「ドリンク」は3ターン継続。「ドリンク」を持つ時、装備キャラが与える通常攻撃ダメージと必殺技ダメージはターゲットの防御力を#3[i]%無視する。「スナック」と「ドリンク」を同時に持つ時、追加で「ご機嫌」を獲得し、与える通常攻撃ダメージと必殺技ダメージはターゲットの防御力を追加で#4[i]%無視する。"
+    },
+    "params": [
+      [0.24, 0.2, 0.12, 0.12, 0.12],
+      [0.28, 0.23, 0.14, 0.14, 0.14],
+      [0.32, 0.26, 0.16, 0.16, 0.16],
+      [0.36, 0.29, 0.18, 0.18, 0.18],
+      [0.4, 0.32, 0.2, 0.2, 0.2]
+    ],
+    "properties": [
+      [{ "type": "CriticalDamageBase", "value": 0.24 }, { "type": "SPRatioBase", "value": 0.12 }],
+      [{ "type": "CriticalDamageBase", "value": 0.28 }, { "type": "SPRatioBase", "value": 0.14 }],
+      [{ "type": "CriticalDamageBase", "value": 0.32 }, { "type": "SPRatioBase", "value": 0.16 }],
+      [{ "type": "CriticalDamageBase", "value": 0.36 }, { "type": "SPRatioBase", "value": 0.18 }],
+      [{ "type": "CriticalDamageBase", "value": 0.4 }, { "type": "SPRatioBase", "value": 0.2 }]
+    ]
+  },
+  "stats": [
+    {
+      "hp": { "base": 43.2, "step": 6.48 },
+      "atk": { "base": 26.4, "step": 3.96 },
+      "def": { "base": 24, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 95.04, "step": 6.48 },
+      "atk": { "base": 58.08, "step": 3.96 },
+      "def": { "base": 52.8, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 164.16, "step": 6.48 },
+      "atk": { "base": 100.32, "step": 3.96 },
+      "def": { "base": 91.2, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 233.28, "step": 6.48 },
+      "atk": { "base": 142.56, "step": 3.96 },
+      "def": { "base": 129.6, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 302.4, "step": 6.48 },
+      "atk": { "base": 184.8, "step": 3.96 },
+      "def": { "base": 168, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 371.52, "step": 6.48 },
+      "atk": { "base": 227.04, "step": 3.96 },
+      "def": { "base": 206.4, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 440.64, "step": 6.48 },
+      "atk": { "base": 269.28, "step": 3.96 },
+      "def": { "base": 244.8, "step": 3.6 }
+    }
+  ],
+  "ascension": [
+    [{ "id": 2, "num": 5000 }, { "id": 111011, "num": 8 }],
+    [{ "id": 2, "num": 10000 }, { "id": 110111, "num": 4 }, { "id": 111011, "num": 12 }],
+    [{ "id": 2, "num": 20000 }, { "id": 110112, "num": 4 }, { "id": 111012, "num": 8 }],
+    [{ "id": 2, "num": 50000 }, { "id": 110112, "num": 8 }, { "id": 111012, "num": 12 }],
+    [{ "id": 2, "num": 100000 }, { "id": 110113, "num": 5 }, { "id": 111013, "num": 6 }],
+    [{ "id": 2, "num": 200000 }, { "id": 110113, "num": 10 }, { "id": 111013, "num": 8 }]
+  ],
+  "images": {
+    "icon": "icon/light_cone/23066.png",
+    "preview": "image/light_cone_preview/23066.png",
+    "portrait": "image/light_cone_portrait/23066.png"
+  }
+}
