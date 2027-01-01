@@ -1,0 +1,86 @@
+{
+  "id": 23067,
+  "slug": "shine-bright-like-her",
+  "name": { "en": "Shine Bright Like Her", "zh-CN": "闪亮如她", "ja": "彼女のように耀いて" },
+  "rarity": 5,
+  "path": "Harmony",
+  "announcedAt": null,
+  "patchReleaseDate": null,
+  "description": {
+    "en": "Standing in the shadows of the stage, her thoughts sink into a whirlpool of memory.\nIt was in darkness like this that she stood alone and sang the song the lady who saved her had taught her.\nHer faint singing rippled outward, as though hope were still echoing.\nMusic was a little boat filled with stars, carrying her back out of the abyss, then keeping watch while she grew into who she is today.\nNow, she wants to give that light to every soul living under the end of days.\nThe spotlight is about to shine. She takes a deep breath and walks to center stage.\nThere were only scattered notes at first before they gathered into a long, soaring melody.\nHer voice rises, light and melody dancing together, and the whole stage moves to her rhythm.\nEvery note is a star she carried back out of the dark. They fly toward every upturned, smiling face in the audience, toward every window still lit and every window gone dark.\nThe city at night shines bright, just as she does.",
+    "zh-CN": "站在舞台的暗处，她的思绪陷入回忆的漩涡。\n也是在这样的黑暗中，她孤身一人，唱起救她的姐姐教过的那首歌。\n微弱的歌声荡漾，就像希望仍在回响。\n音乐像装满星星的小船，载她从深渊中归来，又守候她长成如今的模样。\n此刻，她想把光芒赠予末日下的每一人。\n聚光灯即将亮起，她深吸一口气，走向舞台中央。\n起初只是零落的音符，而后它们汇成悠扬的曲调。\n歌声扬起，光与旋律一同飞舞，整座舞台随她律动。\n每一个音调，都是她从黑暗中带回的星星，它们飞向台下每一张仰起的笑脸，飞向每一扇亮着的、与熄着的窗。\n夜晚的城市，闪亮如她。",
+    "ja": "ステージの暗がりに立つと、彼女は記憶の渦に沈んだ。\nあの日も、こんなふうに暗かった。彼女は独り、自分を救ってくれたお姉さんが教えてくれた歌を口ずさむ。\nかすかな歌声が広がっていくと、今も希望が響き続けているような気がする。\n音楽は、星をいっぱいに積んだ小舟のように、彼女を深淵から連れ帰り、今の姿になるまで見守ってくれた。\n今度は自分が、この光を終末の世界にいるすべての人に贈りたい。\nもうすぐスポットライトが灯る。彼女は深呼吸をして、ステージの中心へと歩き出した。\n最初はぽつりぽつりとこぼれるようだった音符が、やがて重なり合って美しいメロディーを紡ぎ出す。\n歌声が高らかに響くと、光と旋律が舞い上がり、会場が彼女に合わせて揺れ動く。\n音色のひとつひとつは、彼女が暗闇から持ち帰った星。それらはステージの下から彼女を見上げるたくさんの笑顔へ、明かりの灯る窓へ、暗いままの窓へも飛んでいく。\n夜闇の中で街は、彼女のように輝いていた。"
+  },
+  "skill": {
+    "name": { "en": "Chant", "zh-CN": "咏唱", "ja": "歌唱" },
+    "description": {
+      "en": "Increases the wearer's ATK by #1[i]%. After the wearer uses their Ultimate, advances all allies' actions by #2[i]%. At the same time, the wearer gains \"Our Melody,\" which increases all allies' CRIT DMG by #3[i]%, lasting for #4[i] turn(s).",
+      "zh-CN": "使装备者的攻击力提高#1[i]%，装备者施放终结技后，使我方全体行动提前#2[i]%，同时装备者获得【你我的旋律】，使我方全体的暴击伤害提高#3[i]%，持续#4[i]回合。",
+      "ja": "装備キャラの攻撃力+#1[i]%。装備キャラが必殺技を発動した後、味方全体の行動順を#2[i]%早める。同時に装備キャラは「貴方と私のメロディー」を獲得し、味方全体の会心ダメージ+#3[i]%、#4[i]ターン継続。"
+    },
+    "params": [
+      [0.36, 0.24, 0.4, 4],
+      [0.45, 0.24, 0.5, 4],
+      [0.54, 0.24, 0.6, 4],
+      [0.63, 0.24, 0.7, 4],
+      [0.72, 0.24, 0.8, 4]
+    ],
+    "properties": [
+      [{ "type": "AttackAddedRatio", "value": 0.36 }],
+      [{ "type": "AttackAddedRatio", "value": 0.45 }],
+      [{ "type": "AttackAddedRatio", "value": 0.54 }],
+      [{ "type": "AttackAddedRatio", "value": 0.63 }],
+      [{ "type": "AttackAddedRatio", "value": 0.72 }]
+    ]
+  },
+  "stats": [
+    {
+      "hp": { "base": 43.2, "step": 6.48 },
+      "atk": { "base": 26.4, "step": 3.96 },
+      "def": { "base": 24, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 95.04, "step": 6.48 },
+      "atk": { "base": 58.08, "step": 3.96 },
+      "def": { "base": 52.8, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 164.16, "step": 6.48 },
+      "atk": { "base": 100.32, "step": 3.96 },
+      "def": { "base": 91.2, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 233.28, "step": 6.48 },
+      "atk": { "base": 142.56, "step": 3.96 },
+      "def": { "base": 129.6, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 302.4, "step": 6.48 },
+      "atk": { "base": 184.8, "step": 3.96 },
+      "def": { "base": 168, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 371.52, "step": 6.48 },
+      "atk": { "base": 227.04, "step": 3.96 },
+      "def": { "base": 206.4, "step": 3.6 }
+    },
+    {
+      "hp": { "base": 440.64, "step": 6.48 },
+      "atk": { "base": 269.28, "step": 3.96 },
+      "def": { "base": 244.8, "step": 3.6 }
+    }
+  ],
+  "ascension": [
+    [{ "id": 2, "num": 5000 }, { "id": 111001, "num": 8 }],
+    [{ "id": 2, "num": 10000 }, { "id": 110161, "num": 4 }, { "id": 111001, "num": 12 }],
+    [{ "id": 2, "num": 20000 }, { "id": 110162, "num": 4 }, { "id": 111002, "num": 8 }],
+    [{ "id": 2, "num": 50000 }, { "id": 110162, "num": 8 }, { "id": 111002, "num": 12 }],
+    [{ "id": 2, "num": 100000 }, { "id": 110163, "num": 5 }, { "id": 111003, "num": 6 }],
+    [{ "id": 2, "num": 200000 }, { "id": 110163, "num": 10 }, { "id": 111003, "num": 8 }]
+  ],
+  "images": {
+    "icon": "icon/light_cone/23067.png",
+    "preview": "image/light_cone_preview/23067.png",
+    "portrait": "image/light_cone_portrait/23067.png"
+  }
+}

@@ -1,0 +1,1005 @@
+{
+  "id": 1514,
+  "slug": "ellen",
+  "name": { "en": "Ellen", "zh-CN": "艾莲", "ja": "エレン" },
+  "rarity": 5,
+  "path": "Destruction",
+  "element": "Ice",
+  "announcedAt": null,
+  "patchReleaseDate": null,
+  "skills": [
+    {
+      "id": 151401,
+      "type": "Basic",
+      "name": { "en": "Saw Teeth Trimming", "zh-CN": "利齿修剪法", "ja": "鋭牙剪定法" },
+      "description": {
+        "en": "Deals Ice DMG equal to #1[i]% of Ellen's ATK to one designated enemy.",
+        "zh-CN": "对指定敌方单体造成等同于艾莲#1[i]%攻击力的冰属性伤害。",
+        "ja": "指定した敵単体にエレンの攻撃力#1[i]%分の氷属性ダメージを与える。"
+      },
+      "params": [[0.5], [0.6], [0.7], [0.8], [0.9], [1], [1.1], [1.2], [1.3], [1.4]],
+      "icon": "icon/skill/1514_basic_atk.png",
+      "maxLevel": 10,
+      "summary": {
+        "en": "Deals minor Ice DMG to one designated enemy.",
+        "zh-CN": "对指定敌方单体造成少量冰属性伤害。",
+        "ja": "指定した敵単体に少量の氷属性ダメージを与える。"
+      },
+      "typeText": { "en": "Basic ATK", "zh-CN": "普攻", "ja": "通常攻撃" },
+      "targetText": { "en": "Single Target", "zh-CN": "单攻", "ja": "単体攻撃" }
+    },
+    {
+      "id": 151402,
+      "type": "Skill",
+      "name": { "en": "Blizzard du Jour", "zh-CN": "暴风雪特调", "ja": "ブリザードスペシャル" },
+      "description": {
+        "en": "Gains #3[i] \"Shark's Gotta Bite.\" Inflicts the \"Bite Mark\" state on one designated enemy, increasing the Basic ATK DMG taken by #5[i]%. Then, deals Ice DMG equal to #1[i]% of Ellen's ATK to that target, while simultaneously dealing Ice DMG equal to #2[i]% of Ellen's ATK to adjacent targets. At the start of an ally target's turn or when they take action, if there are no enemy targets in the \"Bite Mark\" state, Ellen causes the enemy target with the highest current HP to become afflicted with \"Bite Mark.\"",
+        "zh-CN": "获得#3[i]点【咬合力】。使指定敌方单体陷入【咬痕】状态，受到的普攻伤害提高#5[i]%，随后对该目标造成等同于艾莲#1[i]%攻击力的冰属性伤害，同时对相邻目标造成等同于艾莲#2[i]%攻击力的冰属性伤害。我方目标回合开始或行动时，若场上不存在陷入【咬痕】状态的敌方目标，艾莲使当前生命值最高的敌方目标陷入【咬痕】状态。",
+        "ja": "「BITE！」を#3[i]獲得する。指定した敵単体に「噛み跡」状態を付与し、そのターゲットが受ける通常攻撃ダメージ+#5[i]%。その後、そのターゲットにエレンの攻撃力#1[i]%分の氷属性ダメージを与え、同時に隣接するターゲットにエレンの攻撃力#2[i]%分の氷属性ダメージを与える。味方のターンが回ってきた時、または味方が行動する時、フィールド上に「噛み跡」状態の敵が存在しない場合、エレンは残りHPが最も高い敵を「噛み跡」状態にする。"
+      },
+      "params": [
+        [2, 1.2, 1, 3, 0.1],
+        [2.2, 1.32, 1, 3, 0.11],
+        [2.4, 1.44, 1, 3, 0.12],
+        [2.6, 1.56, 1, 3, 0.13],
+        [2.8, 1.68, 1, 3, 0.14],
+        [3, 1.8, 1, 3, 0.15],
+        [3.25, 1.95, 1, 3, 0.1625],
+        [3.5, 2.1, 1, 3, 0.175],
+        [3.75, 2.25, 1, 3, 0.1875],
+        [4, 2.4, 1, 3, 0.2],
+        [4.2, 2.52, 1, 3, 0.21],
+        [4.4, 2.64, 1, 3, 0.22],
+        [4.6, 2.76, 1, 3, 0.23],
+        [4.8, 2.88, 1, 3, 0.24],
+        [5, 3, 1, 3, 0.25]
+      ],
+      "icon": "icon/skill/1514_skill.png",
+      "maxLevel": 15,
+      "summary": {
+        "en": "Gains 1 \"Shark's Gotta Bite.\" Inflicts the \"Bite Mark\" state on one enemy, increasing the Basic ATK DMG taken. Deals massive Ice DMG to one enemy and Ice DMG to adjacent targets.",
+        "zh-CN": "获得1点【咬合力】。使敌方单体陷入【咬痕】状态，受到的普攻伤害提高。对敌方单体造成大量冰属性伤害，对相邻目标造成冰属性伤害。",
+        "ja": "「BITE！」を1獲得する。敵単体に「噛み跡」状態を付与し、そのターゲットが受ける通常攻撃ダメージをアップさせる。敵単体に大量の氷属性ダメージを与え、隣接するターゲットに氷属性ダメージを与える。"
+      },
+      "typeText": { "en": "Skill", "zh-CN": "战技", "ja": "戦闘スキル" },
+      "targetText": { "en": "Blast", "zh-CN": "扩散", "ja": "拡散攻撃" }
+    },
+    {
+      "id": 151403,
+      "type": "Ultimate",
+      "name": { "en": "Welcome to the Ice Age", "zh-CN": "欢迎来到冰河纪", "ja": "いらっしゃいませ、氷河期へ" },
+      "description": {
+        "en": "Deals Ice DMG equal to #1[i]% of Ellen's ATK to all enemies, and additionally deals Ice DMG equal to #2[i]% of Ellen's ATK to enemy targets in the \"Bite Mark\" state.",
+        "zh-CN": "对敌方全体造成等同于艾莲#1[i]%攻击力的冰属性伤害，并对处于【咬痕】状态的敌方目标额外造成等同于艾莲#2[i]%攻击力的冰属性伤害。",
+        "ja": "敵全体にエレンの攻撃力#1[i]%分の氷属性ダメージを与え、「噛み跡」状態の敵にエレンの攻撃力#2[i]%分の氷属性ダメージを追加で与える。"
+      },
+      "params": [
+        [2, 1.2],
+        [2.2, 1.32],
+        [2.4, 1.44],
+        [2.6, 1.56],
+        [2.8, 1.68],
+        [3, 1.8],
+        [3.25, 1.95],
+        [3.5, 2.1],
+        [3.75, 2.25],
+        [4, 2.4],
+        [4.2, 2.52],
+        [4.4, 2.64],
+        [4.6, 2.76],
+        [4.8, 2.88],
+        [5, 3]
+      ],
+      "icon": "icon/skill/1514_ultimate.png",
+      "maxLevel": 15,
+      "summary": {
+        "en": "Deals massive Ice DMG to all enemies and additionally deals Ice DMG to enemy targets in the \"Bite Mark\" state.",
+        "zh-CN": "对敌方全体造成大量冰属性伤害并对处于【咬痕】状态的敌方目标额外造成冰属性伤害。",
+        "ja": "敵全体に大量の氷属性ダメージを与え、「噛み跡」状態の敵に追加で氷属性ダメージを与える。"
+      },
+      "typeText": { "en": "Ultimate", "zh-CN": "终结技", "ja": "必殺技" },
+      "targetText": { "en": "AoE", "zh-CN": "群攻", "ja": "全体攻撃" }
+    },
+    {
+      "id": 151404,
+      "type": "Talent",
+      "name": { "en": "Better Call Bangboo", "zh-CN": "邦布帮帮", "ja": "ボンプのヘルプ" },
+      "description": {
+        "en": "When combat starts, summons \"Sharkboo\" with an initial SPD of #1[i]. When \"Sharkboo\" takes action, they launch Follow-Up ATK, dealing Ice DMG equal to #2[i]% of Ellen's ATK to one enemy. \"Sharkboo\" will prioritize attacking targets in the \"Bite Mark\" state.\nEllen's \"Shark's Gotta Bite\" is capped at 6. When an ally character uses a Basic ATK, Skill, or Ultimate to attack, Ellen gains #3[i] \"Shark's Gotta Bite.\"\n\"Ice Sea Diving\" cannot trigger this effect of \"Better Call Bangboo\" to gain \"Shark's Gotta Bite.\"",
+        "zh-CN": "战斗开始时召唤【鲨牙布】，【鲨牙布】初始拥有#1[i]点速度。【鲨牙布】行动时发动追加攻击，对敌方单体造成等同于艾莲#2[i]%攻击力的冰属性伤害，【鲨牙布】会优先攻击陷入【咬痕】状态的目标。\n 艾莲拥有6点【咬合力】上限，我方角色施放普攻、战技、终结技进行攻击时，使艾莲获得#3[i]点【咬合力】。\n【冰海潜游式】无法触发【邦布帮帮】的效果获得【咬合力】。",
+        "ja": "戦闘開始時に「ガブットボンプ」を召喚する。「ガブットボンプ」の初期速度は#1[i]。「ガブットボンプ」は行動時に追加攻撃を行い、敵単体にエレンの攻撃力#2[i]%分の氷属性ダメージを与える。その際、「噛み跡」状態のターゲットを優先的に攻撃する。\nエレンは、味方キャラが通常攻撃、戦闘スキルまたは必殺技を発動して攻撃する時、「BITE！」を#3[i]獲得する。「BITE！」は最大で6まで所持できる。\n「極海潜水式」では「ボンプのヘルプ」の効果による「BITE！」を獲得することはできない。"
+      },
+      "params": [
+        [200, 3, 1],
+        [200, 3.3, 1],
+        [200, 3.6, 1],
+        [200, 3.9, 1],
+        [200, 4.2, 1],
+        [200, 4.5, 1],
+        [200, 4.875, 1],
+        [200, 5.25, 1],
+        [200, 5.625, 1],
+        [200, 6, 1],
+        [200, 6.3, 1],
+        [200, 6.6, 1],
+        [200, 6.9, 1],
+        [200, 7.2, 1],
+        [200, 7.5, 1]
+      ],
+      "icon": "icon/skill/1514_talent.png",
+      "maxLevel": 15,
+      "summary": {
+        "en": "When combat starts, summons \"Sharkboo.\" \"Sharkboo\" launches Follow-Up ATK against targets in the \"Bite Mark\" state, dealing massive Ice DMG. When an ally character uses Basic ATK, Skill, or Ultimate to attack, Ellen gains 1 \"Shark's Gotta Bite.\"",
+        "zh-CN": "战斗开始时召唤【鲨牙布】，【鲨牙布】对陷入【咬痕】状态的目标发动追加攻击，造成大量冰属性伤害。我方角色施放普攻、战技、终结技进行攻击时，使艾莲获得1点【咬合力】。",
+        "ja": "戦闘開始時に「ガブットボンプ」を召喚する。「ガブットボンプ」は「噛み跡」状態のターゲットに追加攻撃を発動し、大量の氷属性ダメージを与える。味方キャラが通常攻撃、戦闘スキルまたは必殺技を発動して攻撃する時、エレンは「BITE！」を1獲得する。"
+      },
+      "typeText": { "en": "Talent", "zh-CN": "天赋", "ja": "天賦" },
+      "targetText": { "en": "Single Target", "zh-CN": "单攻", "ja": "単体攻撃" }
+    },
+    {
+      "id": 151405,
+      "type": "Talent",
+      "name": { "en": "Zoned In on Zero", "zh-CN": "零号连线", "ja": "零号リンク" },
+      "description": {
+        "en": "When Astra Yao is in the team:\nAfter Ellen uses Ultimate, dispels Crowd Control debuffs on Astra Yao, then triggers \"Zoned In on Zero\" and automatically uses 1 instance of \"Ice Sea Diving.\" After that, immediately triggers Astra Yao's \"Minuet Pianissimo\" and grants Astra Yao 1 extra turn in which she can insert the use of Ultimate.\nAfter Astra Yao uses Ultimate, dispels Crowd Control debuffs on Ellen, then triggers \"Zoned In on Zero\" and automatically uses 1 instance of \"Cadenza Cascade.\" After that, immediately triggers Ellen's \"Saw Teeth Trimming.\" This instance of \"Saw Teeth Trimming\" additionally grants Ellen 1 \"Shark's Gotta Bite.\" After this attack ends, triggers Ellen's \"Ice Sea Diving\" 1 more time.\n\"Ice Sea Diving\" triggered by \"Zoned In on Zero\" does not consume \"Shark's Gotta Bite\" and additionally deals Ice DMG equal to #1[i]% of Ellen's ATK to one random enemy, prioritizing the primary target of the current \"Ice Sea Diving\" and its adjacent targets, bouncing #2[i] time(s) in total.",
+        "zh-CN": "队伍中包含耀嘉音时：\n艾莲施放终结技后，解除耀嘉音的控制类负面状态，随后触发【零号连线】，自动施放1次【冰海潜游式】，再立即触发耀嘉音的【共舞，跃动轻音】，随后使耀嘉音获得1个可插入施放终结技的额外回合。\n耀嘉音施放终结技后，解除艾莲的控制类负面状态，随后触发【零号连线】，自动施放1次【高歌，倾落华彩】，再立即触发艾莲的【利齿修剪法】，本次【利齿修剪法】使艾莲额外获得1点【咬合力】，该次攻击结束后，再触发1次艾莲的【冰海潜游式】。\n由【零号连线】触发的【冰海潜游式】均不消耗【咬合力】，并额外对随机敌方单体造成等同于艾莲#1[i]%攻击力的冰属性伤害，优先选择本次【冰海潜游式】的主目标及其相邻目标，共弹射#2[i]次。",
+        "ja": "パーティにアストラ・ヤオがいる場合、\nエレンは必殺技を発動した後、アストラ・ヤオに付与されている行動制限系デバフを解除し、「零号リンク」を発動して、自動で「極海潜水式」を1回発動する。その後、即座にアストラ・ヤオの「ダンス、弾む音色」を発動させ、アストラ・ヤオに追加ターンを1獲得させる。この追加ターンは、必殺技を割り込ませることができる。\nアストラ・ヤオは必殺技を発動した後、エレンに付与されている行動制限系デバフを解除し、「零号リンク」を発動して、自動で「高らかな歌、降り注ぐカデンツァ」を1回発動する。その後、即座にエレンの「鋭牙剪定法」を発動させる。この回の「鋭牙剪定法」により、エレンは「BITE！」を追加で1獲得する。この攻撃が終了した後、エレンは「極海潜水式」をさらに1回発動する。\n「零号リンク」で発動した「極海潜水式」は「BITE！」を消費しない。さらにランダムな敵単体に対してエレンの攻撃力#1[i]%分の氷属性ダメージを追加で与え、#2[i]回バウンドする。バウンドは今回の「極海潜水式」のメインターゲットおよびその隣接するターゲットを優先的にターゲットにする。"
+      },
+      "params": [
+        [1, 3],
+        [1.1, 3],
+        [1.2, 3],
+        [1.3, 3],
+        [1.4, 3],
+        [1.5, 3],
+        [1.625, 3],
+        [1.75, 3],
+        [1.875, 3],
+        [2, 3],
+        [2.1, 3],
+        [2.2, 3],
+        [2.3, 3],
+        [2.4, 3],
+        [2.5, 3]
+      ],
+      "icon": "icon/skill/1514_talent.png",
+      "maxLevel": 15,
+      "summary": {
+        "en": "When Astra Yao is in the team, after either character uses their Ultimate, triggers \"Zoned In on Zero\": Uses one instance of Enhanced Basic ATK, after which the other character will immediately trigger one special instance of their Basic ATK.\nAfter the \"Zoned In on Zero\" triggered by Ellen ends, Astra Yao gains 1 extra turn. After the \"Zoned In on Zero\" triggered by Astra Yao ends, Ellen gains \"Shark's Gotta Bite\" and additionally triggers Enhanced Basic ATK.",
+        "zh-CN": "队伍中包含耀嘉音时，任一方施放终结技后，触发【零号连线】：施放一次强化普攻，随后对方会立即触发一次特殊普攻。\n艾莲触发的【零号连线】结束后，耀嘉音获得1个额外回合。耀嘉音触发的【零号连线】结束后，艾莲获得【咬合力】并额外触发强化普攻。",
+        "ja": "パーティにアストラ・ヤオがいる場合、どちらか一方が必殺技を発動した後、「零号リンク」を発動する。\n「零号リンク」：強化通常攻撃を1回行い、その後もう片方が即座に特殊な通常攻撃を1回発動する。\nエレンが発動した「零号リンク」終了後、アストラ・ヤオは追加ターンを1獲得する。アストラ・ヤオが発動した「零号リンク」終了後、エレンは「BITE！」を獲得し、追加で強化通常攻撃を発動する。"
+      },
+      "typeText": { "en": "Talent", "zh-CN": "天赋", "ja": "天賦" },
+      "targetText": { "en": "Enhance", "zh-CN": "强化", "ja": "強化" }
+    },
+    {
+      "id": 151406,
+      "type": "Other",
+      "name": { "en": "Attack", "zh-CN": "攻击", "ja": "攻撃" },
+      "description": {
+        "en": "Attacks an enemy, and after entering combat, reduces the enemy target's Toughness of the corresponding Type.",
+        "zh-CN": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+        "ja": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。"
+      },
+      "icon": "icon/skill/1514_basic_atk.png",
+      "maxLevel": 1,
+      "summary": {
+        "en": "Attacks an enemy, and after entering combat, reduces the enemy target's Toughness of the corresponding Type.",
+        "zh-CN": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+        "ja": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。"
+      }
+    },
+    {
+      "id": 151407,
+      "type": "Technique",
+      "name": { "en": "Roaming Hunt", "zh-CN": "狩猎巡游", "ja": "狩り遊ぶ" },
+      "description": {
+        "en": "After using Technique, enters the \"Roaming\" state, lasting for #1[i] seconds. While in the \"Roaming\" state, this unit moves forward rapidly, and can block all enemy attacks during the fast movement. While in the \"Roaming\" state, using an attack or stopping movement can end the \"Roaming\" state prematurely. After actively attacking an enemy to enter combat, this unit gains #2[i] \"Shark's Gotta Bite,\" regenerates #3[i] Energy, and deals Ice DMG equal to #4[i]% of Ellen's ATK to all enemies.",
+        "zh-CN": "使用秘技后进入持续#1[i]秒的【巡游】状态。【巡游】状态下会快速向前移动，在快速移动的过程中可抵挡敌人的所有攻击。【巡游】状态下施放攻击或停止移动可以提前结束【巡游】状态，主动攻击敌人进入战斗后，使自身获得#2[i]点【咬合力】并恢复#3[i]点能量，并对敌方全体造成等同于艾莲#4[i]%攻击力的冰属性伤害。",
+        "ja": "秘技を使用した後、#1[i]秒間継続する「遊狩」状態に入る。「遊狩」状態中は素早く前方へ移動し、その間、敵のすべての攻撃を防げる。「遊狩」状態中に攻撃する、または移動を停止すると「遊狩」状態は終了する。敵を先制攻撃して戦闘に入った後、エレンは「BITE！」を#2[i]獲得し、EPを#3[i]回復し、さらに敵全体に攻撃力#4[i]%分の氷属性ダメージを与える。"
+      },
+      "params": [[20, 3, 10, 0.5]],
+      "icon": "icon/skill/1514_technique.png",
+      "maxLevel": 1,
+      "summary": {
+        "en": "After using Technique, enters the \"Roaming\" state and moves forward rapidly. After entering combat via actively attacking enemies during the \"Roaming\" state, this unit gains \"Shark's Gotta Bite,\" regenerates Energy, and deals minor Ice DMG to all enemies.",
+        "zh-CN": "使用秘技后进入【巡游】状态，快速向前移动。【巡游】状态下主动攻击敌人进入战斗后，使自身获得【咬合力】并恢复能量，并对敌方全体造成少量冰属性伤害。",
+        "ja": "秘技を使用すると「遊狩」状態に入り、素早く前方へ移動する。「遊狩」状態で敵を先制攻撃して戦闘に入った後、自身は「BITE！」を獲得し、EPを回復し、さらに敵全体に少量の氷属性ダメージを与える。"
+      },
+      "typeText": { "en": "Technique", "zh-CN": "秘技", "ja": "秘技" },
+      "targetText": { "en": "Enhance", "zh-CN": "强化", "ja": "強化" }
+    },
+    {
+      "id": 151408,
+      "type": "Basic",
+      "name": { "en": "Ice Sea Diving", "zh-CN": "冰海潜游式", "ja": "極海潜水式" },
+      "description": {
+        "en": "Consumes all \"Shark's Gotta Bite,\" inflicts the \"Bite Mark\" state on the primary target, and deals Ice DMG equal to #1[i]% of Ellen's ATK to it. And deals Ice DMG equal to #2[i]% of Ellen's ATK to adjacent targets.\nActivation Condition: \"Ice Sea Diving\" activates when \"Shark's Gotta Bite\" is 3 or higher. If the consumed amount of \"Shark's Gotta Bite\" exceeds 3, for every 1 extra point consumed beyond 3, deals 1 instance of Ice DMG equal to #3[i]% of Ellen's ATK to one random enemy, prioritizing the primary target of the current \"Ice Sea Diving\" and its adjacent targets.\nThis attack does not recover Skill Points.",
+        "zh-CN": "消耗所有【咬合力】，使主目标陷入【咬痕】状态并对其造成等同于艾莲#1[i]%攻击力的冰属性伤害，对相邻目标造成等同于艾莲#2[i]%攻击力的冰属性伤害。\n激活条件：当【咬合力】大于等于3时激活【冰海潜游式】，消耗的【咬合力】大于3时，每额外消耗1点【咬合力】，则对敌方随机单体造成1次等同于艾莲#3[i]%攻击力的冰属性伤害，优先选择本次【冰海潜游式】的主目标及其相邻目标。\n此次攻击不恢复战技点。",
+        "ja": "すべての「BITE！」を消費し、メインターゲットを「噛み跡」状態にしてエレンの攻撃力#1[i]%分の氷属性ダメージを与え、隣接するターゲットにエレンの攻撃力#2[i]%分の氷属性ダメージを与える。\n発動条件：「BITE！」が3以上の時に「極海潜水式」が発動可能になる。消費した「BITE！」が3を超える場合、追加で「BITE！」を1消費するごとに、ランダムな敵単体にエレンの攻撃力#3[i]%分の氷属性ダメージを1回与える。この時、今回の「極海潜水式」のメインターゲットとその隣接するターゲットを優先的に攻撃する。\nこの攻撃ではSPは回復しない。"
+      },
+      "params": [
+        [2, 1.2, 1],
+        [2.4, 1.44, 1.2],
+        [2.8, 1.68, 1.4],
+        [3.2, 1.92, 1.6],
+        [3.6, 2.16, 1.8],
+        [4, 2.4, 2],
+        [4.4, 2.64, 2.2],
+        [4.8, 2.88, 2.4],
+        [5.2, 3.12, 2.6],
+        [5.6, 3.36, 2.8]
+      ],
+      "icon": "icon/skill/1514_basic_atk2.png",
+      "maxLevel": 10,
+      "summary": {
+        "en": "Activates when \"Shark's Gotta Bite\" is 3 or greater. Consumes all \"Shark's Gotta Bite\" to inflict the \"Bite Mark\" state on one designated enemy and deal massive Ice DMG to them, as well as Ice DMG to adjacent targets. Based on the amount of \"Shark's Gotta Bite\" consumed, additionally deals multiple instances of DMG to random enemies.",
+        "zh-CN": "【咬合力】大于等于3时激活。消耗所有【咬合力】，使指定敌方单体陷入【咬痕】状态并对其造成大量冰属性伤害，对相邻目标造成冰属性伤害。基于消耗的【咬合力】点数，额外造成多次对敌方随机单体的伤害。",
+        "ja": "「BITE！」が3以上の時に発動可能になる。すべての「BITE！」を消費し、指定した敵単体を「噛み跡」状態にして大量の氷属性ダメージを与え、さらに隣接するターゲットに氷属性ダメージを与える。消費した「BITE！」の数に応じて、ランダムな敵単体に追加で複数回ダメージを与える。"
+      },
+      "typeText": { "en": "Basic ATK", "zh-CN": "普攻", "ja": "通常攻撃" },
+      "targetText": { "en": "Blast", "zh-CN": "扩散", "ja": "拡散攻撃" }
+    },
+    {
+      "id": 151410,
+      "type": "Basic",
+      "name": { "en": "Ice Sea Diving", "zh-CN": "冰海潜游式", "ja": "極海潜水式" },
+      "icon": "icon/skill/1514_basic_atk2.png",
+      "maxLevel": 10,
+      "typeText": { "en": "Basic ATK", "zh-CN": "普攻", "ja": "通常攻撃" },
+      "targetText": { "en": "Blast", "zh-CN": "扩散", "ja": "拡散攻撃" }
+    },
+    {
+      "id": 151412,
+      "type": "Basic",
+      "name": { "en": "Saw Teeth Trimming", "zh-CN": "利齿修剪法", "ja": "鋭牙剪定法" },
+      "icon": "icon/skill/1514_basic_atk.png",
+      "maxLevel": 10,
+      "typeText": { "en": "Basic ATK", "zh-CN": "普攻", "ja": "通常攻撃" },
+      "targetText": { "en": "Single Target", "zh-CN": "单攻", "ja": "単体攻撃" }
+    },
+    {
+      "id": 151418,
+      "type": "Basic",
+      "name": { "en": "Ice Sea Diving", "zh-CN": "冰海潜游式", "ja": "極海潜水式" },
+      "params": [
+        [2, 1.2],
+        [2.2, 1.44],
+        [2.4, 1.68],
+        [2.6, 1.92],
+        [2.8, 2.16],
+        [3, 2.4],
+        [3.25, 2.64],
+        [3.5, 2.88],
+        [3.75, 3.12],
+        [4, 3.36]
+      ],
+      "icon": "icon/skill/1514_basic_atk2.png",
+      "maxLevel": 10,
+      "typeText": { "en": "Basic ATK", "zh-CN": "普攻", "ja": "通常攻撃" },
+      "targetText": { "en": "Blast", "zh-CN": "扩散", "ja": "拡散攻撃" }
+    }
+  ],
+  "eidolons": [
+    {
+      "rank": 1,
+      "name": {
+        "en": "Moods Packed and Ready",
+        "zh-CN": "情绪整装待发",
+        "ja": "{RUBY_B#きも}気持{RUBY_E#}ちは{RUBY_B#じゅんびばんたん}準備万端{RUBY_E#}"
+      },
+      "description": {
+        "en": "When Ellen's turn starts, gains 4 \"Shark's Gotta Bite.\" When Ellen uses \"Ice Sea Diving,\" the Ice RES PEN of all DMG dealt by this use of \"Ice Sea Diving\" increases by 20%. If this use of \"Ice Sea Diving\" consumes 6 \"Shark's Gotta Bite,\" Ellen's action advances by 25% after this attack ends.",
+        "zh-CN": "艾莲回合开始时获得4点【咬合力】，艾莲施放【冰海潜游式】时，本次【冰海潜游式】造成的所有伤害的冰属性抗性穿透提高 20%。若本次【冰海潜游式】消耗了6点【咬合力】，本次攻击结束后艾莲行动提前25%。",
+        "ja": "エレンのターンが回ってきた時、「BITE！」を4獲得する。エレンが「極海潜水式」を発動する時、この回の「極海潜水式」が与えるすべてのダメージの氷属性耐性貫通+20%。なお、この回の「極海潜水式」で「BITE！」を6消費した場合、この回の攻撃が終わった後、エレンの行動順を25%早める。"
+      },
+      "icon": "icon/skill/1514_rank1.png",
+      "materials": [{ "id": 11514, "num": 1 }],
+      "levelUpSkills": []
+    },
+    {
+      "rank": 2,
+      "name": {
+        "en": "Pinch a Smile at the Mirror",
+        "zh-CN": "对镜子捏出笑脸",
+        "ja": "{RUBY_B#かがみ}鏡{RUBY_E#}に{RUBY_B#む}向{RUBY_E#}かって{RUBY_B#えがお}笑顔{RUBY_E#}{RUBY_B#づく}作{RUBY_E#}り"
+      },
+      "description": {
+        "en": "After Ellen uses \"Ice Sea Diving,\" \"Sharkboo\" immediately uses 1 instance of Follow-Up ATK. Every time \"Sharkboo\" attacks, Ellen additionally gains 1 \"Shark's Gotta Bite,\" and increases the CRIT DMG of all DMG dealt by her next \"Ice Sea Diving\" by 40%. This effect does not stack.",
+        "zh-CN": "艾莲施放【冰海潜游式】后，【鲨牙布】立即施放一次追加攻击。【鲨牙布】每次施放攻击时使艾莲额外获得1点【咬合力】，并使艾莲下一次【冰海潜游式】造成的所有伤害的暴击伤害提高40%，该效果不可叠加。",
+        "ja": "エレンが「極海潜水式」を発動した後、「ガブットボンプ」は即座に追加攻撃を1回発動する。「ガブットボンプ」が攻撃を発動するたびに、エレンは「BITE！」を追加で1獲得し、さらに、エレンの次の「極海潜水式」が与えるすべてのダメージの会心ダメージ+40%。なお、この効果は累積できない。"
+      },
+      "icon": "icon/skill/1514_rank2.png",
+      "materials": [{ "id": 11514, "num": 1 }],
+      "levelUpSkills": []
+    },
+    {
+      "rank": 3,
+      "name": {
+        "en": "The Morning Melts Sweet",
+        "zh-CN": "清晨是糖果味的",
+        "ja": "{RUBY_B#あさ}朝{RUBY_E#}はキャンディ{RUBY_B#あじ}味{RUBY_E#}"
+      },
+      "description": {
+        "en": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+        "zh-CN": "战技等级+2，最多不超过15级；天赋等级+2，最多不超过15级。",
+        "ja": "戦闘スキルのLv.+2、最大Lv.15まで。天賦のLv.+2、最大Lv.15まで。"
+      },
+      "icon": "icon/skill/1514_skill.png",
+      "materials": [{ "id": 11514, "num": 1 }],
+      "levelUpSkills": [{ "id": 151402, "num": 2 }, { "id": 151404, "num": 2 }, { "id": 151405, "num": 2 }]
+    },
+    {
+      "rank": 4,
+      "name": { "en": "A Heart Served All the Same", "zh-CN": "总之，将爱心奉上", "ja": "とにかくハートを" },
+      "description": {
+        "en": "When Ellen uses \"Ice Sea Diving,\" all DMG dealt by this use of \"Ice Sea Diving\" ignores 24% of the targets' DEF.",
+        "zh-CN": "艾莲施放【冰海潜游式】时，本次【冰海潜游式】造成的所有伤害无视目标 24%的防御力。",
+        "ja": "エレンが「極海潜水式」を発動する時、この回の「極海潜水式」が与えるすべてのダメージはターゲットの防御力を24%無視する。"
+      },
+      "icon": "icon/skill/1514_rank4.png",
+      "materials": [{ "id": 11514, "num": 1 }],
+      "levelUpSkills": []
+    },
+    {
+      "rank": 5,
+      "name": {
+        "en": "The Ocean Swims Her Home",
+        "zh-CN": "放学后，游入海洋",
+        "ja": "{RUBY_B#ほうかご}放課後{RUBY_E#}、{RUBY_B#うみ}海{RUBY_E#}へ{RUBY_B#およ}泳{RUBY_E#}ぎ{RUBY_B#だ}出{RUBY_E#}す"
+      },
+      "description": {
+        "en": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+        "zh-CN": "终结技等级+2，最多不超过15级；普攻等级+1，最多不超过10级。",
+        "ja": "必殺技のLv.+2、最大Lv.15まで。通常攻撃のLv.+1、最大Lv.10まで。"
+      },
+      "icon": "icon/skill/1514_ultimate.png",
+      "materials": [{ "id": 11514, "num": 1 }],
+      "levelUpSkills": [
+        { "id": 151403, "num": 2 },
+        { "id": 151401, "num": 1 },
+        { "id": 151408, "num": 1 },
+        { "id": 151410, "num": 1 },
+        { "id": 151412, "num": 1 },
+        { "id": 151418, "num": 1 }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": {
+        "en": "Fed, Rested, and Left Alone",
+        "zh-CN": "吃饱睡饱免打扰",
+        "ja": "{RUBY_B#き}気{RUBY_E#}ままに{RUBY_B#た}食{RUBY_E#}べ、{RUBY_B#ねむ}眠{RUBY_E#}る"
+      },
+      "description": {
+        "en": "When Ellen uses \"Ice Sea Diving,\" the Ice RES PEN of all DMG dealt by this use of \"Ice Sea Diving\" increases by 20%. After Ellen uses Ultimate, gains 1 stack(s) of \"Revelry Instant.\" The number of \"Revelry Instant\" stacks is capped at 2. While holding \"Revelry Instant,\" after Ellen's turn or \"Zoned In on Zero\" ends, immediately consumes 1 stack of \"Revelry Instant,\" grants Ellen 1 extra turn in which she can insert the use of Ultimate, and gains 6 \"Shark's Gotta Bite.\"",
+        "zh-CN": "艾莲施放【冰海潜游式】时，本次【冰海潜游式】造成的所有伤害冰属性抗性穿透提高20%。艾莲施放终结技后，获得1层【狂宴时刻】，【狂宴时刻】的持有上限为2层。持有【狂宴时刻】时，艾莲回合结束或【零号连线】结束后，立即消耗1层【狂宴时刻】，使艾莲获得1个可插入施放终结技的额外回合，并获得6点【咬合力】。",
+        "ja": "「極海潜水式」を発動する時、この回の「極海潜水式」が与えるすべてのダメージの氷属性耐性貫通+20%。エレンは必殺技を発動した後、「狂宴タイム」を1層獲得する。「狂宴タイム」は2層まで所持できる。「狂宴タイム」を所持している時、エレンはターン終了または「零号リンク」終了後、即座に「狂宴タイム」を1層消費し、追加ターンを1獲得する。なお、この追加ターンには、必殺技を割り込ませることができる。同時に「BITE！」を6獲得する。"
+      },
+      "icon": "icon/skill/1514_rank6.png",
+      "materials": [{ "id": 11514, "num": 1 }],
+      "levelUpSkills": []
+    }
+  ],
+  "maxEnergy": 240,
+  "stats": [
+    {
+      "hp": { "base": 163.68, "step": 8.184 },
+      "atk": { "base": 102.96, "step": 5.148 },
+      "def": { "base": 72.6, "step": 3.63 },
+      "spd": { "base": 96, "step": 0 },
+      "taunt": { "base": 125, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 229.152, "step": 8.184 },
+      "atk": { "base": 144.144, "step": 5.148 },
+      "def": { "base": 101.64, "step": 3.63 },
+      "spd": { "base": 96, "step": 0 },
+      "taunt": { "base": 125, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 294.624, "step": 8.184 },
+      "atk": { "base": 185.328, "step": 5.148 },
+      "def": { "base": 130.68, "step": 3.63 },
+      "spd": { "base": 96, "step": 0 },
+      "taunt": { "base": 125, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 360.096, "step": 8.184 },
+      "atk": { "base": 226.512, "step": 5.148 },
+      "def": { "base": 159.72, "step": 3.63 },
+      "spd": { "base": 96, "step": 0 },
+      "taunt": { "base": 125, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 425.568, "step": 8.184 },
+      "atk": { "base": 267.696, "step": 5.148 },
+      "def": { "base": 188.76, "step": 3.63 },
+      "spd": { "base": 96, "step": 0 },
+      "taunt": { "base": 125, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 491.04, "step": 8.184 },
+      "atk": { "base": 308.88, "step": 5.148 },
+      "def": { "base": 217.8, "step": 3.63 },
+      "spd": { "base": 96, "step": 0 },
+      "taunt": { "base": 125, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    },
+    {
+      "hp": { "base": 556.512, "step": 8.184 },
+      "atk": { "base": 350.064, "step": 5.148 },
+      "def": { "base": 246.84, "step": 3.63 },
+      "spd": { "base": 96, "step": 0 },
+      "taunt": { "base": 125, "step": 0 },
+      "critRate": { "base": 0.05, "step": 0 },
+      "critDmg": { "base": 0.5, "step": 0 }
+    }
+  ],
+  "ascension": [
+    [{ "id": 2, "num": 4000 }, { "id": 111011, "num": 5 }],
+    [{ "id": 2, "num": 8000 }, { "id": 111011, "num": 10 }],
+    [{ "id": 2, "num": 16000 }, { "id": 111012, "num": 6 }, { "id": 110433, "num": 3 }],
+    [{ "id": 2, "num": 40000 }, { "id": 111012, "num": 9 }, { "id": 110433, "num": 7 }],
+    [{ "id": 2, "num": 80000 }, { "id": 111013, "num": 6 }, { "id": 110433, "num": 20 }],
+    [{ "id": 2, "num": 160000 }, { "id": 111013, "num": 9 }, { "id": 110433, "num": 35 }]
+  ],
+  "traces": [
+    {
+      "id": 1514001,
+      "anchor": "Point01",
+      "icon": "icon/skill/1514_basic_atk.png",
+      "maxLevel": 6,
+      "prerequisites": [],
+      "skillIds": [151401, 151408, 151410, 151412, 151418],
+      "levels": [
+        { "promotion": 0, "level": 0, "properties": [], "materials": [] },
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110111, "num": 3 }, { "id": 111011, "num": 6 }]
+        },
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110112, "num": 3 }, { "id": 111012, "num": 3 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 20000 }, { "id": 110112, "num": 5 }, { "id": 111012, "num": 4 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110113, "num": 3 }, { "id": 111013, "num": 3 }]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 160000 }, { "id": 110113, "num": 8 }, { "id": 111013, "num": 4 }]
+        }
+      ]
+    },
+    {
+      "id": 1514002,
+      "anchor": "Point02",
+      "icon": "icon/skill/1514_skill.png",
+      "maxLevel": 10,
+      "prerequisites": [],
+      "skillIds": [151402],
+      "levels": [
+        { "promotion": 0, "level": 0, "properties": [], "materials": [] },
+        {
+          "promotion": 1,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 2500 }, { "id": 111011, "num": 3 }]
+        },
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110111, "num": 3 }, { "id": 111011, "num": 6 }]
+        },
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110112, "num": 3 }, { "id": 111012, "num": 3 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 20000 }, { "id": 110112, "num": 5 }, { "id": 111012, "num": 4 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 30000 }, { "id": 110112, "num": 7 }, { "id": 111012, "num": 6 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110113, "num": 3 }, { "id": 111013, "num": 3 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 80000 },
+            { "id": 110113, "num": 5 },
+            { "id": 110501, "num": 1 },
+            { "id": 111013, "num": 4 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 160000 },
+            { "id": 110113, "num": 8 },
+            { "id": 241, "num": 1 },
+            { "id": 110501, "num": 1 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 300000 },
+            { "id": 110113, "num": 14 },
+            { "id": 241, "num": 1 },
+            { "id": 110501, "num": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1514003,
+      "anchor": "Point03",
+      "icon": "icon/skill/1514_ultimate.png",
+      "maxLevel": 10,
+      "prerequisites": [],
+      "skillIds": [151403],
+      "levels": [
+        { "promotion": 0, "level": 0, "properties": [], "materials": [] },
+        {
+          "promotion": 1,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 2500 }, { "id": 111011, "num": 3 }]
+        },
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110111, "num": 3 }, { "id": 111011, "num": 6 }]
+        },
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110112, "num": 3 }, { "id": 111012, "num": 3 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 20000 }, { "id": 110112, "num": 5 }, { "id": 111012, "num": 4 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 30000 }, { "id": 110112, "num": 7 }, { "id": 111012, "num": 6 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110113, "num": 3 }, { "id": 111013, "num": 3 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 80000 },
+            { "id": 110113, "num": 5 },
+            { "id": 110501, "num": 1 },
+            { "id": 111013, "num": 4 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 160000 },
+            { "id": 110113, "num": 8 },
+            { "id": 241, "num": 1 },
+            { "id": 110501, "num": 1 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 300000 },
+            { "id": 110113, "num": 14 },
+            { "id": 241, "num": 1 },
+            { "id": 110501, "num": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1514004,
+      "anchor": "Point04",
+      "icon": "icon/skill/1514_talent.png",
+      "maxLevel": 10,
+      "prerequisites": [],
+      "skillIds": [151404, 151405],
+      "levels": [
+        { "promotion": 0, "level": 0, "properties": [], "materials": [] },
+        {
+          "promotion": 1,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 2500 }, { "id": 111011, "num": 3 }]
+        },
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110111, "num": 3 }, { "id": 111011, "num": 6 }]
+        },
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110112, "num": 3 }, { "id": 111012, "num": 3 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 20000 }, { "id": 110112, "num": 5 }, { "id": 111012, "num": 4 }]
+        },
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 30000 }, { "id": 110112, "num": 7 }, { "id": 111012, "num": 6 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110113, "num": 3 }, { "id": 111013, "num": 3 }]
+        },
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 80000 },
+            { "id": 110113, "num": 5 },
+            { "id": 110501, "num": 1 },
+            { "id": 111013, "num": 4 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 160000 },
+            { "id": 110113, "num": 8 },
+            { "id": 241, "num": 1 },
+            { "id": 110501, "num": 1 }
+          ]
+        },
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 300000 },
+            { "id": 110113, "num": 14 },
+            { "id": 241, "num": 1 },
+            { "id": 110501, "num": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1514007,
+      "anchor": "Point05",
+      "icon": "icon/skill/1514_technique.png",
+      "maxLevel": 1,
+      "prerequisites": [],
+      "skillIds": [151407],
+      "levels": [{ "promotion": 0, "level": 0, "properties": [], "materials": [] }]
+    },
+    {
+      "id": 1514101,
+      "anchor": "Point06",
+      "name": { "en": "Roaming Mode", "zh-CN": "漫游模式", "ja": "{RUBY_B#まんゆう}漫遊{RUBY_E#}モード" },
+      "description": {
+        "en": "For every ally target (excluding Ellen) that provides Ellen with at least 1 active buff, Ellen's CRIT DMG increases by #1[i]%. Up to a max of 2 ally targets can be taken into account for this effect. When 2 ally targets are taken into account, DMG dealt by Ellen additionally increases by #2[i]%.",
+        "zh-CN": "每有1名除艾莲以外的我方目标为艾莲提供至少1个仍在生效的增益效果，艾莲的暴击伤害提高#1[i]%，最多计入2名我方目标。计入2名我方目标时，艾莲造成的伤害额外提高#2[i]%。",
+        "ja": "エレンに効果発動中のバフを1つ以上付与している、エレン自身以外の味方が1名いるごとに、エレンの会心ダメージ+#1[i]%。最大味方2名までカウントされる。カウントされる味方が2名いる時、エレンの与ダメージはさらに+#2[i]%。"
+      },
+      "params": [[0.64, 0.48]],
+      "icon": "icon/skill/1514_skilltree1.png",
+      "maxLevel": 1,
+      "prerequisites": [],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110111, "num": 3 }, { "id": 110501, "num": 1 }]
+        }
+      ]
+    },
+    {
+      "id": 1514102,
+      "anchor": "Point07",
+      "name": { "en": "Diving Status", "zh-CN": "潜水状态", "ja": "{RUBY_B#せんすいじょうたい}潜水状態{RUBY_E#}" },
+      "description": {
+        "en": "When combat starts, Ellen gains #1[i] \"Shark's Gotta Bite.\" After \"Shark's Gotta Bite\" reaches its upper limit, for every 1 extra point of \"Shark's Gotta Bite\" Ellen gains, her action advances by #2[i]%. This effect can trigger #3[i] time(s) per Ellen's turn, and this trigger count resets when Ellen's turn ends.",
+        "zh-CN": "战斗开始时，艾莲获得#1[i]点【咬合力】。当【咬合力】达到上限后，艾莲每额外获得 1 点【咬合力】，使艾莲行动提前 #2[i]%，该效果艾莲每回合可触发#3[i]次，艾莲自身回合结束时重置该次数。",
+        "ja": "戦闘開始時、エレンは「BITE！」を#1[i]獲得する。「BITE！」が上限に達した後、エレンは「BITE！」をさらに1獲得するたびに、行動順が#2[i]%早まる。この効果はエレンのターンが回ってくるたびに#3[i]回まで発動でき、エレンのターンが終了する時、発動可能回数がリセットされる。"
+      },
+      "params": [[3, 0.1, 2]],
+      "icon": "icon/skill/1514_skilltree2.png",
+      "maxLevel": 1,
+      "prerequisites": [],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 20000 },
+            { "id": 110112, "num": 5 },
+            { "id": 241, "num": 1 },
+            { "id": 110501, "num": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1514103,
+      "anchor": "Point08",
+      "name": { "en": "Dining Etiquette", "zh-CN": "用餐礼仪", "ja": "{RUBY_B#しょくじ}食事{RUBY_E#}のマナー" },
+      "description": {
+        "en": "After \"Sharkboo\" attacks a target, Ellen gains #1[i] \"Shark's Gotta Bite.\" This effect can trigger at most once per \"Sharkboo\" action.",
+        "zh-CN": "【鲨牙布】攻击目标后，艾莲获得#1[i]点【咬合力】，该效果每次【鲨牙布】行动最多触发1次。",
+        "ja": "ガブットボンプがターゲットを攻撃した後、エレンは「BITE！」を#1[i]獲得する。この効果はガブットボンプの行動1回につき、最大1回まで発動する。"
+      },
+      "params": [[1]],
+      "icon": "icon/skill/1514_skilltree3.png",
+      "maxLevel": 1,
+      "prerequisites": [],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [],
+          "materials": [
+            { "id": 2, "num": 160000 },
+            { "id": 110113, "num": 8 },
+            { "id": 241, "num": 1 },
+            { "id": 110501, "num": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1514201,
+      "anchor": "Point09",
+      "name": { "en": "CRIT Rate Boost", "zh-CN": "暴击率强化", "ja": "会心率強化" },
+      "icon": "icon/property/IconCriticalChance.png",
+      "maxLevel": 1,
+      "prerequisites": [],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 0,
+          "level": 1,
+          "properties": [{ "type": "CriticalChanceBase", "value": 0.027 }],
+          "materials": [{ "id": 2, "num": 2500 }, { "id": 111011, "num": 2 }]
+        }
+      ]
+    },
+    {
+      "id": 1514202,
+      "anchor": "Point10",
+      "name": { "en": "DMG Boost: Ice", "zh-CN": "伤害强化•冰", "ja": "ダメージ強化・氷" },
+      "icon": "icon/property/IconIceAddedRatio.png",
+      "maxLevel": 1,
+      "prerequisites": [1514101],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 2,
+          "level": 0,
+          "properties": [{ "type": "IceAddedRatio", "value": 0.032 }],
+          "materials": [{ "id": 2, "num": 5000 }, { "id": 110111, "num": 3 }, { "id": 111011, "num": 6 }]
+        }
+      ]
+    },
+    {
+      "id": 1514203,
+      "anchor": "Point11",
+      "name": { "en": "CRIT Rate Boost", "zh-CN": "暴击率强化", "ja": "会心率強化" },
+      "icon": "icon/property/IconCriticalChance.png",
+      "maxLevel": 1,
+      "prerequisites": [1514202],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [{ "type": "CriticalChanceBase", "value": 0.027 }],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110112, "num": 3 }, { "id": 111012, "num": 3 }]
+        }
+      ]
+    },
+    {
+      "id": 1514204,
+      "anchor": "Point12",
+      "name": { "en": "SPD Boost", "zh-CN": "速度强化", "ja": "速度強化" },
+      "icon": "icon/property/IconSpeed.png",
+      "maxLevel": 1,
+      "prerequisites": [1514203],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 3,
+          "level": 0,
+          "properties": [{ "type": "SpeedDelta", "value": 2 }],
+          "materials": [{ "id": 2, "num": 10000 }, { "id": 110112, "num": 3 }, { "id": 111012, "num": 3 }]
+        }
+      ]
+    },
+    {
+      "id": 1514205,
+      "anchor": "Point13",
+      "name": { "en": "CRIT Rate Boost", "zh-CN": "暴击率强化", "ja": "会心率強化" },
+      "icon": "icon/property/IconCriticalChance.png",
+      "maxLevel": 1,
+      "prerequisites": [1514102],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 4,
+          "level": 0,
+          "properties": [{ "type": "CriticalChanceBase", "value": 0.04 }],
+          "materials": [{ "id": 2, "num": 20000 }, { "id": 110112, "num": 5 }, { "id": 111012, "num": 4 }]
+        }
+      ]
+    },
+    {
+      "id": 1514206,
+      "anchor": "Point14",
+      "name": { "en": "DMG Boost: Ice", "zh-CN": "伤害强化•冰", "ja": "ダメージ強化・氷" },
+      "icon": "icon/property/IconIceAddedRatio.png",
+      "maxLevel": 1,
+      "prerequisites": [1514205],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [{ "type": "IceAddedRatio", "value": 0.048 }],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110113, "num": 3 }, { "id": 111013, "num": 3 }]
+        }
+      ]
+    },
+    {
+      "id": 1514207,
+      "anchor": "Point15",
+      "name": { "en": "CRIT Rate Boost", "zh-CN": "暴击率强化", "ja": "会心率強化" },
+      "icon": "icon/property/IconCriticalChance.png",
+      "maxLevel": 1,
+      "prerequisites": [1514206],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 5,
+          "level": 0,
+          "properties": [{ "type": "CriticalChanceBase", "value": 0.04 }],
+          "materials": [{ "id": 2, "num": 45000 }, { "id": 110113, "num": 3 }, { "id": 111013, "num": 3 }]
+        }
+      ]
+    },
+    {
+      "id": 1514208,
+      "anchor": "Point16",
+      "name": { "en": "SPD Boost", "zh-CN": "速度强化", "ja": "速度強化" },
+      "icon": "icon/property/IconSpeed.png",
+      "maxLevel": 1,
+      "prerequisites": [1514103],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 6,
+          "level": 0,
+          "properties": [{ "type": "SpeedDelta", "value": 3 }],
+          "materials": [{ "id": 2, "num": 160000 }, { "id": 110113, "num": 8 }, { "id": 111013, "num": 8 }]
+        }
+      ]
+    },
+    {
+      "id": 1514209,
+      "anchor": "Point17",
+      "name": { "en": "DMG Boost: Ice", "zh-CN": "伤害强化•冰", "ja": "ダメージ強化・氷" },
+      "icon": "icon/property/IconIceAddedRatio.png",
+      "maxLevel": 1,
+      "prerequisites": [1514208],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 0,
+          "level": 75,
+          "properties": [{ "type": "IceAddedRatio", "value": 0.064 }],
+          "materials": [{ "id": 2, "num": 160000 }, { "id": 110113, "num": 8 }, { "id": 111013, "num": 8 }]
+        }
+      ]
+    },
+    {
+      "id": 1514210,
+      "anchor": "Point18",
+      "name": { "en": "CRIT Rate Boost", "zh-CN": "暴击率强化", "ja": "会心率強化" },
+      "icon": "icon/property/IconCriticalChance.png",
+      "maxLevel": 1,
+      "prerequisites": [1514208],
+      "skillIds": [],
+      "levels": [
+        {
+          "promotion": 0,
+          "level": 80,
+          "properties": [{ "type": "CriticalChanceBase", "value": 0.053 }],
+          "materials": [{ "id": 2, "num": 160000 }, { "id": 110113, "num": 8 }, { "id": 111013, "num": 8 }]
+        }
+      ]
+    }
+  ],
+  "materialIds": [2, 241, 11514, 110111, 110112, 110113, 110433, 110501, 111011, 111012, 111013],
+  "images": {
+    "icon": "icon/character/1514.png",
+    "preview": "image/character_preview/1514.png",
+    "portrait": "image/character_portrait/1514.png"
+  }
+}
